@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Florecita - 11 meses</title>
+    <link rel="icon" href="img/flowers.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --yellow: #fce700; --yellow-light: #fff176; --pink-light: #ffb3cc; --dark: #0a0a1a; }
+        body { background: var(--dark); min-height: 100vh; overflow-x: hidden; font-family: 'Lato', sans-serif; }
+        #audio-btn {
+            position: fixed; top: 18px; right: 18px; z-index: 9999;
+            background: rgba(252,231,0,0.18); border: 1.5px solid rgba(252,231,0,0.5);
+            border-radius: 50%; width: 46px; height: 46px; cursor: pointer;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 20px; color: var(--yellow); backdrop-filter: blur(8px);
+            transition: background 0.3s, transform 0.2s; box-shadow: 0 0 18px rgba(252,231,0,0.3);
+        }
+        #audio-btn:hover { background: rgba(252,231,0,0.32); transform: scale(1.12); }
+        #particles-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+        .date-badge {
+            position: fixed; top: 18px; left: 50%; transform: translateX(-50%); z-index: 9990;
+            background: rgba(10,10,26,0.7); border: 1px solid rgba(252,231,0,0.4);
+            border-radius: 50px; padding: 6px 22px; font-size: 0.78rem; font-weight: 300;
+            color: var(--yellow-light); letter-spacing: 2px; text-transform: uppercase;
+            backdrop-filter: blur(10px); white-space: nowrap; box-shadow: 0 0 20px rgba(252,231,0,0.12);
+            animation: badge-pulse 3s ease-in-out infinite;
+        }
+        @keyframes badge-pulse { 0%,100%{ box-shadow:0 0 20px rgba(252,231,0,0.12); } 50%{ box-shadow:0 0 32px rgba(252,231,0,0.3); } }
+        #letter-overlay {
+            position: fixed; inset: 0; z-index: 8000;
+            background: radial-gradient(ellipse at center,rgba(10,10,26,0.96),rgba(10,10,26,0.99));
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            padding: 20px; transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+        #letter-overlay.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+        .envelope-wrap {
+            position: relative; width: min(340px,88vw); cursor: pointer; margin-bottom: 32px;
+            filter: drop-shadow(0 0 40px rgba(252,231,0,0.35));
+            animation: float-env 3s ease-in-out infinite;
+        }
+        @keyframes float-env { 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-10px); } }
+        .envelope {
+            width: 100%; aspect-ratio: 1.618/1;
+            background: linear-gradient(145deg,#1a1a3a,#0e0e28);
+            border-radius: 8px; position: relative; overflow: hidden;
+            border: 1px solid rgba(252,231,0,0.3);
+        }
+        .env-flap-top {
+            position: absolute; top:0; left:0; width:100%; height:55%;
+            background: linear-gradient(160deg,#22224a,#1a1a3a);
+            clip-path: polygon(0 0,100% 0,50% 100%);
+            transform-origin: top center;
+            transition: transform 0.7s cubic-bezier(0.4,0,0.2,1); z-index:2;
+        }
+        .envelope-wrap.open .env-flap-top { transform: rotateX(180deg); }
+        .env-flap-bl {
+            position:absolute; bottom:0; left:0; width:50%; height:55%;
+            background: linear-gradient(135deg,#131330,#1a1a3a);
+            clip-path: polygon(0 100%,100% 100%,0 0); z-index:1;
+        }
+        .env-flap-br {
+            position:absolute; bottom:0; right:0; width:50%; height:55%;
+            background: linear-gradient(225deg,#131330,#1a1a3a);
+            clip-path: polygon(100% 100%,0 100%,100% 0); z-index:1;
+        }
+        .env-seal {
+            position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+            font-size:2.8rem; z-index:3; animation: seal-beat 1.4s ease-in-out infinite;
+        }
+        @keyframes seal-beat { 0%,100%{ transform:translate(-50%,-50%) scale(1); } 50%{ transform:translate(-50%,-50%) scale(1.15); } }
+        .envelope-hint {
+            text-align:center; font-family:'Dancing Script',cursive;
+            font-size:1.1rem; color:rgba(252,231,0,0.7);
+            animation: hint-blink 2s ease-in-out infinite;
+        }
+        @keyframes hint-blink { 0%,100%{ opacity:0.7; } 50%{ opacity:1; } }
+        #letter-card {
+            position:fixed; inset:0; z-index:8100;
+            display:flex; align-items:center; justify-content:center;
+            padding:20px; opacity:0; visibility:hidden;
+            transition: opacity 0.6s ease 0.4s, visibility 0.6s ease 0.4s;
+            background: radial-gradient(ellipse at center,rgba(10,10,26,0.97),rgba(5,5,15,0.99));
+        }
+        #letter-card.visible { opacity:1; visibility:visible; }
+        .letter-paper {
+            background: linear-gradient(160deg,#0f0f2e,#14143a 50%,#0d0d25);
+            border: 1px solid rgba(252,231,0,0.25); border-radius:16px;
+            padding: clamp(24px,5vw,44px); max-width:640px; width:100%; max-height:88vh;
+            overflow-y:auto; position:relative;
+            box-shadow: 0 0 60px rgba(252,231,0,0.08), inset 0 0 40px rgba(252,231,0,0.03);
+            scrollbar-width:thin; scrollbar-color:rgba(252,231,0,0.3) transparent;
+        }
+        .letter-paper::-webkit-scrollbar{width:4px}
+        .letter-paper::-webkit-scrollbar-thumb{background:rgba(252,231,0,0.3);border-radius:4px}
+        .letter-corner-tl,.letter-corner-br{ position:absolute; color:rgba(252,231,0,0.25); font-size:1.4rem; pointer-events:none; }
+        .letter-corner-tl{ top:14px; left:18px; }
+        .letter-corner-br{ bottom:14px; right:18px; }
+        .letter-header{ text-align:center; margin-bottom:28px; }
+        .emoji-row{ font-size:2rem; letter-spacing:6px; display:block; margin-bottom:8px; animation: emoji-float 2.5s ease-in-out infinite alternate; }
+        @keyframes emoji-float{ from{transform:translateY(0);} to{transform:translateY(-5px);} }
+        .letter-months-badge{
+            display:inline-block;
+            background:linear-gradient(135deg,rgba(252,231,0,0.15),rgba(252,231,0,0.05));
+            border:1px solid rgba(252,231,0,0.35); border-radius:50px; padding:6px 18px;
+            font-size:0.75rem; letter-spacing:2px; text-transform:uppercase;
+            color:var(--yellow-light); margin-bottom:10px;
+        }
+        .letter-title{
+            font-family:'Dancing Script',cursive; font-size:clamp(1.7rem,5vw,2.4rem);
+            color:var(--yellow); text-shadow:0 0 20px rgba(252,231,0,0.5),0 0 40px rgba(252,231,0,0.2); line-height:1.2;
+        }
+        .letter-subtitle{ font-size:0.78rem; letter-spacing:3px; text-transform:uppercase; color:rgba(255,255,255,0.35); margin-top:6px; }
+        .letter-divider{ width:60px; height:1px; background:linear-gradient(to right,transparent,var(--yellow),transparent); margin:20px auto; }
+        .letter-body p{
+            font-family:'Dancing Script',cursive; font-size:clamp(1.05rem,2.5vw,1.25rem);
+            color:rgba(255,255,255,0.88); line-height:1.95; margin-bottom:18px; text-align:justify;
+            opacity:0; transform:translateY(12px); transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .letter-body p.visible{ opacity:1; transform:translateY(0); }
+        .letter-body p em{ color:var(--yellow); font-style:normal; text-shadow:0 0 12px rgba(252,231,0,0.5); }
+        .letter-body p strong{ color:var(--pink-light); }
+        .letter-sign{
+            text-align:right; margin-top:28px; font-family:'Dancing Script',cursive;
+            font-size:clamp(1.1rem,2.8vw,1.4rem); color:var(--yellow); text-shadow:0 0 14px rgba(252,231,0,0.4);
+            opacity:0; transform:translateY(10px); transition: opacity 0.6s ease 1.5s, transform 0.6s ease 1.5s;
+        }
+        .letter-sign.visible{ opacity:1; transform:translateY(0); }
+        .close-letter-btn{
+            display:block; margin:28px auto 0;
+            background:linear-gradient(135deg,rgba(252,231,0,0.15),rgba(252,231,0,0.05));
+            border:1px solid rgba(252,231,0,0.35); border-radius:50px; padding:10px 34px;
+            font-size:0.82rem; letter-spacing:2px; text-transform:uppercase;
+            color:var(--yellow-light); cursor:pointer; font-family:'Lato',sans-serif;
+            transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+        }
+        .close-letter-btn:hover{ background:rgba(252,231,0,0.22); box-shadow:0 0 24px rgba(252,231,0,0.25); transform:scale(1.04); }
+        #reopen-btn{
+            position:fixed; bottom:28px; left:50%; transform:translateX(-50%); z-index:9000;
+            background:rgba(10,10,26,0.75); border:1px solid rgba(252,231,0,0.4);
+            border-radius:50px; padding:10px 28px; font-family:'Dancing Script',cursive;
+            font-size:1.05rem; color:var(--yellow); cursor:pointer;
+            backdrop-filter:blur(10px); display:none; transition:all 0.3s;
+            box-shadow:0 0 20px rgba(252,231,0,0.15);
+        }
+        #reopen-btn:hover{ background:rgba(252,231,0,0.18); box-shadow:0 0 30px rgba(252,231,0,0.3); }
+        #reopen-btn.show{ display:block; animation:float-btn 2.5s ease-in-out infinite; }
+        @keyframes float-btn{ 0%,100%{ transform:translateX(-50%) translateY(0); } 50%{ transform:translateX(-50%) translateY(-6px); } }
+        .shimmer-bg{
+            position:fixed; inset:0; z-index:0; pointer-events:none;
+            background:
+                radial-gradient(ellipse 60% 40% at 50% 100%,rgba(252,231,0,0.06) 0%,transparent 70%),
+                radial-gradient(ellipse 40% 30% at 20% 80%,rgba(255,107,157,0.04) 0%,transparent 60%),
+                radial-gradient(ellipse 40% 30% at 80% 80%,rgba(252,231,0,0.04) 0%,transparent 60%);
+        }
+        #flower-scene{ position:relative; z-index:2; }
+
+        /* =============================================
+           POLAROID MEMORIES — floating above flowers
+        ============================================= */
+        .memories-layer {
+            position: fixed;
+            inset: 0;
+            z-index: 3;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .polaroid {
+            position: absolute;
+            background: #fff;
+            padding: 12px 12px 38px 12px;
+            border-radius: 3px;
+            box-shadow:
+                0 8px 24px rgba(0,0,0,0.55),
+                0 2px 6px rgba(0,0,0,0.3),
+                inset 0 0 0 1px rgba(255,255,255,0.08);
+            transform-origin: center bottom;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .polaroid.show { opacity: 1; }
+        .polaroid-inner {
+            width: 120px;
+            height: 110px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            border-radius: 1px;
+        }
+        .polaroid-emoji {
+            font-size: 2.4rem;
+            line-height: 1;
+        }
+        .polaroid-label {
+            font-family: 'Dancing Script', cursive;
+            font-size: 0.82rem;
+            color: #333;
+            text-align: center;
+            line-height: 1.3;
+            max-width: 108px;
+        }
+        .polaroid-caption {
+            position: absolute;
+            bottom: 8px;
+            left: 0; right: 0;
+            text-align: center;
+            font-family: 'Dancing Script', cursive;
+            font-size: 0.72rem;
+            color: #888;
+        }
+        /* Individual polaroid positions & animations */
+        .polaroid--1 {
+            left: 3%;
+            top: 12%;
+            animation: sway-1 6s ease-in-out infinite;
+        }
+        .polaroid--2 {
+            left: 78%;
+            top: 8%;
+            animation: sway-2 7s ease-in-out infinite;
+        }
+        .polaroid--3 {
+            left: 5%;
+            top: 55%;
+            animation: sway-3 8s ease-in-out infinite;
+        }
+        .polaroid--4 {
+            left: 76%;
+            top: 50%;
+            animation: sway-1 5.5s ease-in-out infinite reverse;
+        }
+        .polaroid--5 {
+            left: 38%;
+            top: 4%;
+            animation: sway-2 6.5s ease-in-out infinite;
+        }
+        @keyframes sway-1 {
+            0%,100% { transform: rotate(-4deg) translateY(0px); }
+            50%      { transform: rotate(-2deg) translateY(-12px); }
+        }
+        @keyframes sway-2 {
+            0%,100% { transform: rotate(3.5deg) translateY(0px); }
+            50%      { transform: rotate(5.5deg) translateY(-9px); }
+        }
+        @keyframes sway-3 {
+            0%,100% { transform: rotate(-6deg) translateY(0px); }
+            50%      { transform: rotate(-3.5deg) translateY(-14px); }
+        }
+
+        /* Hide polaroids when letter is open */
+        body.letter-open .memories-layer { opacity: 0; pointer-events: none; transition: opacity 0.4s; }
+
+        /* Responsive: hide some on small screens */
+        @media (max-width: 600px) {
+            .polaroid--3, .polaroid--4, .polaroid--5 { display: none; }
+            .polaroid--1 { left: 1%; top: 10%; }
+            .polaroid--2 { left: 72%; top: 8%; }
+            .polaroid { padding: 9px 9px 30px 9px; }
+            .polaroid-inner { width: 90px; height: 82px; }
+            .polaroid-emoji { font-size: 1.8rem; }
+            .polaroid-label { font-size: 0.7rem; max-width: 78px; }
+        }
+    </style>
+</head>
+<body class="container">
+<audio id="bg-audio" src="img/Floricienta.mp3" loop preload="auto"></audio>
+<button id="audio-btn" title="Musica" aria-label="Musica">🎵</button>
+<div class="date-badge">🌻 21 de septiembre &middot; D&iacute;a de las Flores Amarillas &middot; 11 meses 🌻</div>
+<div class="shimmer-bg"></div>
+<canvas id="particles-canvas"></canvas>
+<div id="letter-overlay">
+    <div class="envelope-wrap" id="envelope" title="Toca para abrir">
+        <div class="envelope">
+            <div class="env-flap-top"></div>
+            <div class="env-flap-bl"></div>
+            <div class="env-flap-br"></div>
+            <div class="env-seal">💛</div>
+        </div>
+    </div>
+    <p class="envelope-hint">Toca el sobre para abrirlo 💛</p>
+</div>
+<div id="letter-card">
+<div class="letter-paper">
+<span class="letter-corner-tl">✶</span>
+<span class="letter-corner-br">✶</span>
+<div class="letter-header">
+<span class="emoji-row">🌻💛🌼</span>
+<span class="letter-months-badge">11 meses &middot; 21 de septiembre</span>
+<h1 class="letter-title">Para mi enana preciosa</h1>
+<p class="letter-subtitle">D&iacute;a de las Flores Amarillas &middot; 2026</p>
+</div>
+<div class="letter-divider"></div>
+<div class="letter-body" id="letter-body">
+<p>Mi amor, mi enana preciosa, <em>Ashley</em> ❤️</p>
+<p>Hoy, 21 de septiembre, es el D&iacute;a de las Flores Amarillas y, de alguna manera, me parece demasiado bonito que justo hoy tambi&eacute;n cumplamos <strong>11 meses juntos</strong>.</p>
+<p>Quer&iacute;a regalarte estas flores aunque sea de esta manera, porque si pudiera estar ah&iacute; contigo, seguramente estar&iacute;a llegando con un ramo en las manos y una cara de felicidad que no podr&iacute;a disimular 🥹💛</p>
+<p>Ya son 11 meses, mi amor. 11 meses de conocernos, de acompa&ntilde;arnos, de re&iacute;rnos por cualquier tonter&iacute;a, de jugar juntos, de quedarnos hablando, de mandarnos audios, de decirnos cu&aacute;nto nos amamos y tambi&eacute;n de aprender a estar el uno para el otro cuando las cosas no han sido tan f&aacute;ciles.</p>
+<p>Y si hay algo que admiro much&iacute;simo de ti es la forma en la que sigues adelante.</p>
+<p>S&eacute; que muchas veces llegas cansada, que trabajas, que tienes que hacer tus cosas, estudiar y cargar con d&iacute;as que no son precisamente f&aacute;ciles. Y aun as&iacute; sigues buscando la manera de sacar una sonrisa, de hablar conmigo, de mandarme un mensajito o simplemente decirme <em>&ldquo;aqu&iacute; estoy&rdquo;</em>.</p>
+<p>Quiz&aacute; t&uacute; no siempre te das cuenta, pero yo s&iacute; lo veo.</p>
+<p><em>Veo todo ese esfuerzo tuyo, mi vida. Y estoy muy orgulloso de ti.</em> ❤️</p>
+<p>No quiero que sientas que conmigo tienes que ser fuerte todo el tiempo. Si alg&uacute;n d&iacute;a est&aacute;s cansada, triste, molesta o simplemente no tienes ganas de hacer nada, tambi&eacute;n quiero estar ah&iacute;. No tienes que demostrarme nada para que yo te quiera.</p>
+<p><strong>Quiero a mi enana tal como es.</strong></p>
+<p>Con sus d&iacute;as buenos, sus d&iacute;as malos, sus ocurrencias, sus enojos, sus risas, sus audios, sus &ldquo;amor&rdquo;, sus &ldquo;cielo&rdquo; y hasta cuando me toca aguantar alguna de tus loqueras JAJAJA ❤️</p>
+<p>Y qu&eacute; loco pensar que todo esto empez&oacute; por un grupo de Minecraft.</p>
+<p>Qui&eacute;n iba a decirme que detr&aacute;s de una personita con la que empec&eacute; jugando iba a encontrar a alguien que terminar&iacute;a siendo tan importante para m&iacute;. Ahora Minecraft, Roblox, las llamadas y todas esas peque&ntilde;as cosas que hacemos juntos tienen un significado completamente diferente, porque detr&aacute;s de cada una est&aacute;s t&uacute;.</p>
+<p>La distancia tampoco ha podido quitarme esa sensaci&oacute;n de tenerte cerquita.</p>
+<p>Porque aunque est&eacute;s en C&uacute;cuta y yo est&eacute; aqu&iacute;, cuando estamos hablando, jugando, ri&eacute;ndonos por cualquier estupidez o simplemente acompa&ntilde;&aacute;ndonos sin hacer gran cosa, siento que por un ratito la distancia desaparece.</p>
+<p><em>Y ese peque&ntilde;o lugar que hemos construido entre los dos es uno de mis lugares favoritos.</em> ❤️</p>
+<p>Gracias por estos 11 meses, mi amor.</p>
+<p>Gracias por elegirme, por quedarte, por confiar en m&iacute; y por dejarme formar parte de tu vida. Gracias por cada llamada, cada partida, cada risa, cada audio, cada palabra bonita y cada momento que hemos compartido.</p>
+<p>Y gracias tambi&eacute;n por seguir aqu&iacute; despu&eacute;s de todos los momentos dif&iacute;ciles. Porque s&iacute;, hemos tenido problemas y d&iacute;as complicados, pero aqu&iacute; seguimos. Aprendiendo, hablando, arreglando las cosas y queri&eacute;ndonos un poquito m&aacute;s.</p>
+<p><strong>11 meses no son poquitos, mi coraz&oacute;n.</strong> 🥹❤️</p>
+<p>Y ahora hay algo que me hace much&iacute;sima ilusi&oacute;n&hellip;</p>
+<p>Diciembre todav&iacute;a est&aacute; un poquito lejos y por ahora es solamente una idea, pero pensar que podr&iacute;a terminar mi semestre y tener la oportunidad de ir a verte por primera vez me pone demasiado feliz.</p>
+<p>Despu&eacute;s de tantos meses de llamadas, mensajes y pantallas&hellip;</p>
+<p><em>me queda una visita pendiente a mi persona favorita.</em> 🥹🛫❤️</p>
+<p>Y no sabes las ganas que tengo de que alg&uacute;n d&iacute;a podamos cambiar el &ldquo;te extra&ntilde;o&rdquo; por un &ldquo;ven ac&aacute;&rdquo;.</p>
+<p>Por ahora solo puedo mandarte estas flores amarillas y decirte algo que espero que nunca se te olvide:</p>
+<p><strong>Te amo much&iacute;simo, mi enana preciosa.</strong></p>
+<p>Y deseo que estas flores te recuerden que hay alguien al otro lado de la distancia que piensa en ti, que est&aacute; orgulloso de ti, que quiere verte feliz y que est&aacute; muy feliz de poder compartir su vida contigo.</p>
+<p><em>Feliz D&iacute;a de las Flores Amarillas, mi amor. 🌻💛</em></p>
+<p>Y feliz <strong>11 meses</strong> a nosotros.</p>
+<p>Gracias por ser t&uacute;.</p>
+<p>Gracias por ser mi Ashley.</p>
+<p><strong>Te amo, mi amorcito. Much&iacute;simo.</strong> ❤️</p>
+</div>
+<div class="letter-divider"></div>
+<p class="letter-sign" id="letter-sign">
+    Con todo mi amor,<br>
+    <em>Dario</em> 💛
+</p>
+<button class="close-letter-btn" id="close-letter-btn">🌸 Ver las flores</button>
+</div>
+</div>
+<button id="reopen-btn">💌 Releer la carta</button>
+
+<div class="memories-layer" id="memories-layer">
+    <div class="polaroid polaroid--1">
+        <div class="polaroid-inner" style="background:linear-gradient(135deg,#fff9e6,#fff3cc);">
+            <span class="polaroid-emoji">💛🌻</span>
+            <span class="polaroid-label">11 meses<br>juntos ❤️</span>
+        </div>
+        <span class="polaroid-caption">21 · sep · 2026</span>
+    </div>
+    <div class="polaroid polaroid--2">
+        <div class="polaroid-inner" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);">
+            <span class="polaroid-emoji">🎮</span>
+            <span class="polaroid-label">Minecraft<br>nuestro comienzo</span>
+        </div>
+        <span class="polaroid-caption">donde todo empezó</span>
+    </div>
+    <div class="polaroid polaroid--3">
+        <div class="polaroid-inner" style="background:linear-gradient(135deg,#fce4ec,#f8bbd9);">
+            <span class="polaroid-emoji">💕</span>
+            <span class="polaroid-label">a distancia<br>pero cerquita</span>
+        </div>
+        <span class="polaroid-caption">mi lugar favorito</span>
+    </div>
+    <div class="polaroid polaroid--4">
+        <div class="polaroid-inner" style="background:linear-gradient(135deg,#e3f2fd,#bbdefb);">
+            <span class="polaroid-emoji">🛫</span>
+            <span class="polaroid-label">diciembre<br>viene pronto 🥹</span>
+        </div>
+        <span class="polaroid-caption">visita pendiente</span>
+    </div>
+    <div class="polaroid polaroid--5">
+        <div class="polaroid-inner" style="background:linear-gradient(135deg,#fffde7,#fff9c4);">
+            <span class="polaroid-emoji">🌻🌻</span>
+            <span class="polaroid-label">Ashley<br>mi florecita</span>
+        </div>
+        <span class="polaroid-caption">siempre en mi mente</span>
+    </div>
+</div>
+<div id="flower-scene">
+    <div class="night"></div>
+    <div class="flowers">
+        <div class="flower flower--1">
+            <div class="flower__leafs flower__leafs--1">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+                <div class="flower__line__leaf flower__line__leaf--5"></div>
+                <div class="flower__line__leaf flower__line__leaf--6"></div>
+            </div>
+        </div>
+        <div class="flower flower--2">
+            <div class="flower__leafs flower__leafs--2">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+        </div>
+        <div class="flower flower--3">
+            <div class="flower__leafs flower__leafs--3">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+        </div>
+        <div class="flower flower--4">
+            <div class="flower__leafs flower__leafs--4">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+        </div>
+        <div class="grow-ans" style="--d:1.2s">
+            <div class="flower__g-long">
+                <div class="flower__g-long__top"></div>
+                <div class="flower__g-long__bottom"></div>
+            </div>
+        </div>
+        <div class="growing-grass">
+            <div class="flower__grass flower__grass--1">
+                <div class="flower__grass--top"></div>
+                <div class="flower__grass--bottom"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+                <div class="flower__grass__overlay"></div>
+            </div>
+        </div>
+        <div class="grow-ans" style="--d:3.2s">
+            <div class="flower__g-fr">
+                <div class="leaf"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--1"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--2"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--3"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--4"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--5"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--6"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--7"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--8"></div>
+            </div>
+        </div>
+        <div class="long-g long-g--0">
+            <div class="grow-ans" style="--d:3s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:2.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:3.4s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+        <div class="long-g long-g--1">
+            <div class="grow-ans" style="--d:3.6s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:3.8s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:4s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:4.2s"><div class="leaf leaf--3"></div></div>
+        </div>
+        <div class="long-g long-g--2">
+            <div class="grow-ans" style="--d:4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:4.4s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:4.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+        <div class="long-g long-g--3">
+            <div class="grow-ans" style="--d:4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:3s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+        <div class="long-g long-g--4">
+            <div class="grow-ans" style="--d:4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:3s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+        <div class="long-g long-g--5">
+            <div class="grow-ans" style="--d:4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:3s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+        <div class="long-g long-g--6">
+            <div class="grow-ans" style="--d:4.2s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:4.4s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:4.6s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:4.8s"><div class="leaf leaf--3"></div></div>
+        </div>
+        <div class="long-g long-g--7">
+            <div class="grow-ans" style="--d:3s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d:3.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d:3.5s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d:3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+    </div>
+</div>
+<script src="main.js"></script>
+<script>
+var audio = document.getElementById('bg-audio');
+var audioBtn = document.getElementById('audio-btn');
+var audioPlaying = false;
+function tryPlayAudio() {
+    audio.play().then(function() {
+        audioPlaying = true;
+        audioBtn.textContent = '\u{1F50A}';
+    }).catch(function() {
+        audioPlaying = false;
+        audioBtn.textContent = '\u{1F3B5}';
+    });
+}
+audioBtn.addEventListener('click', function() {
+    if (audioPlaying) { audio.pause(); audioPlaying = false; audioBtn.textContent = '\u{1F3B5}'; }
+    else { tryPlayAudio(); }
+});
+tryPlayAudio();
+
+var envelope = document.getElementById('envelope');
+var letterOverlay = document.getElementById('letter-overlay');
+var letterCard = document.getElementById('letter-card');
+var closeLetter = document.getElementById('close-letter-btn');
+var reopenBtn = document.getElementById('reopen-btn');
+var letterBody = document.getElementById('letter-body');
+var letterSign = document.getElementById('letter-sign');
+var paragraphs = letterBody.querySelectorAll('p');
+
+envelope.addEventListener('click', function() {
+    tryPlayAudio();
+    envelope.classList.add('open');
+    setTimeout(function() {
+        letterOverlay.classList.add('hidden');
+        letterCard.classList.add('visible');
+        animateParagraphs();
+    }, 600);
+});
+
+function animateParagraphs() {
+    paragraphs.forEach(function(p, i) {
+        setTimeout(function() { p.classList.add('visible'); }, 200 + i * 220);
+    });
+    setTimeout(function() { letterSign.classList.add('visible'); }, 200 + paragraphs.length * 220 + 200);
+}
+
+var memoriesLayer = document.getElementById('memories-layer');
+closeLetter.addEventListener('click', function() {
+    letterCard.classList.remove('visible');
+    reopenBtn.classList.add('show');
+    // Show polaroids
+    setTimeout(function() {
+        document.querySelectorAll('.polaroid').forEach(function(p, i) {
+            setTimeout(function() { p.classList.add('show'); }, i * 250);
+        });
+    }, 300);
+});
+
+reopenBtn.addEventListener('click', function() {
+    letterCard.classList.add('visible');
+    reopenBtn.classList.remove('show');
+    document.querySelectorAll('.polaroid').forEach(function(p) { p.classList.remove('show'); });
+    paragraphs.forEach(function(p) { p.classList.remove('visible'); });
+    letterSign.classList.remove('visible');
+    setTimeout(animateParagraphs, 100);
+});
+
+var canvas = document.getElementById('particles-canvas');
+var ctx = canvas.getContext('2d');
+var W, H, particles = [];
+function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+resize();
+window.addEventListener('resize', resize);
+var SYMBOLS = ['\u{1F49B}', '\u{1F338}', '\u2736', '\u2B50', '\u{1F495}', '\u{1F33B}', '\u273F'];
+function randomParticle() {
+    return {
+        x: Math.random() * W, y: H + 20,
+        symbol: SYMBOLS[Math.floor(Math.random() * SYMBOLS.length)],
+        size: 10 + Math.random() * 18, speed: 0.4 + Math.random() * 0.9,
+        drift: (Math.random() - 0.5) * 0.6, opacity: 0.15 + Math.random() * 0.55,
+        angle: Math.random() * Math.PI * 2, spin: (Math.random() - 0.5) * 0.025
+    };
+}
+for (var pi = 0; pi < 18; pi++) { var pp = randomParticle(); pp.y = Math.random() * H; particles.push(pp); }
+function animateParticles() {
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(function(p, idx) {
+        p.y -= p.speed; p.x += p.drift; p.angle += p.spin;
+        ctx.save(); ctx.globalAlpha = p.opacity;
+        ctx.font = p.size + 'px serif';
+        ctx.translate(p.x, p.y); ctx.rotate(p.angle);
+        ctx.fillText(p.symbol, -p.size / 2, p.size / 2);
+        ctx.restore();
+        if (p.y < -30) { particles[idx] = randomParticle(); }
+    });
+    if (Math.random() < 0.04 && particles.length < 30) { particles.push(randomParticle()); }
+    requestAnimationFrame(animateParticles);
+}
+animateParticles();
+</script>
+</body>
+</html>
