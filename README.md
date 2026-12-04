@@ -95,3 +95,7 @@ También se revisaron las 1.442 imágenes de `WhatsApp Images`, incluida `Privat
 ## Planes recuperados de amor
 
 45 ideas de citas con filtros, selección al azar, guardadas y realizadas en este navegador, y el cuadernito PDF descargable. Se integraron también 20 fotos, 3 cartas y 5 canciones: el sistema reúne 227 fotos, 5 cartas y 11 canciones. Los originales seleccionados se movieron; el registro está en `docs/traslado-amor.json`. Los documentos fuente conservados en `archivo/amor/` no se incluyen en la publicación.
+
+## Recuerdos recuperados de Micielito
+
+El recorrido «En todos los mundos, te elijo a ti» reúne cuatro aventuras de Minecraft y Sky con selector y ampliación. El regalo de cinco corazones abre la carta original «Ese abrazo que nos debemos», también disponible directamente en las cartas. El sistema reúne ahora 6 cartas; las 227 fotos y 11 canciones se reutilizan sin duplicarlas. Ver `docs/INTEGRACION_COMPARACION.md`.

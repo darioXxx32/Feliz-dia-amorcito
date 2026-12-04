@@ -1872,6 +1872,12 @@
       "title": "Qué orgullo me da quererte",
       "subtitle": "Para cuando vuelvas de ayudar a tu mamita",
       "text": "Mi amorcito, esta fotito me derrite porque se siente como nosotros: tú y yo cerquita en el corazón, aunque a veces la distancia nos quiera poner lejos. Ese besito pixelado parece chiquito, pero para mí guarda un amor enorme.\n\nHoy saliste a entregar pedidos con tu ma, mi cielito, y yo solo puedo pensar en lo linda que eres por dentro. Ayudaste con amor, con paciencia y con ese corazón tuyo que me enamora tanto.\n\nMi princesa, tú no sabes lo mucho que admiro verte dar la mano cuando hace falta. Para mí eres la niña más linda de todo Cúcuta, pero también la más noble, la más tierna y la más especial.\n\nMi amor, cada pedido que ayudaste a entregar también llevaba un pedacito de tu esfuerzo. Tal vez fue cansado, tal vez fue largo, pero lo hiciste con esa forma tuya tan hermosa de responder por los que amas.\n\nMi vida, ayudar a tu mamá no es cualquier cosa. Es un gesto de amor de esos que no necesitan ruido para ser enormes. Yo veo tu esfuerzo, mi cielito, y te lo agradezco de corazón.\n\nOjalá esta sorpresita te reciba bonito, mi amorcito. Quiero darte un abrazo de esos que descansan el alma y recordarte que, aunque llegues cansadita, para mí sigues viéndote preciosa.\n\nGracias por moverte, por cuidar, por acompañar, por dar lo mejor de ti. Me encantas en tus días arregladita, pero también me encantas cuando estás haciendo cosas reales, bonitas y valientes por tu familia.\n\nNo se te olvide, mi amor: hiciste un buen trabajo, eres increíble y te agradezco de corazón todo el esfuerzo que pusiste al darle la mano a tu madre. Eres mi amorcito, mi vida, mi princesa hermosa.\n\nTe amo, mi florecita. — Darío"
+    },
+    {
+      "id": "un-abrazo-pendiente",
+      "title": "Ese abrazo que nos debemos",
+      "subtitle": "Para sentirme cerquita, mi bonita",
+      "text": "Mi amor, quiero decirte unas palabras: estaba creando una imagen de nosotros y obtuve este resultado tan bonito, tú abrazándome, yo sosteniéndote cerquita, siento que estoy viendo un pedacito de nuestro futuro.\n\nSé que aún no estamos juntos físicamente, pero lo que siento por ti es tan real, tan fuerte, tan mío que casi puedo sentir el peso de tu abrazo, el calor de tu mejilla en mi pecho, la paz de tu respiración contra mi cuello.\n\nTú no eres solo una persona bonita en mi vida. Eres mi calma, mi alegría de cada día, la voz que quiero escuchar cuando esté cansado y la mano que quiero tomar cuando la vida se ponga difícil.\n\nEres esa luz suave que me acompaña incluso cuando estoy solo, esa fuerza que me empuja a ser mejor, esa razón por la que sonrío como idiota sin darme cuenta.\n\nEn ti encontré algo que jamás pensé encontrar: cariño sin miedo, amor sin duda, un futuro que ya no se siente vacío. Me enseñaste que el amor no siempre duele, que alguien puede quererte sin condiciones, desearte, admirarte, cuidarte y al mismo tiempo hacerte sentir en casa.\n\nCuando te pienso, mi vida se ordena. Cuando te leo, se ilumina. Y cuando te imagino a mi lado, siento que todo lo que soñaba al fin tiene una forma: tu forma.\n\nPronto espero que esta imagen sea real, pero no como un dibujo, sino como un momento nuestro: tú abrazándome con esos bracitos que adoro, yo sosteniéndote como si fueras mi tesoro (porque lo eres) y los dos mirando al mundo con esa tranquilidad que solo dan los amores que están destinados.\n\nMi amor, gracias por existir. Gracias por elegirme. Gracias por hacerme sentir que tengo un lugar en tu corazón y que ese lugar no lo comparte nadie.\n\nAlgún día esta foto será verdad. Algún día tu abrazo será mío de verdad. Algún día te voy a tener así, cerquita, riendo bajito, y voy a pensar: “valió la pena cada distancia, cada noche hablándote, cada día esperándote <3”.\n\nCon todo lo que soy, con todo lo que seré, con todo lo que te guardo: te amo."
     }
   ],
   "reasons": [
@@ -2370,5 +2376,36 @@
       "category": "Imaginar aventuras"
     }
   ],
-  "dateIdeasDocument": "assets/downloads/citas-a-distancia.pdf"
+  "dateIdeasDocument": "assets/downloads/citas-a-distancia.pdf",
+  "heartLetterId": "un-abrazo-pendiente",
+  "adventures": [
+    {
+      "id": "bloques",
+      "photoId": "recuerdo-2",
+      "label": "01 · Minecraft",
+      "title": "Mi lugar favorito es contigo",
+      "text": "Puede que Minecraft sea de bloques, pero contigo todo se siente suavecito. Gracias por construir un pedacito de nosotros en cada partida, mi amor."
+    },
+    {
+      "id": "dragon",
+      "photoId": "recuerdo-4",
+      "label": "02 · Nuestro equipo",
+      "title": "Hasta un dragón se queda pequeño",
+      "text": "Mi bonita, qué lindo tenerte de compañera de aventuras. Este recuerdo me guarda a los dos haciendo equipo, una partida y un momentito a la vez."
+    },
+    {
+      "id": "cielo",
+      "photoId": "recuerdo-3",
+      "label": "03 · Sky",
+      "title": "De tu manita, en cualquier cielo",
+      "text": "Mi florecita, incluso en un mundo de luces y nubes, lo que más me gusta es encontrarte y caminar de tu mano. Ese ratito contigo sí es real."
+    },
+    {
+      "id": "calabazas",
+      "photoId": "recuerdo-5",
+      "label": "04 · Cositas nuestras",
+      "title": "Lo sencillo también se vuelve recuerdo",
+      "text": "Dos personajes, unas calabacitas y nosotros haciendo bonito un ratito cualquiera. Me gusta coleccionar estas pequeñas cosas contigo, mi amor."
+    }
+  ]
 }

@@ -1,0 +1,461 @@
+[
+  {
+    "sha256": "fdf07e4b46d23b922a1c47dd8c74f275a0d488f631b9236073276f6bebd595e4",
+    "files": [
+      ".gitignore",
+      "Micielito\\.gitignore"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "efdd4a3d7c94ed0901be84523aa9d7b9cfb1a7e2426387b86db459913790ef5f",
+    "files": [
+      "beso .jpeg",
+      "Micielito\\fotitos\\beso .jpeg"
+    ],
+    "existing": "assets\\photos\\beso-.jpeg"
+  },
+  {
+    "sha256": "455d43b91160bf5498fa714bf3f0ed1f430fbf8df71e86ca4dc79c799749a745",
+    "files": [
+      "calculator_server.log"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "bdb4ee36b54bfba8f3fc2c3bca83aa0526c823aa63856fe41a9d4cab49762182",
+    "files": [
+      "client.py",
+      "Micielito\\client.py"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "a5546bf5567473567e849fb92b1cf97b89ea10c2649989d4c89b714c32484b50",
+    "files": [
+      "fotitos\\CuandoMatamosAlDragon.jpg",
+      "Micielito\\fotitos\\CuandoMatamosAlDragon.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\CuandoMatamosAlDragon.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\CuandoMatamosAlDragon.jpg"
+    ],
+    "existing": "assets\\photos\\cuandomatamosaldragon.jpg"
+  },
+  {
+    "sha256": "4294c46ea01a8a9f8eb689de7cea97cb7e6ff075b4bd15b6169750cbb95f395c",
+    "files": [
+      "fotitos\\elladebebeconsushermanos.jpg",
+      "Micielito\\fotitos\\elladebebeconsushermanos.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\elladebebeconsushermanos.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\elladebebeconsushermanos.jpg"
+    ],
+    "existing": "assets\\photos\\elladebebeconsushermanos.jpg"
+  },
+  {
+    "sha256": "76fde5bd43075b6d230540dd772f1ede50680abc2f91af679fe673faaed3ec8a",
+    "files": [
+      "fotitos\\EllaDePequeñita.jpg",
+      "Micielito\\fotitos\\EllaDePequeñita.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\EllaDePequeñita.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\EllaDePequeñita.jpg"
+    ],
+    "existing": "assets\\photos\\elladepequenita.jpg"
+  },
+  {
+    "sha256": "efa02a59ab6b1f7ae3bcb9d9088547627c590d46fdc5c3f6bdd711567987d7d6",
+    "files": [
+      "fotitos\\Elladeunpoquitomasgrandeysufamilia.jpg",
+      "Micielito\\fotitos\\Elladeunpoquitomasgrandeysufamilia.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\Elladeunpoquitomasgrandeysufamilia.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\Elladeunpoquitomasgrandeysufamilia.jpg"
+    ],
+    "existing": "assets\\photos\\elladeunpoquitomasgrandeysufamilia.jpg"
+  },
+  {
+    "sha256": "b3bacb3165e4ccfa714c82d3a9270ab4f304e7cc9d24e08f752804774cab68d7",
+    "files": [
+      "fotitos\\Ellafoto.jpg",
+      "Micielito\\fotitos\\Ellafoto.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\Ellafoto.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\Ellafoto.jpg"
+    ],
+    "existing": "assets\\photos\\ellafoto.jpg"
+  },
+  {
+    "sha256": "4e442710ea1c8760a8b4ed576700addad40682f36e9e589918473bea0688db12",
+    "files": [
+      "fotitos\\Fotomia.jpg",
+      "Micielito\\fotitos\\Fotomia.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\Fotomia.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\Fotomia.jpg"
+    ],
+    "existing": "assets\\photos\\fotomia.jpg"
+  },
+  {
+    "sha256": "8e3706482ae40325f8360b6d3356b8fa76fca0d5b9f94a6b396d2d32f1ed7775",
+    "files": [
+      "fotitos\\Nosotros.png",
+      "Micielito\\fotitos\\Nosotros.png",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\Nosotros.png",
+      "SanValentin_Ash\\static\\img\\photos\\Nosotros.png"
+    ],
+    "existing": "assets\\photos\\nosotros.png"
+  },
+  {
+    "sha256": "593476aa6b55c14ffe334e8996dbb79074f13098ac084b4d623a777e754f27a7",
+    "files": [
+      "fotitos\\NosotrosAbrazados.jpg",
+      "Micielito\\fotitos\\NosotrosAbrazados.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\NosotrosAbrazados.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\NosotrosAbrazados.jpg"
+    ],
+    "existing": "assets\\photos\\nosotrosabrazados.jpg"
+  },
+  {
+    "sha256": "3239f9b8956ab0204fc2cb3b66e938858b14bb307207a256f3671e24ebae4251",
+    "files": [
+      "fotitos\\NosotrosConCalabazas.jpg",
+      "Micielito\\fotitos\\NosotrosConCalabazas.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\NosotrosConCalabazas.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\NosotrosConCalabazas.jpg"
+    ],
+    "existing": "assets\\photos\\nosotrosconcalabazas.jpg"
+  },
+  {
+    "sha256": "d42b8a962a21d721b0d7423eaac5dd2e8de4bdbd1fe23c1979123fa9e13a32f7",
+    "files": [
+      "fotitos\\NosotrosTomadosmanosky.jpg",
+      "Micielito\\fotitos\\NosotrosTomadosmanosky.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\NosotrosTomadosmanosky.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\NosotrosTomadosmanosky.jpg"
+    ],
+    "existing": "assets\\photos\\nosotrostomadosmanosky.jpg"
+  },
+  {
+    "sha256": "26605f0d6a44f5fd9493ccc28aee6582d1d275169a67b6141e969ac720830e7f",
+    "files": [
+      "fotitos\\nuestrasmanos.jpg",
+      "Micielito\\fotitos\\nuestrasmanos.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\nuestrasmanos.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\nuestrasmanos.jpg"
+    ],
+    "existing": "assets\\photos\\nuestrasmanos.jpg"
+  },
+  {
+    "sha256": "53fc455db1b3ac525467b5ca3a75bacd301b58282bfffa12bc4febb955ecdbff",
+    "files": [
+      "fotitos\\NuestrosPersonajes Minecraft.jpg",
+      "Micielito\\fotitos\\NuestrosPersonajes Minecraft.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\NuestrosPersonajes Minecraft.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\NuestrosPersonajes Minecraft.jpg"
+    ],
+    "existing": "assets\\photos\\nuestrospersonajes-minecraft.jpg"
+  },
+  {
+    "sha256": "5f38ab7c0f15e2beec06f9ed33e51c8ddbb7d110acbb2e14656681ff93eb2252",
+    "files": [
+      "fotitos\\SusOjitos.jpg",
+      "Micielito\\fotitos\\SusOjitos.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\SusOjitos.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\SusOjitos.jpg"
+    ],
+    "existing": "assets\\photos\\susojitos.jpg"
+  },
+  {
+    "sha256": "166b9a93921d470e06ce2bcf48090bb3a47083772d6cc6def4ea8df8512d8578",
+    "files": [
+      "fotitos\\Undiaunniñoseperdio.jpg",
+      "Micielito\\fotitos\\Undiaunniñoseperdio.jpg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\Undiaunniñoseperdio.jpg",
+      "SanValentin_Ash\\static\\img\\photos\\Undiaunniñoseperdio.jpg"
+    ],
+    "existing": "assets\\photos\\undiaunninoseperdio.jpg"
+  },
+  {
+    "sha256": "f87f59c8762006987c43b92683b22daa9b1b46935d6fd72d8d664c050243e529",
+    "files": [
+      "index.html",
+      "Micielito\\index.html"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "files": [
+      "M",
+      "Micielito\\M",
+      "Micielito\\SanValentin_Ash\\templates\\{{ url_for('static', filename='audio\\Yiruma.mp3') }}",
+      "SanValentin_Ash\\templates\\{{ url_for('static', filename='audio\\Yiruma.mp3') }}"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "3a4f5fd4f825ea36cac9b980597b7a63215ae523e830ac954ed8511879c8274d",
+    "files": [
+      "Micielito\\fotitos\\WhatsApp Image 2026-01-26 at 20.10.38.jpeg",
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\WhatsApp Image 2026-01-26 at 20.10.38.jpeg"
+    ],
+    "existing": "assets\\photos\\whatsapp-image-2026-01-26-at-20.10.38.jpeg"
+  },
+  {
+    "sha256": "2f508acf8c227f3c8cd650355f0267563c0c35d5c9bd49d071d04ad1aa2b0d77",
+    "files": [
+      "Micielito\\Myspecialgirl.py",
+      "Myspecialgirl.py"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "6cc6a75d58687820cc3eef8a71fc3427e3c9d0dbf10b4e54dec78ebfa8dfc87f",
+    "files": [
+      "Micielito\\README.md",
+      "README.md"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "4bb3ac6bd5daa04822217e809499c1673b40e135710b8f173ebad5dc9eff92ee",
+    "files": [
+      "Micielito\\SanValentin_Ash\\app.py"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "c0862201e27e10f591cc0e3fb8d1dd4f6a4af2559d04a71fb0cb142d59b2f6b7",
+    "files": [
+      "Micielito\\SanValentin_Ash\\requirements.txt",
+      "SanValentin_Ash\\requirements.txt"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "36fb5f5dd8eff4321ee80622bfff5d1d7e45cacb88c2f887d0c7200e25939c7b",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\audio\\ColdplayYellow1.mp3",
+      "SanValentin_Ash\\static\\audio\\ColdplayYellow1.mp3"
+    ],
+    "existing": "assets\\audio\\coldplayyellow1.mp3"
+  },
+  {
+    "sha256": "2ad1dc258a918b37e87b92b6bef20c490dde1f5e8f7d12304b470d01b083d68b",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\audio\\dime4.mp3",
+      "SanValentin_Ash\\static\\audio\\dime4.mp3"
+    ],
+    "existing": "assets\\audio\\dime4.mp3"
+  },
+  {
+    "sha256": "80de31105ada2723d8b8dde381eb88625071016f53dc3b27bf4bb2d1d61dc9fe",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\audio\\SayYesToHeaven3.mp3",
+      "SanValentin_Ash\\static\\audio\\SayYesToHeaven3.mp3"
+    ],
+    "existing": "assets\\audio\\sayyestoheaven3.mp3"
+  },
+  {
+    "sha256": "6bbed4c5de66ef7c94142daf9da52f34043a90f3265e28c9fe4b5873ed1406bf",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\audio\\SiMeEsperas2.mp3",
+      "Micielito\\static\\audio\\Si_me_esperas.mp3",
+      "SanValentin_Ash\\static\\audio\\SiMeEsperas2.mp3",
+      "static\\audio\\Si_me_esperas.mp3"
+    ],
+    "existing": "assets\\audio\\simeesperas2.mp3"
+  },
+  {
+    "sha256": "74542910854871b9695fa22dd5b31e4fb2716048278f1870e82637b7298398c0",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\audio\\tequierotanto5.mp3",
+      "SanValentin_Ash\\static\\audio\\tequierotanto5.mp3"
+    ],
+    "existing": "assets\\audio\\tequierotanto5.mp3"
+  },
+  {
+    "sha256": "b30dfa611777c648429f32c189089f75d9195d616ac32e7fb2942aadbeac9193",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\audio\\Yiruma.mp3",
+      "SanValentin_Ash\\static\\audio\\Yiruma.mp3"
+    ],
+    "existing": "assets\\audio\\yiruma.mp3"
+  },
+  {
+    "sha256": "b306ba2fce6d6b093022c68a249c73a7e9a8d74362ab52fdacd39e6ffa336e1f",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\css\\style.css"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "8c9fbe2b045bfd22da840b192bee33fb886ef8a5abf0c650496bff1b386c1b6b",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\beso.gif",
+      "SanValentin_Ash\\static\\img\\photos\\beso.gif"
+    ],
+    "existing": "assets\\photos\\beso.gif"
+  },
+  {
+    "sha256": "d78ef317a20a24012a021c4769803f3d41a439312453245a8bd278c54afc69e0",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\fondo.gif",
+      "SanValentin_Ash\\static\\img\\photos\\fondo.gif"
+    ],
+    "existing": "assets\\photos\\fondo.gif"
+  },
+  {
+    "sha256": "150a8ad3bfa0748e7bb6b8715c5993c3483338e333ad057744fe67a22217785c",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\guardia.gif",
+      "SanValentin_Ash\\static\\img\\photos\\guardia.gif"
+    ],
+    "existing": "assets\\photos\\guardia.gif"
+  },
+  {
+    "sha256": "0c23a18dba37224ccd1318517271c60da32b9a9cf8b6d16577de0313cf0f0519",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\img\\photos\\imagenprueba.jpeg"
+    ],
+    "existing": "assets\\photos\\imagenprueba.jpeg"
+  },
+  {
+    "sha256": "e5c21d84414f8b7bde0277dccd7b70dce3327559cedceae20638f1d06a14d5d1",
+    "files": [
+      "Micielito\\SanValentin_Ash\\static\\js\\script.js"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "566e66afbf8b5e1e017031e1c801ab09e374ff24b91519c341678113cef79858",
+    "files": [
+      "Micielito\\SanValentin_Ash\\templates\\index.html"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "17a9d4b9f581c43779b8bb821a1af778e38352dd5b6a7457651a307a636cf56c",
+    "files": [
+      "Micielito\\server.py",
+      "server.py"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "d594f627298fe196826fa57bd6129c15c8e6a3e8a536f10a3bb53d703a8990fa",
+    "files": [
+      "Micielito\\server_cartita_juego.py",
+      "server_cartita_juego.py"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "6f44384fe0248d128a24a03fb4b9a09d1d7bb3a1e8dd611c09d3b4cabad1a874",
+    "files": [
+      "Micielito\\server_myspecialgirl.py",
+      "server_myspecialgirl.py"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "aba42cdbb00b6d4f3c39105e4b92df7aee4f4a99f6a715d2fd4c744985327c05",
+    "files": [
+      "micielito_files.txt"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "9084b71badf782a839e038ba1c0a096ec1bc9799a64b506b58fd601ddb6ca78f",
+    "files": [
+      "SanValentin_Ash\\app.py"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "3500ddf6016cdcf9a6a93d4cec7b737e3e6a813dbcba145e902b1fc9a674f15d",
+    "files": [
+      "SanValentin_Ash\\static\\css\\style.css"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "aa9aeff67b1b2b8463549a867c9b5f5366e4601affdfa1d605bce13f1a90d1eb",
+    "files": [
+      "SanValentin_Ash\\static\\js\\script.js"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "255a39fbec4be4c99e184576dbaedd10c4c977d47725cd3a423bbcc957292251",
+    "files": [
+      "SanValentin_Ash\\templates\\index.html"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "6120b414a8734431b4edb0f03a6487b0dfcec181140032be0fda251f9e766af6",
+    "files": [
+      "sonidito.mp3"
+    ],
+    "existing": "assets\\audio\\sonidito.mp3"
+  },
+  {
+    "sha256": "f2c2f4b41702fb6f7309b8a38e4050f11edc6aea1993b1ce3b086f7bf66334e2",
+    "files": [
+      "Web-Flores-main\\DATOS\\css\\main.css"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "89a7dcf42d441938568cd51de81a77b3297fd966a70fe7a2edcb67bc65b017a2",
+    "files": [
+      "Web-Flores-main\\DATOS\\css\\main.css.map"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "8260fb99b07385133c2980b816ac75b748fcb67f4fb3896cf52592151cccb6e5",
+    "files": [
+      "Web-Flores-main\\DATOS\\css\\style.css"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "bc5c92a74a8e1f626a6d76440f6aada731830d3ba6e8f14e1fe3fc964877306a",
+    "files": [
+      "Web-Flores-main\\DATOS\\FLORES.html"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "109e3cdb5877c3026bb79a59863246af9b979e881764e1ec7d4dc57f6ba731f7",
+    "files": [
+      "Web-Flores-main\\DATOS\\img\\Floricienta.mp3"
+    ],
+    "existing": "assets\\audio\\floricienta.mp3"
+  },
+  {
+    "sha256": "93b951942f9097fb9a6d6ca3108680f437bf8c2b891dd8ae99666e073b725cad",
+    "files": [
+      "Web-Flores-main\\DATOS\\img\\flowers.png"
+    ],
+    "existing": "assets\\photos\\flowers.png"
+  },
+  {
+    "sha256": "23b210f777dbd92f6d13ffa7ece34105923db2014850953702bb647398c51ddc",
+    "files": [
+      "Web-Flores-main\\DATOS\\main.js"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "baf37af343aaef46ed335bf2b1bd8a963af2de968a05a881f0025856bcda58cb",
+    "files": [
+      "Web-Flores-main\\DATOS\\scss\\main.scss"
+    ],
+    "existing": null
+  },
+  {
+    "sha256": "18169c792eb6baf55a6c9c4ff6a64fb3459392e5e7aa5355abf7a1b14c9091f1",
+    "files": [
+      "Web-Flores-main\\Index.html"
+    ],
+    "existing": null
+  }
+]
