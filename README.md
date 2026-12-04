@@ -14,6 +14,12 @@ Abre http://127.0.0.1:4173. Para el taller: http://127.0.0.1:4173/editor.html. U
 
 Si PowerShell bloquea `npm.ps1`, utiliza `npm.cmd run dev`, `npm.cmd run check` y `npm.cmd run build`.
 
+## Bienvenida y música
+
+Al abrir la página aparece primero una cartita para Ashley con un corazón animado y un mensaje sobre sus recuerdos y sus hijitos de cuatro patitas. **Abrir nuestros recuerdos** da entrada al álbum. El mensaje está en `index.html` y no inicia audio automáticamente.
+
+El reproductor tiene un diseño oscuro, portadas tomadas de sus recuerdos, un disco y barras que se animan durante la reproducción, progreso, volumen, anterior/siguiente, modo aleatorio y repetición de canción. Cuando empieza la música aparece un reproductor pequeño que la mantiene accesible mientras recorres las fotos. El corazón guarda canciones favoritas en este navegador. Los controles y ambos reproductores usan un único elemento de audio; las animaciones se pausan al detenerlo y respetan la preferencia de movimiento reducido.
+
 ## Publicar en GitHub Pages
 
 1. Sube los archivos de esta versión a la rama `main` del repositorio `darioXxx32/Feliz-dia-amorcito`.

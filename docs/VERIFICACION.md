@@ -30,3 +30,12 @@ Verificada también el 4 de diciembre de 2026:
 - El editor conserva mascotas, regalos y destacados en la exportación. Mantiene descripciones y vínculos al editar texto y limpia los vínculos cuando se elimina o cambia una fotografía.
 - `npm.cmd run check` y `npm.cmd run build` correctos. Sin errores JavaScript ni respuestas locales 404 durante el recorrido de navegador.
 - El artefacto de Pages no incluye las hojas de contacto, el índice completo de WhatsApp ni los documentos de revisión.
+
+## Bienvenida y reproductor animado
+
+- La carta y el corazón aparecen antes de que el álbum sea visible. El botón permite entrar; no inicia audio automáticamente.
+- Reproducción real de los MP3 en Chromium: tiempo avanzando, duración cargada y animaciones activas. Pausar detiene las barras y el disco; el botón del reproductor pequeño controla el mismo audio.
+- Comprobados progreso con salto de posición, volumen, anterior/siguiente, modo aleatorio, repetición al finalizar, cambio desde la lista y persistencia local de favoritos tras recargar.
+- Sin desbordamiento horizontal en los anchos 320, 390, 768 y 1440. Verificada la preferencia de movimiento reducido para el corazón.
+- Repetido el recorrido del álbum de 208 recuerdos y del editor después de añadir la bienvenida: conserva filtros, nombres, detalles y exportación.
+- Sintaxis, rutas, contenido y generación de `dist/` correctos. Sin errores JavaScript ni recursos locales faltantes durante los recorridos.
