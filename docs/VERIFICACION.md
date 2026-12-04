@@ -55,3 +55,15 @@ Ante el reporte de que en PC persistía el corazón gigante, se integraron los e
 - En navegador: segundos actualizándose, total de días tras medianoche, progreso anual, cuenta regresiva y efecto de 18 corazones con limpieza de partículas tras la animación.
 - Sin desbordamientos en 320, 390, 768 y 1440 píxeles. El modo de movimiento reducido mantiene el contador, elimina partículas y desactiva el latido.
 - Sintaxis, datos, rutas y compilación correctos. El nuevo script participa del versionado automático de recursos.
+
+## Fallo de publicación de Pages
+
+La ejecución [47433205625](https://github.com/darioXxx32/Feliz-dia-amorcito/actions/runs/47433205625) pasó las comprobaciones, compiló y subió el artefacto de 77,4 MB. El servidor aceptó el despliegue y devolvió `Deployment failed, try again later` al consultar su estado. El aviso de Node 20 figuraba como advertencia independiente.
+
+Se reejecutaron los trabajos fallidos mediante el conector de GitHub. El trabajo 145404566172 terminó con éxito, incluido el paso de publicación. Se observaron también ejecuciones del publicador automático de Pages y del workflow personalizado sobre el mismo commit; se recomienda configurar GitHub Actions como única fuente. Los registros no concretan la causa interna del fallo inicial.
+
+Se dejó preparado localmente el workflow con checkout 7.0.1, setup-node 7.2.0, configure-pages 6.0.0, upload-pages-artifact 5.0.0 y deploy-pages 5.0.1, verificando sus manifiestos oficiales y su compatibilidad con Node 24. Las comprobaciones y la compilación locales pasaron. Esta actualización del workflow aún requiere subirse al repositorio; el reintento exitoso utilizó el workflow que ya estaba publicado.
+
+## Sobrecitos, constelación y juego de memoria
+
+Se comprobaron en Chromium los cuatro sobres, el cambio de notita y el guardado persistente tras recargar. La constelación muestra seis estrellas y distingue a Panchito, de mi amor, de Pancha, de Darío. El juego genera doce cartas con seis parejas, resuelve coincidencias, cuenta intentos y permite reiniciar incluso durante la espera de una pareja fallida sin voltear cartas de la nueva partida. Se completó una partida en seis intentos. Sin errores JavaScript ni desbordamiento horizontal en 320, 390, 768 y 1440 píxeles. La constelación respeta movimiento reducido.

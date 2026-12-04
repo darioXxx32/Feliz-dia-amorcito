@@ -26,6 +26,12 @@ El contador usa el **21 de octubre de 2025**, guardado en `profile.since`, y la 
 
 Los números se animan cuando cambian, el total de días aparece contando y el corazón se puede tocar para soltar besitos. Las tarjetas aparecen suavemente al entrar en pantalla y la polaroid responde al cursor. Las animaciones respetan el movimiento reducido; el reloj deja de actualizarse mientras la pestaña está oculta y recupera la hora al volver. Al no conocer una hora exacta de inicio, se cuenta desde las 00:00 del día indicado en Ecuador.
 
+## Más cositas para descubrir
+
+- **Sobrecitos de cariño:** cuatro momentos para abrir: cuando me extrañes, si tu día pesa, para sonreír y antes de dormir. Cada sobre tiene dos notitas; se puede pasar a la siguiente y guardar las favoritas en ese navegador. Los textos están en `surprises`, dentro de `data/content.json`.
+- **Nuestra constelación:** los seis hijitos forman un cielo interactivo. Al tocar una estrella aparecen su foto, su nombre y un pequeño detalle, respetando los dueños y nombres confirmados.
+- **Encuentra a la pandillita:** juego de memoria de doce cartas con las fotos reales de los seis gatos. Se cuentan los intentos y las parejas; cada nueva partida mezcla las cartas. La partida vive solo en la página abierta.
+
 ## Publicar en GitHub Pages
 
 1. Sube los archivos de esta versión a la rama `main` del repositorio `darioXxx32/Feliz-dia-amorcito`.
@@ -33,7 +39,9 @@ Los números se animan cuando cambian, el total de días aparece contando y el c
 3. En **Actions**, ejecuta **Publicar nuestro rincón**, o haz un nuevo push a `main`.
 4. Cuando termine, la dirección prevista es https://darioxxx32.github.io/Feliz-dia-amorcito/ . El enlace definitivo lo entrega el despliegue de GitHub.
 
-El workflow comprueba el contenido, genera `dist/` y publica únicamente la web y sus recursos. `docs/`, los scripts y los inventarios no se incluyen en el artefacto de Pages. También puedes servir directamente la raíz usando la opción de publicar desde la rama `main`, carpeta `/`, sin el workflow.
+El workflow comprueba el contenido, genera `dist/` y publica únicamente la web y sus recursos. `docs/`, los scripts y los inventarios no se incluyen en el artefacto de Pages. Usa **GitHub Actions** como única fuente de publicación en Settings → Pages para evitar dos procesos intentando publicar el mismo cambio.
+
+Si aparece `Deployment failed, try again later` después de subir el artefacto, abre la ejecución fallida y usa **Re-run failed jobs**. El 4 de diciembre de 2026 ocurrió ese error en el servidor de publicación: el reintento de la ejecución 47433205625 terminó correctamente. El aviso de Node 20 se corrigió en la configuración local con acciones que utilizan Node 24. La concurrencia conserva una publicación que ya esté en curso.
 
 Referencia: [documentación oficial de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 

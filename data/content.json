@@ -1856,5 +1856,43 @@
       "sha256": "3e22220b7ca35f40269cfe7c47f962c2c83e7ceaf5ad93f805693556c052903d",
       "reason": "Darío confirmó que la persona de esta foto no es su pareja. No volver a incorporarla."
     }
+  ],
+  "surprises": [
+    {
+      "id": "te-extrano",
+      "label": "Cuando me extrañes",
+      "title": "Aquí tienes un poquito de mí, mi amor.",
+      "messages": [
+        "Si hoy me extrañas, imagina que llego despacito, te abrazo y me quedo un ratito sin decir nada. La distancia no me quita las ganas de estar contigo.",
+        "Mira todo lo que ya guardamos aquí, mi bonita. Entre una partida, una canción y una fotito, encontramos maneras de sentirnos cerquita."
+      ]
+    },
+    {
+      "id": "dia-pesado",
+      "label": "Si tu día pesa",
+      "title": "Puedes descansar un ratito, mi florecita.",
+      "messages": [
+        "No tienes que resolverlo todo en este instante. Me gusta acompañarte también en los días cansados, cuando solo quieres un abrazo y un poquito de calma.",
+        "Estoy orgulloso de tus pasitos, incluso de los que parecen pequeños. Mi cariño por ti no depende de cuántas cosas logres hoy, mi amor."
+      ]
+    },
+    {
+      "id": "sonrisa",
+      "label": "Para sacarte una sonrisa",
+      "title": "Un asunto muy serio, mi bonita…",
+      "messages": [
+        "Después de revisar todos los archivos de este corazón, el resultado sigue siendo el mismo: tú eres mi Player 2 favorita. Y la pandillita tiene permiso para interrumpir la partida.",
+        "Si nuestro amor fuera Minecraft, seguiría eligiéndote aunque solo nos quedara una casita de tierra. El hogar sería encontrarte dentro, mi amor."
+      ]
+    },
+    {
+      "id": "buenas-noches",
+      "label": "Antes de dormir",
+      "title": "Descansa bonito, mi amor.",
+      "messages": [
+        "Que esta noche te encuentre sintiéndote querida. Te dejo un besito en la frente y un abrazo de esos que no tienen prisa. Buenas noches, mi florecita.",
+        "Por hoy podemos dejar los pendientes a un lado. Me quedo con lo bonito de haberte elegido otro día. Hasta mañana, mi bonita."
+      ]
+    }
   ]
 }
