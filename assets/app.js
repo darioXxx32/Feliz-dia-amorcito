@@ -26,6 +26,7 @@ async function init(){
  for(const letter of data.letters){const b=make('button','letter-card');const body=make('span');body.append(make('h3','',letter.title),make('p','',letter.subtitle));b.append(make('span','letter-icon','✉'),body);b.addEventListener('click',()=>{$('letter-title').textContent=letter.title;$('letter-text').textContent=letter.text;openDialog($('letter-viewer'));});$('letters').append(b);}
  initMusic(data);
  initMemories(data,photoId=>{viewerPhotos=data.gallery;showPhoto(viewerPhotos.findIndex(p=>p.id===photoId));openDialog($('viewer'));});
+ initArcade(data);
  initDates(data);
  initPlayful(data);
  initLivingDetails();

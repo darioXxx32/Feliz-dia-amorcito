@@ -99,3 +99,15 @@ También se revisaron las 1.442 imágenes de `WhatsApp Images`, incluida `Privat
 ## Recuerdos recuperados de Micielito
 
 El recorrido «En todos los mundos, te elijo a ti» reúne cuatro aventuras de Minecraft y Sky con selector y ampliación. El regalo de cinco corazones abre la carta original «Ese abrazo que nos debemos», también disponible directamente en las cartas. El sistema reúne ahora 6 cartas; las 227 fotos y 11 canciones se reutilizan sin duplicarlas. Ver `docs/INTEGRACION_COMPARACION.md`.
+
+## Compartir nuestros planes
+
+Cada cita permite elegir un día opcional y escribir una nota antes de compartirla por WhatsApp. Se abre WhatsApp con la invitación preparada; la persona elige el chat y confirma el envío. «Compartir…» abre el menú nativo cuando está disponible y copia la invitación si el navegador no lo ofrece. «Copiar invitación» y la vista previa siguen disponibles. El enlace incluye `?plan=cita-N#nuestra-cita` para abrir la idea elegida tras la bienvenida. Se conserva la ruta real del sitio, incluido el subdirectorio de GitHub Pages. La nota y el día van en el mensaje, no se publican en la web ni crean una reserva o recordatorio. El catálogo filtra por categoría/guardadas y muestra selección, guardadas y realizadas.
+
+Referencias: [WhatsApp: clic para chatear](https://faq.whatsapp.com/5913398998672934/) y [Web Share API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Share_API).
+
+## Club de las partiditas bonitas
+
+La sección `#arcade` reúne tres minijuegos: atrapar ocho besitos sin reloj, cinco preguntas sobre nuestra historia y ordenar cuatro palabras de amor. Cada juego permite volver a empezar. Las pestañas se controlan también con flechas, Inicio y Fin; las respuestas se eligen con botones accesibles. Los juegos no requieren backend ni guardan puntuaciones.
+
+El menú Explorar añade ocho accesos, una ruta sorpresa y modo tranquilito persistente en este navegador. Se cierra con su botón, Escape, al elegir un destino o al pulsar fuera. La lluvia de besitos limita las partículas y las retira después de la animación. El modo tranquilito reduce animaciones CSS y desactiva estas partículas; se respeta además la preferencia de movimiento reducido del sistema. La decoración de la portada se recorta dentro de la sección para evitar desbordamiento en pantallas intermedias.
