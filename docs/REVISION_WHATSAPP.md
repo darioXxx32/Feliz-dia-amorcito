@@ -7,13 +7,13 @@ Carpeta de origen: `C:\Users\User\Downloads\WhatsApp Images`, incluida `Private/
 - **1.442 imágenes** encontradas: 1.077 en la raíz y 365 en `Private/`.
 - **1.437 archivos únicos** por SHA-256; 5 duplicados exactos.
 - Inspección visual de las imágenes únicas en **23 hojas numeradas**. Los retratos candidatos y las fotos de gatos dudosas también se revisaron en láminas más grandes. Las fotos concretas usadas para preguntar los nombres se abrieron individualmente.
-- **198 imágenes nuevas importadas**, manteniendo los 10 recuerdos originales: el álbum tiene **208 recuerdos**.
+- **197 imágenes nuevas importadas**, manteniendo los 10 recuerdos originales: el álbum tiene **207 recuerdos**.
 
 | Selección nueva | Cantidad |
 | --- | ---: |
 | Gatitos | 83 |
 | Detalles cotidianos y objetos | 50 |
-| Fotos individuales y detalles de Ashley, con el contexto proporcionado por Darío | 42 |
+| Fotos individuales y detalles de Ashley, con el contexto proporcionado por Darío | 41 |
 | Recuerdos de Sky | 16 |
 | Recuerdos de Minecraft | 7 |
 

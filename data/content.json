@@ -5,7 +5,13 @@
     "author": "Darío",
     "nickname": "mi koalita",
     "since": "2025-10-21",
-    "hero": "assets/photos/nosotrosabrazados.jpg"
+    "hero": "assets/photos/nosotrosabrazados.jpg",
+    "affectionateName": "mi amor",
+    "endearments": [
+      "mi amor",
+      "mi florecita",
+      "mi bonita"
+    ]
   },
   "entries": [
     {
@@ -23,8 +29,8 @@
       "image": "assets/photos/wa-img-20261031-wa0062.jpg",
       "title": "Mi personita favorita",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley recostada, con un peluche y otros objetos cerca.",
-      "category": "Ashley"
+      "alt": "mi florecita recostada, con un peluche y otros objetos cerca.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260610-wa0082",
@@ -74,7 +80,7 @@
       "image": "assets/photos/wa-img-20260813-wa0042.jpg",
       "title": "Cielito, tu osito",
       "text": "Cielito, el osito que te regalé, con su gorrito rojo. Un pequeño abrazo que se queda contigo.",
-      "alt": "Cielito, el osito que Darío le regaló a Ashley, con un pequeño sombrero rojo tejido.",
+      "alt": "Cielito, el osito que Darío le regaló a mi florecita, con un pequeño sombrero rojo tejido.",
       "category": "Detalles",
       "giftId": "cielito"
     },
@@ -151,21 +157,21 @@
       "image": "assets/photos/susojitos.jpg",
       "title": "Tus ojitos",
       "text": "Me pierdo en esos ojos cada vez que los veo.",
-      "category": "Ashley"
+      "category": "Mi bonita"
     },
     {
       "id": "recuerdo-8",
       "image": "assets/photos/elladepequenita.jpg",
-      "title": "Mini Ash",
+      "title": "Mi bonita de pequeñita",
       "text": "Desde pequeña ya tenías esa carita preciosa.",
-      "category": "Ashley"
+      "category": "Mi bonita"
     },
     {
       "id": "recuerdo-9",
       "image": "assets/photos/ellafoto.jpg",
       "title": "Mi persona favorita",
       "text": "Porque simplemente eres tú, mi koalita.",
-      "category": "Ashley"
+      "category": "Mi bonita"
     },
     {
       "id": "recuerdo-10",
@@ -1360,328 +1366,320 @@
       "image": "assets/photos/wa-img-20251003-wa0001.jpg",
       "title": "Ese vestidito negro",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley frente al espejo con un vestido negro.",
-      "category": "Ashley"
+      "alt": "mi florecita frente al espejo con un vestido negro.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20251003-wa0002",
       "image": "assets/photos/wa-img-20251003-wa0002.jpg",
       "title": "Otra miradita al espejo",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Foto de Ashley con un vestido negro frente al espejo.",
-      "category": "Ashley"
+      "alt": "Foto de mi florecita con un vestido negro frente al espejo.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20251003-wa0003",
       "image": "assets/photos/wa-img-20251003-wa0003.jpg",
       "title": "Los detalles del vestido",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Detalle del vestido negro de Ashley.",
-      "category": "Ashley"
+      "alt": "Detalle del vestido negro de mi florecita.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20251008-wa0008",
       "image": "assets/photos/wa-img-20251008-wa0008.jpg",
       "title": "Tu cabello después del agua",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley de perfil con el cabello mojado y una blusa verde.",
-      "category": "Ashley"
+      "alt": "mi florecita de perfil con el cabello mojado y una blusa verde.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20251015-wa0016",
       "image": "assets/photos/wa-img-20251015-wa0016.jpg",
       "title": "Un espejito y tú",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley posando frente a un espejo con un conjunto estampado.",
-      "category": "Ashley"
+      "alt": "mi florecita posando frente a un espejo con un conjunto estampado.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20251129-wa0042",
       "image": "assets/photos/wa-img-20251129-wa0042.jpg",
       "title": "Una foto de tu día",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley frente al espejo con un vestido oscuro.",
-      "category": "Ashley"
+      "alt": "mi florecita frente al espejo con un vestido oscuro.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20251129-wa0049",
       "image": "assets/photos/wa-img-20251129-wa0049.jpg",
       "title": "Un ratito frente al espejo",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Otra foto de Ashley con un vestido oscuro.",
-      "category": "Ashley"
+      "alt": "Otra foto de mi florecita con un vestido oscuro.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20251212-wa0015",
       "image": "assets/photos/wa-img-20251212-wa0015.jpg",
       "title": "Con tu propio estilo",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley posando de lado con un conjunto negro.",
-      "category": "Ashley"
+      "alt": "mi florecita posando de lado con un conjunto negro.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260329-wa0045",
       "image": "assets/photos/wa-img-20260329-wa0045.jpg",
       "title": "Una camisa grandecita",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley frente al espejo con una camisa azul clara.",
-      "category": "Ashley"
+      "alt": "mi florecita frente al espejo con una camisa azul clara.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260402-wa0023",
       "image": "assets/photos/wa-img-20260402-wa0023.jpg",
       "title": "Los ojitos que me encantan",
       "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
-      "alt": "Primer plano de los ojos de Ashley.",
-      "category": "Ashley"
+      "alt": "Primer plano de los ojos de mi florecita.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260404-wa0000",
       "image": "assets/photos/wa-img-20260404-wa0000.jpg",
       "title": "Así, cerquita",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Retrato de Ashley recostada.",
-      "category": "Ashley"
+      "alt": "Retrato de mi florecita recostada.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260507-wa0042",
       "image": "assets/photos/wa-img-20260507-wa0042.jpg",
       "title": "Tu camiseta de dibujitos",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley frente al espejo con una camiseta negra estampada.",
-      "category": "Ashley"
+      "alt": "mi florecita frente al espejo con una camiseta negra estampada.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260512-wa0008",
       "image": "assets/photos/wa-img-20260512-wa0008.jpg",
       "title": "Otra sonrisa guardada",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley frente al espejo con una camiseta de personajes.",
-      "category": "Ashley"
+      "alt": "mi florecita frente al espejo con una camiseta de personajes.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260512-wa0009",
       "image": "assets/photos/wa-img-20260512-wa0009.jpg",
       "title": "Esa carita tuya",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley posando frente al espejo con una camiseta de personajes.",
-      "category": "Ashley"
+      "alt": "mi florecita posando frente al espejo con una camiseta de personajes.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260513-wa0031",
       "image": "assets/photos/wa-img-20260513-wa0031.jpg",
       "title": "Me quedo con tus ojitos",
       "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
-      "alt": "Primer plano de los ojos de Ashley.",
-      "category": "Ashley"
+      "alt": "Primer plano de los ojos de mi florecita.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260513-wa0087",
       "image": "assets/photos/wa-img-20260513-wa0087.jpg",
       "title": "Compañía bien pequeñita",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Detalle de Ashley con una patita de gatito apoyada en el pecho.",
-      "category": "Ashley"
+      "alt": "Detalle de mi florecita con una patita de gatito apoyada en el pecho.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260514-wa0008",
       "image": "assets/photos/wa-img-20260514-wa0008.jpg",
       "title": "Un día de amarillo",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Retrato de Ashley con una camiseta amarilla.",
-      "category": "Ashley"
+      "alt": "Retrato de mi florecita con una camiseta amarilla.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260612-wa0024",
       "image": "assets/photos/wa-img-20260612-wa0024.jpg",
       "title": "Un abrazo con compañía",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley recostada junto a un gatito naranja.",
-      "category": "Ashley"
+      "alt": "mi florecita recostada junto a un gatito naranja.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260722-wa0059",
       "image": "assets/photos/wa-img-20260722-wa0059.jpg",
       "title": "Con tus lentes",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley con lentes redondos y una blusa oscura.",
-      "category": "Ashley"
+      "alt": "mi florecita con lentes redondos y una blusa oscura.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260729-wa0013",
       "image": "assets/photos/wa-img-20260729-wa0013.jpg",
       "title": "Una miradita más",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Retrato cercano de Ashley con un collar.",
-      "category": "Ashley"
+      "alt": "Retrato cercano de mi florecita con un collar.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260810-wa0043",
       "image": "assets/photos/wa-img-20260810-wa0043.jpg",
       "title": "Hasta el brillito del cabello",
       "text": "Hasta un mechoncito bajo la luz encuentra su lugar aquí. Me gusta que me compartas esos detalles.",
-      "alt": "Detalle de un mechón del cabello de Ashley bajo la luz.",
-      "category": "Ashley"
+      "alt": "Detalle de un mechón del cabello de mi florecita bajo la luz.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260810-wa0044",
       "image": "assets/photos/wa-img-20260810-wa0044.jpg",
       "title": "Los colores de tu cabello",
       "text": "Hasta un mechoncito bajo la luz encuentra su lugar aquí. Me gusta que me compartas esos detalles.",
-      "alt": "Ashley mostrando el cabello y sus tonos bajo la luz.",
-      "category": "Ashley"
+      "alt": "mi florecita mostrando el cabello y sus tonos bajo la luz.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260810-wa0046",
       "image": "assets/photos/wa-img-20260810-wa0046.jpg",
       "title": "Me fijo en esas cositas",
       "text": "Hasta un mechoncito bajo la luz encuentra su lugar aquí. Me gusta que me compartas esos detalles.",
-      "alt": "Primer plano de un mechón de cabello de Ashley.",
-      "category": "Ashley"
+      "alt": "Primer plano de un mechón de cabello de mi florecita.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260810-wa0060",
       "image": "assets/photos/wa-img-20260810-wa0060.jpg",
       "title": "Tu carita con lentes",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley con lentes oscuros de marco grueso y una blusa de rayas.",
-      "category": "Ashley"
+      "alt": "mi florecita con lentes oscuros de marco grueso y una blusa de rayas.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260810-wa0061",
       "image": "assets/photos/wa-img-20260810-wa0061.jpg",
       "title": "Rayitas y lentes",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Retrato de Ashley con lentes y una blusa de rayas.",
-      "category": "Ashley"
+      "alt": "Retrato de mi florecita con lentes y una blusa de rayas.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260812-wa0017",
       "image": "assets/photos/wa-img-20260812-wa0017.jpg",
       "title": "Un recuerdo en blanco y negro",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley frente al espejo en una foto en blanco y negro.",
-      "category": "Ashley"
+      "alt": "mi florecita frente al espejo en una foto en blanco y negro.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260825-wa0004",
       "image": "assets/photos/wa-img-20260825-wa0004.jpg",
       "title": "Ojitos de cerquita",
       "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
-      "alt": "Primer plano de los ojos de Ashley en una foto recostada.",
-      "category": "Ashley"
+      "alt": "Primer plano de los ojos de mi florecita en una foto recostada.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260827-wa0000",
       "image": "assets/photos/wa-img-20260827-wa0000.jpg",
       "title": "Un abrazo de peluche",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley abrazando un peluche claro.",
-      "category": "Ashley"
+      "alt": "mi florecita abrazando un peluche claro.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260827-wa0001",
       "image": "assets/photos/wa-img-20260827-wa0001.jpg",
       "title": "Un ratito de calma",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Retrato de Ashley recostada con una mano junto al rostro.",
-      "category": "Ashley"
+      "alt": "Retrato de mi florecita recostada con una mano junto al rostro.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260831-wa0015",
       "image": "assets/photos/wa-img-20260831-wa0015.jpg",
       "title": "Tu outfit del día",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley frente al espejo con una blusa negra y una falda de mezclilla.",
-      "category": "Ashley"
+      "alt": "mi florecita frente al espejo con una blusa negra y una falda de mezclilla.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20260911-wa0031",
       "image": "assets/photos/wa-img-20260911-wa0031.jpg",
       "title": "Una miradita de camino",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Primer plano de los ojos de Ashley con un casco.",
-      "category": "Ashley"
+      "alt": "Primer plano de los ojos de mi florecita con un casco.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261008-wa0024",
       "image": "assets/photos/wa-img-20261008-wa0024.jpg",
       "title": "Tus ojitos, otra vez",
       "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
-      "alt": "Detalle de un ojo de Ashley con un mechón de cabello sobre la cara.",
-      "category": "Ashley"
+      "alt": "Detalle de un ojo de mi florecita con un mechón de cabello sobre la cara.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261023-wa0017",
       "image": "assets/photos/wa-img-20261023-wa0017.jpg",
       "title": "Una foto de tus comienzos",
       "text": "Una fotito de tus comienzos también es parte de tu historia.",
-      "alt": "Fotografía de Ashley cuando era bebé, sostenida en una mano.",
-      "category": "Ashley"
-    },
-    {
-      "id": "wa-img-20261024-wa0006",
-      "image": "assets/photos/wa-img-20261024-wa0006.jpg",
-      "title": "Haciendo tus cositas",
-      "text": "También quiero guardar las cosas que haces, lo que aprendes y los pequeños momentos de tu día.",
-      "alt": "Ashley de pie detrás de una mesa con preparaciones de repostería.",
-      "category": "Ashley"
+      "alt": "Fotografía de mi florecita cuando era bebé, sostenida en una mano.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261028-wa0026",
       "image": "assets/photos/wa-img-20261028-wa0026.jpg",
       "title": "Un detalle de tu outfit",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Foto del conjunto de Ashley con una falda de mezclilla.",
-      "category": "Ashley"
+      "alt": "Foto del conjunto de mi florecita con una falda de mezclilla.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261028-wa0027",
       "image": "assets/photos/wa-img-20261028-wa0027.jpg",
       "title": "Mezclilla y detalles",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Detalle de la falda de mezclilla de Ashley frente al espejo.",
-      "category": "Ashley"
+      "alt": "Detalle de la falda de mezclilla de mi florecita frente al espejo.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261028-wa0030",
       "image": "assets/photos/wa-img-20261028-wa0030.jpg",
       "title": "Otro look para guardar",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley con chaqueta roja y falda de mezclilla frente al espejo.",
-      "category": "Ashley"
+      "alt": "mi florecita con chaqueta roja y falda de mezclilla frente al espejo.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261114-wa0059",
       "image": "assets/photos/wa-img-20261114-wa0059.jpg",
       "title": "Una fotito de uniforme",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Ashley con un uniforme oscuro frente al espejo.",
-      "category": "Ashley"
+      "alt": "mi florecita con un uniforme oscuro frente al espejo.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261120-wa0034",
       "image": "assets/photos/wa-img-20261120-wa0034.jpg",
       "title": "El delineado de tus ojitos",
       "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
-      "alt": "Primer plano del rostro de Ashley con delineado oscuro.",
-      "category": "Ashley"
+      "alt": "Primer plano del rostro de mi florecita con delineado oscuro.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261126-wa0013",
       "image": "assets/photos/wa-img-20261126-wa0013.jpg",
       "title": "Los detalles de tu ropa",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Detalle del outfit de Ashley con una blusa clara y una falda de mezclilla.",
-      "category": "Ashley"
+      "alt": "Detalle del outfit de mi florecita con una blusa clara y una falda de mezclilla.",
+      "category": "Mi bonita"
     },
     {
       "id": "wa-img-20261126-wa0143",
       "image": "assets/photos/wa-img-20261126-wa0143.jpg",
       "title": "El celular, el espejo y tú",
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
-      "alt": "Primer plano del teléfono y la mano de Ashley frente al espejo.",
-      "category": "Ashley"
+      "alt": "Primer plano del teléfono y la mano de mi florecita frente al espejo.",
+      "category": "Mi bonita"
     }
   ],
   "letters": [
@@ -1689,7 +1687,7 @@
       "id": "san-valentin",
       "title": "Un abrazo hecho de palabras",
       "subtitle": "Nuestra carta de San Valentín",
-      "text": "Para Ashly\r\nAmada mía,\r\nHoy, en este primer San Valentín que nos toca celebrar con la distancia de por medio, quiero dejarte algo que no se pierda en la inmediatez de un chat: una confesión larga, una noche escrita, un abrazo hecho de palabras para que lo lleves siempre contigo. No busco impresionar con frases huecas; quiero que sientas, página tras página, lo que siempre intento demostrarte en voz baja: que te veo, que te valoro y que te adoro con una convicción serena y poderosa.\r\nSé lo que llevas encima. Sé de las mañanas en las que te levantas cargada de tareas, de la fatiga que a veces se pega al cuerpo y a la mente, de los días en los que respiras hondo y sigues adelante. Te observo en cada detalle: en cómo organizas tu tiempo, en la forma en que te obligas a seguir, en la valentía de levantarte aunque todo parezca pesado. Esa fuerza tuya  tan silenciosa, tan constante  me desarma y me hace quererte aún más. Quiero que entiendas esto hasta el fondo: admiro tu esfuerzo. Me enamora tu disciplina. Me derrite tu capacidad de sostenerte a ti misma y seguir soñando.\r\nNo te escribo desde la urgencia de un impulso; te escribo desde la calma de quien ha decidido construir una vida contigo. La distancia no nos define; es solo el marco por ahora. Lo que define lo nuestro es lo que hacemos dentro de ese marco: cuidarnos, hablar con sinceridad, reírnos de cosas tontas y sostenernos cuando la noche se pone espesa. Cada mensaje tuyo, cada risa tuya, cada vez que me dices “te amo”, se vuelve una piedra más en el puente que estoy levantando para llegar a ti. Y lo hago con voluntad, con trabajo, con persistencia  porque no quiero un amor casual: quiero uno que resista el tiempo y las pruebas.\r\nQuiero que esta carta sea un refugio para tus dudas y una antorcha para tus miedos. Si alguna vez te invade la incertidumbre, vuelve aquí. Si alguna vez sientes soledad, abre esto. Si alguna vez crees que no puedes más, lee de nuevo y escucha lo que mi corazón intenta decirte sin ego: no estás sola. No quiero ser quien te atenace ni quien decida por ti; quiero ser la mano que acompaña tus pasos, la presencia que te recuerda que puedes y que merece la pena intentarlo. Tu valor es inmenso. Tus ganas, valientes. Tus sueños, legítimos. Y yo quiero estar a tu lado para celebrarlos y protegerlos.\r\nTe adoro por lo visible y por lo secreto. Te adoro por tus triunfos y por tus caídas; por tus gestos cotidianos que a otros podrían parecer nimios, y que para mí son la evidencia de tu grandeza. Te adoro cuando me regalas esa sonrisa tímida, te adoro cuando te pones intensa, te adoro cuando me cuentas algo trivial y lo conviertes en algo nuestro. No hay gesto pequeño a mis ojos: todo en ti me revela motivos para quedarme. Cuando pienso en lo que vendrá, mi imaginación no salta a lujos ni a grandes teatros: imagino tus manos entrelazadas con las mías, una casa con luz cálida, discusiones que terminan en risas, planes que se cumplen y errores que nos ayudan a crecer. Ese es mi “para siempre”: hecho de días comunes, de respeto profundo y de decisiones tomadas uno a uno para seguir caminando juntos.\r\nQuiero también nombrar el deseo, pero sin prisa ni grosería: te deseo con la ternura del que conoce tus límites y los respeta; con la urgencia del que quiere abrazarte ahora y con la paciencia del que sabe esperar el momento en que nuestras manos puedan hablar sin pantallas de por medio. Mi deseo nace del amor y vuelve al amor. No quiero que lo leas como un imperativo, sino como una promesa: cuando llegue el momento, sabré cómo hacerte sentir adorada, segura, cuidada. Porque para mí lo importante jamás será saciar una necesidad: lo importante eres tú, tu bienestar, tu placer y tu calma.\r\nGracias por elegirme cada día con pequeños gestos. Gracias por confiar en mí cuando me cuentas lo que te pesa, por compartir tus risas, por jugar conmigo a ser cómplices aun en la distancia. Gracias por los mensajes que parecen simples y que, sin embargo, son un mapa de nosotros: las bromas, las confesiones, las palabras tontas que solo nosotros entendemos. Todo eso constituye un idioma propio que aprendimos a usar para sentirnos cerca cuando el mundo nos empuja lejos.\r\nPrometo estar presente en los hechos: en lo práctico, en lo emocional y en lo cotidiano. Prometo escuchar sin juzgar, sostener sin invadir, y compartir sin imponer objetivos. Prometo poner mi esfuerzo en construir no solo un proyecto personal, sino un proyecto compartido. Prometo ser congruente entre lo que digo y lo que hago, porque nada me importa más que que confíes en mí. Y si alguna vez fallo  que lo haré porque soy humano  te pido solo que me digas, con la misma honestidad que tú me regalas, para poder enmendar y aprender.\r\nPorque no te quiero a medias ni por conveniencia. Te quiero con intención: quiero ser el que te aplauda cuando ganas, el que te abrace cuando tocas fondo, el que te cuide en las pequeñas emergencias y el que celebre contigo cuando la vida nos regale un respiro. Quiero ser tu compañero en el papeleo, en las mudanzas, en los planes y en las noches de desvelo. Quiero que ambas vidas crezcan, juntas y a la vez libres, con respeto y con orgullo por lo que cada uno aporta.\r\nSi este LoveOS que creé es una pequeña catedral de recuerdos, que estas palabras sean su altar silencioso. Abre el sistema cuando quieras sentirme cerca; explora cada rinconcito como quien redescubre un paisaje querido. Encontrarás juegos que te harán sonreír, canciones que querrás pausar para pensar en nosotros, textos que guardan promesas y secretos que he puesto para que tú los descubras. Todo eso lo hice pensando en tu forma de reír, en tu curiosidad y en tu manera de emocionarte con las pequeñas cosas.\r\nHoy, en este día que simboliza el cariño, te entrego no solo una carta, sino un pacto de ternura: te amaré con la intensidad de quien ama con elección diaria; te respetaré con la certeza de quien sabe que el amor se compone de libertad y compromiso; y te apoyaré en cada paso, sin quitarte las alas, porque te admiro y quiero verte volar. No te pido que cambies, te pido que sigas siendo tu fuerte, imperfecta, hermosa  y que me permitas estar a tu lado para lo que venga.\r\nCierro esta carta no con un adiós, sino con un “hasta ahora” lleno de promesas: hasta el momento en que nuestras manos ya no necesiten pantallas para encontrarse, hasta el amanecer en que desayunemos juntos sin prisa, hasta el instante en que sonrías y yo sepa que todo esto valió la pena. Mientras tanto, mantén estas palabras cerca. Recuérdalas cuando dudes, cuando el cansancio apriete o cuando la soledad asome. Y si un día quieres gritar, llorar o reír conmigo, aquí estaré, con la voluntad intacta y el corazón abierto.\r\nCon todo mi amor, mi respeto y mi esperanza puesta en nuestro porvenir,\r\nCon cariño y devoción,\r\nDarío"
+      "text": "Para ti, mi amor\r\nAmada mía,\r\nHoy, en este primer San Valentín que nos toca celebrar con la distancia de por medio, quiero dejarte algo que no se pierda en la inmediatez de un chat: una confesión larga, una noche escrita, un abrazo hecho de palabras para que lo lleves siempre contigo. No busco impresionar con frases huecas; quiero que sientas, página tras página, lo que siempre intento demostrarte en voz baja: que te veo, que te valoro y que te adoro con una convicción serena y poderosa.\r\nSé lo que llevas encima. Sé de las mañanas en las que te levantas cargada de tareas, de la fatiga que a veces se pega al cuerpo y a la mente, de los días en los que respiras hondo y sigues adelante. Te observo en cada detalle: en cómo organizas tu tiempo, en la forma en que te obligas a seguir, en la valentía de levantarte aunque todo parezca pesado. Esa fuerza tuya  tan silenciosa, tan constante  me desarma y me hace quererte aún más. Quiero que entiendas esto hasta el fondo: admiro tu esfuerzo. Me enamora tu disciplina. Me derrite tu capacidad de sostenerte a ti misma y seguir soñando.\r\nNo te escribo desde la urgencia de un impulso; te escribo desde la calma de quien ha decidido construir una vida contigo. La distancia no nos define; es solo el marco por ahora. Lo que define lo nuestro es lo que hacemos dentro de ese marco: cuidarnos, hablar con sinceridad, reírnos de cosas tontas y sostenernos cuando la noche se pone espesa. Cada mensaje tuyo, cada risa tuya, cada vez que me dices “te amo”, se vuelve una piedra más en el puente que estoy levantando para llegar a ti. Y lo hago con voluntad, con trabajo, con persistencia  porque no quiero un amor casual: quiero uno que resista el tiempo y las pruebas.\r\nQuiero que esta carta sea un refugio para tus dudas y una antorcha para tus miedos. Si alguna vez te invade la incertidumbre, vuelve aquí. Si alguna vez sientes soledad, abre esto. Si alguna vez crees que no puedes más, lee de nuevo y escucha lo que mi corazón intenta decirte sin ego: no estás sola. No quiero ser quien te atenace ni quien decida por ti; quiero ser la mano que acompaña tus pasos, la presencia que te recuerda que puedes y que merece la pena intentarlo. Tu valor es inmenso. Tus ganas, valientes. Tus sueños, legítimos. Y yo quiero estar a tu lado para celebrarlos y protegerlos.\r\nTe adoro por lo visible y por lo secreto. Te adoro por tus triunfos y por tus caídas; por tus gestos cotidianos que a otros podrían parecer nimios, y que para mí son la evidencia de tu grandeza. Te adoro cuando me regalas esa sonrisa tímida, te adoro cuando te pones intensa, te adoro cuando me cuentas algo trivial y lo conviertes en algo nuestro. No hay gesto pequeño a mis ojos: todo en ti me revela motivos para quedarme. Cuando pienso en lo que vendrá, mi imaginación no salta a lujos ni a grandes teatros: imagino tus manos entrelazadas con las mías, una casa con luz cálida, discusiones que terminan en risas, planes que se cumplen y errores que nos ayudan a crecer. Ese es mi “para siempre”: hecho de días comunes, de respeto profundo y de decisiones tomadas uno a uno para seguir caminando juntos.\r\nQuiero también nombrar el deseo, pero sin prisa ni grosería: te deseo con la ternura del que conoce tus límites y los respeta; con la urgencia del que quiere abrazarte ahora y con la paciencia del que sabe esperar el momento en que nuestras manos puedan hablar sin pantallas de por medio. Mi deseo nace del amor y vuelve al amor. No quiero que lo leas como un imperativo, sino como una promesa: cuando llegue el momento, sabré cómo hacerte sentir adorada, segura, cuidada. Porque para mí lo importante jamás será saciar una necesidad: lo importante eres tú, tu bienestar, tu placer y tu calma.\r\nGracias por elegirme cada día con pequeños gestos. Gracias por confiar en mí cuando me cuentas lo que te pesa, por compartir tus risas, por jugar conmigo a ser cómplices aun en la distancia. Gracias por los mensajes que parecen simples y que, sin embargo, son un mapa de nosotros: las bromas, las confesiones, las palabras tontas que solo nosotros entendemos. Todo eso constituye un idioma propio que aprendimos a usar para sentirnos cerca cuando el mundo nos empuja lejos.\r\nPrometo estar presente en los hechos: en lo práctico, en lo emocional y en lo cotidiano. Prometo escuchar sin juzgar, sostener sin invadir, y compartir sin imponer objetivos. Prometo poner mi esfuerzo en construir no solo un proyecto personal, sino un proyecto compartido. Prometo ser congruente entre lo que digo y lo que hago, porque nada me importa más que que confíes en mí. Y si alguna vez fallo  que lo haré porque soy humano  te pido solo que me digas, con la misma honestidad que tú me regalas, para poder enmendar y aprender.\r\nPorque no te quiero a medias ni por conveniencia. Te quiero con intención: quiero ser el que te aplauda cuando ganas, el que te abrace cuando tocas fondo, el que te cuide en las pequeñas emergencias y el que celebre contigo cuando la vida nos regale un respiro. Quiero ser tu compañero en el papeleo, en las mudanzas, en los planes y en las noches de desvelo. Quiero que ambas vidas crezcan, juntas y a la vez libres, con respeto y con orgullo por lo que cada uno aporta.\r\nSi este LoveOS que creé es una pequeña catedral de recuerdos, que estas palabras sean su altar silencioso. Abre el sistema cuando quieras sentirme cerca; explora cada rinconcito como quien redescubre un paisaje querido. Encontrarás juegos que te harán sonreír, canciones que querrás pausar para pensar en nosotros, textos que guardan promesas y secretos que he puesto para que tú los descubras. Todo eso lo hice pensando en tu forma de reír, en tu curiosidad y en tu manera de emocionarte con las pequeñas cosas.\r\nHoy, en este día que simboliza el cariño, te entrego no solo una carta, sino un pacto de ternura: te amaré con la intensidad de quien ama con elección diaria; te respetaré con la certeza de quien sabe que el amor se compone de libertad y compromiso; y te apoyaré en cada paso, sin quitarte las alas, porque te admiro y quiero verte volar. No te pido que cambies, te pido que sigas siendo tu fuerte, imperfecta, hermosa  y que me permitas estar a tu lado para lo que venga.\r\nCierro esta carta no con un adiós, sino con un “hasta ahora” lleno de promesas: hasta el momento en que nuestras manos ya no necesiten pantallas para encontrarse, hasta el amanecer en que desayunemos juntos sin prisa, hasta el instante en que sonrías y yo sepa que todo esto valió la pena. Mientras tanto, mantén estas palabras cerca. Recuérdalas cuando dudes, cuando el cansancio apriete o cuando la soledad asome. Y si un día quieres gritar, llorar o reír conmigo, aquí estaré, con la voluntad intacta y el corazón abierto.\r\nCon todo mi amor, mi respeto y mi esperanza puesta en nuestro porvenir,\r\nCon cariño y devoción,\r\nDarío"
     },
     {
       "id": "orgulloso",
@@ -1710,7 +1708,7 @@
     "Aceptas mis rarezas, mis chistes malos y mis días grises, sin hacerme sentir menos.",
     "Me haces sentir que merezco un amor bonito, sin juegos raros ni condiciones.",
     "Contigo los días normales se vuelven especiales, y los días malos se soportan mejor.",
-    "Porque simplemente eres tú: mi Ashly, mi koalita, mi lugar seguro en este mundo loco."
+    "Porque simplemente eres tú: mi bonita, mi koalita, mi lugar seguro en este mundo loco."
   ],
   "sunday": [
     "Feliz domingo, mi amor. Hoy preparo un brunch para tu sonrisa desde la distancia.",
@@ -1749,7 +1747,7 @@
     },
     {
       "title": "Te quiero tanto",
-      "artist": "Ash y Darío",
+      "artist": "Tú y yo",
       "src": "assets/audio/tequierotanto5.mp3"
     },
     {
@@ -1848,6 +1846,15 @@
       "confirmedPhotoIds": [
         "wa-img-20260905-wa0094"
       ]
+    }
+  ],
+  "excludedPhotos": [
+    {
+      "id": "wa-img-20261024-wa0006",
+      "image": "assets/photos/wa-img-20261024-wa0006.jpg",
+      "source": "IMG-20261024-WA0006.jpg",
+      "sha256": "3e22220b7ca35f40269cfe7c47f962c2c83e7ceaf5ad93f805693556c052903d",
+      "reason": "Darío confirmó que la persona de esta foto no es su pareja. No volver a incorporarla."
     }
   ]
 }

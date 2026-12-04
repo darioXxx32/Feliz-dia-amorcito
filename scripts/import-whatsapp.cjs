@@ -13,6 +13,7 @@ for(const s of selected){
  const name=path.basename(s.source).toLowerCase().replace(/[^a-z0-9.]+/g,'-');const id='wa-'+name.replace(/\.[^.]+$/,'');
  if(data.gallery.some(p=>p.id===id))continue;
  const bytes=fs.readFileSync(s.source);const hash=crypto.createHash('sha256').update(bytes).digest('hex');let image=hashes.get(hash);
+ if((data.excludedPhotos||[]).some(p=>p.id===id||p.sha256===hash)){console.log('Se omite una foto retirada expresamente: '+name);continue;}
  if(image){reused++;}else{image='assets/photos/wa-'+name;fs.copyFileSync(s.source,path.join(root,image));hashes.set(hash,image);}
  if(data.gallery.some(p=>p.image===image))continue;
  const record={id,image,title:s.title,text:s.text,alt:s.alt,category:s.category};if(s.petId)record.petId=s.petId;

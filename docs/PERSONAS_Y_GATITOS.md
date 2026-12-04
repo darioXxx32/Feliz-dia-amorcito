@@ -7,7 +7,12 @@ Estos datos fueron proporcionados por Darío durante la revisión del 4 de dicie
 - Ashley es la pareja de Darío y la destinataria de la página.
 - Darío aclaró que los retratos individuales de las dos láminas de revisión deberían ser todos de Ashley: «no tengo casi fotos de otras mujeres». Se incorporaron con ese contexto suyo, sin atribuir identidades mediante comparación facial.
 - La foto de revisión **1046**, donde aparecen dos personas, quedó fuera de esta importación por falta de contexto.
+- **Corrección expresa de Darío:** la foto de revisión **0731**, `IMG-20261024-WA0006.jpg`, titulada «Haciendo tus cositas», **no es su pareja**. Se retiró del álbum y de los archivos de la web. No volver a incorporarla, ni dar por hecho que todos los retratos de la carpeta son de ella.
 - No se asignaron nombres a las demás personas de fotografías grupales, anuncios, capturas o material ajeno.
+
+## Cómo dirigirse a ella
+
+Darío pidió usar **«mi amor», «mi florecita» y «mi bonita»**, hablándole de tú, en lugar de dirigirse a ella solo por su nombre. Aplicar esta preferencia en mensajes, cartas, títulos, categorías y otras frases visibles. Su nombre real se conserva en los datos de identidad y de quién es cada gatito, sin convertirlo en el saludo de la página.
 
 ## Nombres y dueños confirmados
 
