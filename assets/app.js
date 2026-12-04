@@ -9,7 +9,7 @@ for(const dialog of document.querySelectorAll('dialog')){dialog.querySelector('.
 async function init(){
  const response=await fetch('data/content.json',{cache:'no-cache'});if(!response.ok)throw Error('No se pudo leer el contenido');const data=await response.json();
  $('hero-image').src=data.profile.hero;
- const today=localDate();const days=Math.floor((Date.parse(today+'T00:00:00Z')-Date.parse(data.profile.since+'T00:00:00Z'))/86400000);$('days').textContent=Math.max(0,days);
+ const today=localDate();initAnniversary(data.profile.since);
  const entries=data.entries.filter(e=>e.date<=today).reverse().sort((a,b)=>b.date.localeCompare(a.date));
  const latest=entries[0];if(latest){$('entry-date').textContent=dateLabel(latest.date);$('entry-title').textContent=latest.title;$('entry-text').textContent=latest.text;$('entry-mood').textContent=latest.mood||'Con amor';if(latest.image){const img=make('img','entry-photo');img.src=latest.image;img.alt=latest.title;img.loading='lazy';$('entry-text').after(img);}}else{$('entry-title').textContent='Pronto tendrás un mensajito';$('entry-text').textContent='Mientras tanto, hay muchos recuerdos esperándote aquí.';}
  for(const entry of entries.slice(1)){const a=make('article');a.append(make('small','',dateLabel(entry.date)),make('h3','',entry.title),make('p','preserve',entry.text));if(entry.image){const img=make('img');img.src=entry.image;img.alt=entry.title;img.loading='lazy';img.style.maxWidth='240px';a.append(img);}$('entry-history').append(a);}if(entries.length<2)$('entry-history').append(make('p','','Aquí iremos guardando los próximos mensajitos.'));
@@ -25,5 +25,6 @@ async function init(){
  let reasonIndex=Math.floor(Date.parse(today+'T12:00:00Z')/86400000)%data.reasons.length;const reason=()=>{$('reason').textContent=data.reasons[reasonIndex];};reason();$('another-reason').addEventListener('click',()=>{reasonIndex=(reasonIndex+1)%data.reasons.length;reason();});
  for(const letter of data.letters){const b=make('button','letter-card');const body=make('span');body.append(make('h3','',letter.title),make('p','',letter.subtitle));b.append(make('span','letter-icon','✉'),body);b.addEventListener('click',()=>{$('letter-title').textContent=letter.title;$('letter-text').textContent=letter.text;openDialog($('letter-viewer'));});$('letters').append(b);}
  initMusic(data);
+ initLivingDetails();
 }
 init().catch(error=>{console.error(error);$('load-error').hidden=false;});

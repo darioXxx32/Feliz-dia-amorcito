@@ -5,7 +5,7 @@
   "description": "El rincón de Ashley y Darío. Una página estática para GitHub Pages.",
   "scripts": {
     "dev": "node scripts/serve.cjs",
-    "check": "node --check assets/app.js && node --check assets/music.js && node --check assets/editor.js && node scripts/check.cjs",
+    "check": "node --check assets/app.js && node --check assets/anniversary.js && node --check assets/music.js && node --check assets/editor.js && node scripts/check.cjs",
     "build": "node scripts/build.cjs"
   },
   "engines": {"node": ">=20"}

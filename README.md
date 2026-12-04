@@ -20,6 +20,12 @@ Al abrir la página aparece primero una cartita para Ashley con un corazón anim
 
 El reproductor tiene un diseño oscuro, portadas tomadas de sus recuerdos, un disco y barras que se animan durante la reproducción, progreso, volumen, anterior/siguiente, modo aleatorio y repetición de canción. Cuando empieza la música aparece un reproductor pequeño que la mantiene accesible mientras recorres las fotos. El corazón guarda canciones favoritas en este navegador. Los controles y ambos reproductores usan un único elemento de audio; las animaciones se pausan al detenerlo y respetan la preferencia de movimiento reducido.
 
+## Nuestro aniversario en vivo
+
+El contador usa el **21 de octubre de 2025**, guardado en `profile.since`, y la hora de Ecuador. Muestra años y meses de calendario, días, horas, minutos y segundos, el total de días y la cuenta regresiva al siguiente aniversario. El 21 de octubre muestra una dedicatoria especial durante todo el día.
+
+Los números se animan cuando cambian, el total de días aparece contando y el corazón se puede tocar para soltar besitos. Las tarjetas aparecen suavemente al entrar en pantalla y la polaroid responde al cursor. Las animaciones respetan el movimiento reducido; el reloj deja de actualizarse mientras la pestaña está oculta y recupera la hora al volver. Al no conocer una hora exacta de inicio, se cuenta desde las 00:00 del día indicado en Ecuador.
+
 ## Publicar en GitHub Pages
 
 1. Sube los archivos de esta versión a la rama `main` del repositorio `darioXxx32/Feliz-dia-amorcito`.

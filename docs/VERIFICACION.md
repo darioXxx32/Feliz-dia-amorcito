@@ -47,3 +47,11 @@ Se reprodujo el corazón gigante combinando la bienvenida nueva con el CSS anter
 `build.cjs` añade a las URLs del CSS y los scripts un hash de su contenido, tanto en la portada como en el editor. Se comprobó que la bienvenida y el álbum funcionan incluso cuando la URL anterior del CSS sigue devolviendo los estilos viejos. También se añadieron dimensiones explícitas al SVG del corazón y a los iconos del reproductor. Sintaxis, contenido y compilación correctos; verificado en escritorio y móvil.
 
 Ante el reporte de que en PC persistía el corazón gigante, se integraron los estilos esenciales de la bienvenida directamente en `index.html`, con dimensiones explícitas también en el estilo del SVG. Se separaron las fuentes de la hoja principal y se cargan sin bloquear el diseño. La prueba pasó en escritorio y celular con tres escenarios: CSS completamente bloqueado, CSS antiguo y CSS actual, todos con las fuentes externas bloqueadas. La entrada mantiene el corazón de 125 px, el texto centrado y el acceso al álbum. Se comprobó además la URL publicada `?v=pc-20261204-2` en un contexto nuevo.
+
+## Contador de aniversario y movimiento
+
+- Fecha confirmada: 21 de octubre de 2025. El 4 de diciembre de 2026 a las 17:00 en Ecuador corresponde a 1 año, 1 mes, 13 días y 17 horas; total 409 días. Faltan 320 días y 7 horas para el 21 de octubre de 2027.
+- Comprobados meses de calendario, año bisiesto, el instante anterior al aniversario, su inicio a medianoche de Ecuador, la dedicatoria durante todo el 21 y el paso al siguiente año el día 22.
+- En navegador: segundos actualizándose, total de días tras medianoche, progreso anual, cuenta regresiva y efecto de 18 corazones con limpieza de partículas tras la animación.
+- Sin desbordamientos en 320, 390, 768 y 1440 píxeles. El modo de movimiento reducido mantiene el contador, elimina partículas y desactiva el latido.
+- Sintaxis, datos, rutas y compilación correctos. El nuevo script participa del versionado automático de recursos.
