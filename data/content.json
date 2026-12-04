@@ -19,6 +19,92 @@
   ],
   "gallery": [
     {
+      "id": "wa-img-20261031-wa0062",
+      "image": "assets/photos/wa-img-20261031-wa0062.jpg",
+      "title": "Mi personita favorita",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley recostada, con un peluche y otros objetos cerca.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260610-wa0082",
+      "image": "assets/photos/wa-img-20260610-wa0082.jpg",
+      "title": "Panchito ♡",
+      "text": "También hay un rinconcito para Panchito. Porque los pequeños compañeros del día a día importan.",
+      "alt": "Panchito. Gatito blanco y negro mirando hacia la cámara.",
+      "category": "Gatitos",
+      "petId": "pancho"
+    },
+    {
+      "id": "wa-img-20260801-wa0019",
+      "image": "assets/photos/wa-img-20260801-wa0019.jpg",
+      "title": "Naranjoso ♡",
+      "text": "También hay un rinconcito para Naranjoso. Porque los pequeños compañeros del día a día importan.",
+      "alt": "Naranjoso. Gatito naranja sentado y mirando hacia arriba.",
+      "category": "Gatitos",
+      "petId": "naranjoso"
+    },
+    {
+      "id": "wa-img-20260929-wa0038",
+      "image": "assets/photos/wa-img-20260929-wa0038.jpg",
+      "title": "Perico ♡",
+      "text": "También hay un rinconcito para Perico. Porque los pequeños compañeros del día a día importan.",
+      "alt": "Perico. Gatito tricolor recostado sobre el suelo.",
+      "category": "Gatitos",
+      "petId": "perico"
+    },
+    {
+      "id": "wa-img-20260811-wa0035",
+      "image": "assets/photos/wa-img-20260811-wa0035.jpg",
+      "title": "Patitas que abrazan",
+      "text": "También me quedo con estas fotos: unas patitas, una mano y toda la ternura que cabe ahí.",
+      "alt": "Unas patitas pequeñas apoyadas sobre una mano.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260812-wa0040",
+      "image": "assets/photos/wa-img-20260812-wa0040.jpg",
+      "title": "Todo empieza en un ovillito",
+      "text": "Desde el ovillo hasta la última puntadita. También quiero guardar el proceso.",
+      "alt": "Ovillo rojo y aguja de crochet sobre una tela.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260813-wa0042",
+      "image": "assets/photos/wa-img-20260813-wa0042.jpg",
+      "title": "Cielito, tu osito",
+      "text": "Cielito, el osito que te regalé, con su gorrito rojo. Un pequeño abrazo que se queda contigo.",
+      "alt": "Cielito, el osito que Darío le regaló a Ashley, con un pequeño sombrero rojo tejido.",
+      "category": "Detalles",
+      "giftId": "cielito"
+    },
+    {
+      "id": "wa-img-20260912-wa0052",
+      "image": "assets/photos/wa-img-20260912-wa0052.jpg",
+      "title": "Ayudante de cuaderno",
+      "text": "Hasta el cuaderno tiene compañía. Estos pedacitos de tu día también merecen quedarse.",
+      "alt": "Gatito naranja recostado sobre un cuaderno abierto.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260929-wa0092",
+      "image": "assets/photos/wa-img-20260929-wa0092.jpg",
+      "title": "Perico y su flor amarilla",
+      "text": "Perico con su collar amarillo. Una de esas cositas que hacen que me quede mirando la foto un ratito más.",
+      "alt": "Perico con un collar tejido en forma de flor amarilla.",
+      "category": "Detalles",
+      "petId": "perico"
+    },
+    {
+      "id": "wa-img-20261106-wa0002",
+      "image": "assets/photos/wa-img-20261106-wa0002.jpg",
+      "title": "Panchito y la piña",
+      "text": "Panchito al lado de una piña. Una foto de las pequeñas cosas que quiero guardar contigo.",
+      "alt": "Panchito, el gatito blanco y negro, recostado junto a una piña.",
+      "category": "Gatitos",
+      "petId": "pancho"
+    },
+    {
       "id": "recuerdo-1",
       "image": "assets/photos/nosotrosabrazados.jpg",
       "title": "El mejor abrazo",
@@ -87,6 +173,1515 @@
       "title": "Tú y yo",
       "text": "Mi Player 2 favorita, en cada mundo.",
       "category": "Juntos"
+    },
+    {
+      "id": "wa-img-20251006-wa0019",
+      "image": "assets/photos/wa-img-20251006-wa0019.jpg",
+      "title": "Esos ojitos curiosos",
+      "text": "Gatito atigrado asomado entre las cobijas.",
+      "alt": "Gatito atigrado asomado entre las cobijas.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20251115-wa0021",
+      "image": "assets/photos/wa-img-20251115-wa0021.jpg",
+      "title": "Una siesta redondita",
+      "text": "Gatito acurrucado en forma de bolita dentro de una caja.",
+      "alt": "Gatito acurrucado en forma de bolita dentro de una caja.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20251209-wa0003",
+      "image": "assets/photos/wa-img-20251209-wa0003.jpg",
+      "title": "Cerquita, sin hacer ruido",
+      "text": "Gatito tricolor descansando junto a una tela azul.",
+      "alt": "Gatito tricolor descansando junto a una tela azul.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20251210-wa0000",
+      "image": "assets/photos/wa-img-20251210-wa0000.jpg",
+      "title": "Mirando quién llega",
+      "text": "Gatito negro sentado sobre la cama.",
+      "alt": "Gatito negro sentado sobre la cama.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20251214-wa0000",
+      "image": "assets/photos/wa-img-20251214-wa0000.jpg",
+      "title": "Entre cobijitas",
+      "text": "Gatitos tricolores acomodados sobre una manta.",
+      "alt": "Gatitos tricolores acomodados sobre una manta.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20251214-wa0029",
+      "image": "assets/photos/wa-img-20251214-wa0029.jpg",
+      "title": "Un ratito de descanso",
+      "text": "Gatito blanco y naranja acostado sobre la cama.",
+      "alt": "Gatito blanco y naranja acostado sobre la cama.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20251220-wa0009",
+      "image": "assets/photos/wa-img-20251220-wa0009.jpg",
+      "title": "Una caja, dos michis",
+      "text": "Dos gatitos y una cajita. Hay fotos que ya son un pequeño hogar.",
+      "alt": "Un gatito dentro de una caja y otro sentado encima.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20251223-wa0029",
+      "image": "assets/photos/wa-img-20251223-wa0029.jpg",
+      "title": "Compañía de la bonita",
+      "text": "Gatito blanco y negro recostado sobre una manta.",
+      "alt": "Gatito blanco y negro recostado sobre una manta.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260108-wa0088",
+      "image": "assets/photos/wa-img-20260108-wa0088.jpg",
+      "title": "Pasitos por la casa",
+      "text": "Gatito atigrado visto desde arriba sobre el suelo de baldosas.",
+      "alt": "Gatito atigrado visto desde arriba sobre el suelo de baldosas.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260112-wa0020",
+      "image": "assets/photos/wa-img-20260112-wa0020.jpg",
+      "title": "La patita en tu mano",
+      "text": "Primer plano de una patita oscura sostenida suavemente en una mano.",
+      "alt": "Primer plano de una patita oscura sostenida suavemente en una mano.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260116-wa0037",
+      "image": "assets/photos/wa-img-20260116-wa0037.jpg",
+      "title": "En modo bolita",
+      "text": "Gatito blanco con manchas acurrucado en el suelo.",
+      "alt": "Gatito blanco con manchas acurrucado en el suelo.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260209-wa0051",
+      "image": "assets/photos/wa-img-20260209-wa0051.jpg",
+      "title": "Su propio trono",
+      "text": "Gatito blanco y negro descansando en una silla azul junto a una reja.",
+      "alt": "Gatito blanco y negro descansando en una silla azul junto a una reja.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260215-wa0005",
+      "image": "assets/photos/wa-img-20260215-wa0005.jpg",
+      "title": "Un mechoncito de ternura",
+      "text": "Primer plano de un gatito descansando.",
+      "alt": "Primer plano de un gatito descansando.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260221-wa0018",
+      "image": "assets/photos/wa-img-20260221-wa0018.jpg",
+      "title": "Acompañaditos",
+      "text": "Gatito blanco y negro sentado junto a una persona, con el encuadre centrado en el gato.",
+      "alt": "Gatito blanco y negro sentado junto a una persona, con el encuadre centrado en el gato.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260225-wa0010",
+      "image": "assets/photos/wa-img-20260225-wa0010.jpg",
+      "title": "Naricita de sueño",
+      "text": "Primer plano de la nariz y las patitas de un gatito dormido.",
+      "alt": "Primer plano de la nariz y las patitas de un gatito dormido.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260502-wa0025",
+      "image": "assets/photos/wa-img-20260502-wa0025.jpg",
+      "title": "Un mimo chiquito",
+      "text": "Una mano acariciando a un gatito naranja que descansa.",
+      "alt": "Una mano acariciando a un gatito naranja que descansa.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260502-wa0027",
+      "image": "assets/photos/wa-img-20260502-wa0027.jpg",
+      "title": "Estirarse y descansar",
+      "text": "Gatito naranja estirado y recostado con sus patitas hacia arriba.",
+      "alt": "Gatito naranja estirado y recostado con sus patitas hacia arriba.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260507-wa0055",
+      "image": "assets/photos/wa-img-20260507-wa0055.jpg",
+      "title": "Miradita tricolor",
+      "text": "Gatito tricolor sentado de perfil.",
+      "alt": "Gatito tricolor sentado de perfil.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260507-wa0056",
+      "image": "assets/photos/wa-img-20260507-wa0056.jpg",
+      "title": "Un sueño bien suave",
+      "text": "Gatito atigrado durmiendo enroscado.",
+      "alt": "Gatito atigrado durmiendo enroscado.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260524-wa0033",
+      "image": "assets/photos/wa-img-20260524-wa0033.jpg",
+      "title": "La compañía se comparte",
+      "text": "Dos gatitos descansando cerca de un sillón.",
+      "alt": "Dos gatitos descansando cerca de un sillón.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260610-wa0025",
+      "image": "assets/photos/wa-img-20260610-wa0025.jpg",
+      "title": "Explorador de cobijas",
+      "text": "Gatito blanco y negro caminando sobre una manta amarilla.",
+      "alt": "Gatito blanco y negro caminando sobre una manta amarilla.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260610-wa0081",
+      "image": "assets/photos/wa-img-20260610-wa0081.jpg",
+      "title": "Patitas cruzadas",
+      "text": "Gatito blanco y negro acostado sobre el piso.",
+      "alt": "Gatito blanco y negro acostado sobre el piso.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260610-wa0083",
+      "image": "assets/photos/wa-img-20260610-wa0083.jpg",
+      "title": "La cola más curiosa",
+      "text": "Gatito oscuro visto de espaldas, con la cola estirada.",
+      "alt": "Gatito oscuro visto de espaldas, con la cola estirada.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260610-wa0084",
+      "image": "assets/photos/wa-img-20260610-wa0084.jpg",
+      "title": "Con pasito de michi",
+      "text": "Gatito blanco y negro caminando por la casa.",
+      "alt": "Gatito blanco y negro caminando por la casa.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260620-wa0002",
+      "image": "assets/photos/wa-img-20260620-wa0002.jpg",
+      "title": "Orejas de siesta",
+      "text": "Gatito naranja dormido de lado sobre una manta.",
+      "alt": "Gatito naranja dormido de lado sobre una manta.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260627-wa0103",
+      "image": "assets/photos/wa-img-20260627-wa0103.jpg",
+      "title": "Su escondite favorito",
+      "text": "Gatito asomado entre las patas de una silla.",
+      "alt": "Gatito asomado entre las patas de una silla.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260629-wa0010",
+      "image": "assets/photos/wa-img-20260629-wa0010.jpg",
+      "title": "Compañero de almohada",
+      "text": "Gatito descansando sobre una almohada rosa.",
+      "alt": "Gatito descansando sobre una almohada rosa.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260703-wa0088",
+      "image": "assets/photos/wa-img-20260703-wa0088.jpg",
+      "title": "Aquí cerquita",
+      "text": "Gatito blanco y negro recostado junto a una mano.",
+      "alt": "Gatito blanco y negro recostado junto a una mano.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260704-wa0024",
+      "image": "assets/photos/wa-img-20260704-wa0024.jpg",
+      "title": "Una visita al regazo",
+      "text": "Gatito blanco y negro acercándose a quien toma la foto.",
+      "alt": "Gatito blanco y negro acercándose a quien toma la foto.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260722-wa0014",
+      "image": "assets/photos/wa-img-20260722-wa0014.jpg",
+      "title": "La cabecita apoyada",
+      "text": "Gatito naranja descansando la cabeza sobre una manta rosa.",
+      "alt": "Gatito naranja descansando la cabeza sobre una manta rosa.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260723-wa0005",
+      "image": "assets/photos/wa-img-20260723-wa0005.jpg",
+      "title": "Dormir sin apuro",
+      "text": "Gatito blanco y negro acurrucado entre cobijas.",
+      "alt": "Gatito blanco y negro acurrucado entre cobijas.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260729-wa0056",
+      "image": "assets/photos/wa-img-20260729-wa0056.jpg",
+      "title": "En buena compañía",
+      "text": "Gatito blanco y negro acostado en un regazo.",
+      "alt": "Gatito blanco y negro acostado en un regazo.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260731-wa0068",
+      "image": "assets/photos/wa-img-20260731-wa0068.jpg",
+      "title": "Dueño de la cobijita",
+      "text": "Gatito blanco y negro sentado sobre una manta rosa estampada.",
+      "alt": "Gatito blanco y negro sentado sobre una manta rosa estampada.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260802-wa0028",
+      "image": "assets/photos/wa-img-20260802-wa0028.jpg",
+      "title": "Supervisor de la casa",
+      "text": "Gatito mirando hacia un mueble junto a una ventana.",
+      "alt": "Gatito mirando hacia un mueble junto a una ventana.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260803-wa0008",
+      "image": "assets/photos/wa-img-20260803-wa0008.jpg",
+      "title": "Otra siesta bonita",
+      "text": "Gatito naranja dormido sobre una tela estampada.",
+      "alt": "Gatito naranja dormido sobre una tela estampada.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260813-wa0018",
+      "image": "assets/photos/wa-img-20260813-wa0018.jpg",
+      "title": "Una cosita pequeñita",
+      "text": "Gatito naranja muy pequeño con los ojos cerrados y las patitas recogidas.",
+      "alt": "Gatito naranja muy pequeño con los ojos cerrados y las patitas recogidas.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260813-wa0022",
+      "image": "assets/photos/wa-img-20260813-wa0022.jpg",
+      "title": "Estiradito al sol",
+      "text": "Gatito blanco y gris acostado sobre baldosas rojizas.",
+      "alt": "Gatito blanco y gris acostado sobre baldosas rojizas.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260813-wa0026",
+      "image": "assets/photos/wa-img-20260813-wa0026.jpg",
+      "title": "Pancha ♡",
+      "text": "Pancha también tiene su rinconcito. La gatita de Darío, de pelo largo y orejitas negras.",
+      "alt": "Pancha. Primer plano de un gatito de pelo largo, blanco y negro.",
+      "category": "Gatitos",
+      "petId": "pancha"
+    },
+    {
+      "id": "wa-img-20260819-wa0099",
+      "image": "assets/photos/wa-img-20260819-wa0099.jpg",
+      "title": "Dormiditos juntos",
+      "text": "Dos gatitos pequeños, uno naranja y otro blanco y negro, dormidos muy cerca.",
+      "alt": "Dos gatitos pequeños, uno naranja y otro blanco y negro, dormidos muy cerca.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260822-wa0036",
+      "image": "assets/photos/wa-img-20260822-wa0036.jpg",
+      "title": "Descanso con estilo",
+      "text": "Gatito blanco y negro estirado sobre el piso.",
+      "alt": "Gatito blanco y negro estirado sobre el piso.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260822-wa0044",
+      "image": "assets/photos/wa-img-20260822-wa0044.jpg",
+      "title": "De perfil también",
+      "text": "Gatito tricolor sentado sobre el piso.",
+      "alt": "Gatito tricolor sentado sobre el piso.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260824-wa0064",
+      "image": "assets/photos/wa-img-20260824-wa0064.jpg",
+      "title": "Una siesta tricolor",
+      "text": "Gatito tricolor acurrucado.",
+      "alt": "Gatito tricolor acurrucado.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260902-wa0067",
+      "image": "assets/photos/wa-img-20260902-wa0067.jpg",
+      "title": "Su camita improvisada",
+      "text": "Gatito blanco y negro descansando sobre una mochila.",
+      "alt": "Gatito blanco y negro descansando sobre una mochila.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260905-wa0016",
+      "image": "assets/photos/wa-img-20260905-wa0016.jpg",
+      "title": "Un rincón tranquilo",
+      "text": "Gatito de pelaje oscuro moteado acostado junto a un mueble.",
+      "alt": "Gatito de pelaje oscuro moteado acostado junto a un mueble.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260905-wa0018",
+      "image": "assets/photos/wa-img-20260905-wa0018.jpg",
+      "title": "Ojitos de descanso",
+      "text": "Primer plano de un gatito de pelaje moteado descansando.",
+      "alt": "Primer plano de un gatito de pelaje moteado descansando.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260906-wa0004",
+      "image": "assets/photos/wa-img-20260906-wa0004.jpg",
+      "title": "Colita colgando",
+      "text": "Gatito naranja recostado sobre una silla con la cola hacia abajo.",
+      "alt": "Gatito naranja recostado sobre una silla con la cola hacia abajo.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260907-wa0016",
+      "image": "assets/photos/wa-img-20260907-wa0016.jpg",
+      "title": "La almohada ya tiene dueño",
+      "text": "Gatito blanco dormido junto a una almohada estampada.",
+      "alt": "Gatito blanco dormido junto a una almohada estampada.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260909-wa0015",
+      "image": "assets/photos/wa-img-20260909-wa0015.jpg",
+      "title": "Siesta por todo el piso",
+      "text": "Gatito atigrado estirado con la cola larga.",
+      "alt": "Gatito atigrado estirado con la cola larga.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260909-wa0092",
+      "image": "assets/photos/wa-img-20260909-wa0092.jpg",
+      "title": "Chiquitito, chiquitito",
+      "text": "Gatito naranja pequeño sentado frente a una pared.",
+      "alt": "Gatito naranja pequeño sentado frente a una pared.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260912-wa0008",
+      "image": "assets/photos/wa-img-20260912-wa0008.jpg",
+      "title": "La pandillita dormida",
+      "text": "Varios gatitos pequeños durmiendo juntos.",
+      "alt": "Varios gatitos pequeños durmiendo juntos.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260915-wa0105",
+      "image": "assets/photos/wa-img-20260915-wa0105.jpg",
+      "title": "Hola, naricita",
+      "text": "Gatito blanco y negro acercándose a la cámara.",
+      "alt": "Gatito blanco y negro acercándose a la cámara.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260929-wa0037",
+      "image": "assets/photos/wa-img-20260929-wa0037.jpg",
+      "title": "Una mirada de pausa",
+      "text": "Gatito blanco y negro acostado mirando a la cámara.",
+      "alt": "Gatito blanco y negro acostado mirando a la cámara.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260929-wa0039",
+      "image": "assets/photos/wa-img-20260929-wa0039.jpg",
+      "title": "Blanquito ♡",
+      "text": "Un lugarcito para Blanquito y esos momentos pequeños que nos gusta guardar.",
+      "alt": "Blanquito. Gatito blanco dormido en un sofá junto a un cojín rojo.",
+      "category": "Gatitos",
+      "petId": "blanquito"
+    },
+    {
+      "id": "wa-img-20260929-wa0040",
+      "image": "assets/photos/wa-img-20260929-wa0040.jpg",
+      "title": "Ojitos en la puerta",
+      "text": "Gatito oscuro sentado mirando a la cámara.",
+      "alt": "Gatito oscuro sentado mirando a la cámara.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20260929-wa0041",
+      "image": "assets/photos/wa-img-20260929-wa0041.jpg",
+      "title": "Una mirada tranquila",
+      "text": "Gatito atigrado y blanco visto de cerca.",
+      "alt": "Gatito atigrado y blanco visto de cerca.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261021-wa0002",
+      "image": "assets/photos/wa-img-20261021-wa0002.jpg",
+      "title": "Una bolita naranja",
+      "text": "Gatito naranja hecho una bolita sobre una manta.",
+      "alt": "Gatito naranja hecho una bolita sobre una manta.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261021-wa0011",
+      "image": "assets/photos/wa-img-20261021-wa0011.jpg",
+      "title": "Vengo a saludar",
+      "text": "Gatito blanco y negro acercándose al borde de la cama.",
+      "alt": "Gatito blanco y negro acercándose al borde de la cama.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261026-wa0020",
+      "image": "assets/photos/wa-img-20261026-wa0020.jpg",
+      "title": "Un besito de bigotes",
+      "text": "Primer plano del hocico blanco y negro de un gatito.",
+      "alt": "Primer plano del hocico blanco y negro de un gatito.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261026-wa0021",
+      "image": "assets/photos/wa-img-20261026-wa0021.jpg",
+      "title": "Bigotes atentos",
+      "text": "Retrato de perfil de un gatito blanco y negro.",
+      "alt": "Retrato de perfil de un gatito blanco y negro.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261026-wa0022",
+      "image": "assets/photos/wa-img-20261026-wa0022.jpg",
+      "title": "Todo ojitos",
+      "text": "Gatito blanco y negro sentado mirando de frente.",
+      "alt": "Gatito blanco y negro sentado mirando de frente.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261026-wa0023",
+      "image": "assets/photos/wa-img-20261026-wa0023.jpg",
+      "title": "Entre rositas",
+      "text": "Gatito blanco y negro sentado sobre una manta rosa.",
+      "alt": "Gatito blanco y negro sentado sobre una manta rosa.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261031-wa0011",
+      "image": "assets/photos/wa-img-20261031-wa0011.jpg",
+      "title": "La mejor casita",
+      "text": "Una caja cualquiera puede guardar un momentito precioso.",
+      "alt": "Gatito blanco y negro dormido dentro de una caja de cartón.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261106-wa0005",
+      "image": "assets/photos/wa-img-20261106-wa0005.jpg",
+      "title": "Panchito, bien acompañado",
+      "text": "Panchito al lado de una piña. Una foto de las pequeñas cosas que quiero guardar contigo.",
+      "alt": "Panchito, el gatito blanco y negro, recostado junto a una piña.",
+      "category": "Gatitos",
+      "petId": "pancho"
+    },
+    {
+      "id": "wa-img-20261116-wa0011",
+      "image": "assets/photos/wa-img-20261116-wa0011.jpg",
+      "title": "Orejas de espaldas",
+      "text": "Gatito naranja visto de espaldas mientras descansa.",
+      "alt": "Gatito naranja visto de espaldas mientras descansa.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261122-wa0017",
+      "image": "assets/photos/wa-img-20261122-wa0017.jpg",
+      "title": "Shouta ♡",
+      "text": "Un lugarcito para Shouta y esos momentos pequeños que nos gusta guardar.",
+      "alt": "Shouta. Gatito oscuro mirando de frente con los ojos muy abiertos.",
+      "category": "Gatitos",
+      "petId": "shouta"
+    },
+    {
+      "id": "wa-img-20261123-wa0065",
+      "image": "assets/photos/wa-img-20261123-wa0065.jpg",
+      "title": "De paseo en brazos",
+      "text": "Gatito oscuro sostenido cerca de una mochila.",
+      "alt": "Gatito oscuro sostenido cerca de una mochila.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261123-wa0066",
+      "image": "assets/photos/wa-img-20261123-wa0066.jpg",
+      "title": "Un ratito por el suelo",
+      "text": "Gatito oscuro acostado sobre baldosas rojizas.",
+      "alt": "Gatito oscuro acostado sobre baldosas rojizas.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261125-wa0117",
+      "image": "assets/photos/wa-img-20261125-wa0117.jpg",
+      "title": "Pausa pequeñita",
+      "text": "Gatito naranja pequeño sentado sobre el piso.",
+      "alt": "Gatito naranja pequeño sentado sobre el piso.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261126-wa0004",
+      "image": "assets/photos/wa-img-20261126-wa0004.jpg",
+      "title": "La siesta más larga",
+      "text": "Gatito naranja dormido con las patitas estiradas sobre una manta oscura.",
+      "alt": "Gatito naranja dormido con las patitas estiradas sobre una manta oscura.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261126-wa0014",
+      "image": "assets/photos/wa-img-20261126-wa0014.jpg",
+      "title": "Patitas blancas",
+      "text": "Gatito blanco y negro acostado con las patas delanteras extendidas.",
+      "alt": "Gatito blanco y negro acostado con las patas delanteras extendidas.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261127-wa0041",
+      "image": "assets/photos/wa-img-20261127-wa0041.jpg",
+      "title": "Aventuras chiquitas",
+      "text": "Gatito naranja caminando sobre baldosas.",
+      "alt": "Gatito naranja caminando sobre baldosas.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261129-wa0024",
+      "image": "assets/photos/wa-img-20261129-wa0024.jpg",
+      "title": "A salvo del apuro",
+      "text": "Gatito naranja dormido cerca de un brazo.",
+      "alt": "Gatito naranja dormido cerca de un brazo.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261129-wa0031",
+      "image": "assets/photos/wa-img-20261129-wa0031.jpg",
+      "title": "Una montaña de michis",
+      "text": "Varios gatitos de distintos colores dormidos muy juntos.",
+      "alt": "Varios gatitos de distintos colores dormidos muy juntos.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261130-wa0047",
+      "image": "assets/photos/wa-img-20261130-wa0047.jpg",
+      "title": "El dúo más pequeño",
+      "text": "Dos gatitos, uno blanco y otro naranja, sentados uno junto al otro.",
+      "alt": "Dos gatitos, uno blanco y otro naranja, sentados uno junto al otro.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261130-wa0049",
+      "image": "assets/photos/wa-img-20261130-wa0049.jpg",
+      "title": "Asomadito",
+      "text": "Gatito naranja pequeño sentado cerca de una puerta.",
+      "alt": "Gatito naranja pequeño sentado cerca de una puerta.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261130-wa0051",
+      "image": "assets/photos/wa-img-20261130-wa0051.jpg",
+      "title": "Esas orejitas",
+      "text": "Primer plano de un gatito naranja pequeño sentado.",
+      "alt": "Primer plano de un gatito naranja pequeño sentado.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261202-wa0050",
+      "image": "assets/photos/wa-img-20261202-wa0050.jpg",
+      "title": "Colitas en pareja",
+      "text": "Dos gatitos vistos de espaldas con sus colas colgando.",
+      "alt": "Dos gatitos vistos de espaldas con sus colas colgando.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20261204-wa0007",
+      "image": "assets/photos/wa-img-20261204-wa0007.jpg",
+      "title": "Su rinconcito al aire libre",
+      "text": "Gatito oscuro descansando afuera sobre el suelo.",
+      "alt": "Gatito oscuro descansando afuera sobre el suelo.",
+      "category": "Gatitos"
+    },
+    {
+      "id": "wa-img-20251210-wa0001",
+      "image": "assets/photos/wa-img-20251210-wa0001.jpg",
+      "title": "Un paisaje en papel",
+      "text": "También hay espacio para los colores y las pequeñas cosas bonitas.",
+      "alt": "Pintura de un paisaje de agua, árboles y cielo azul.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20251221-wa0003",
+      "image": "assets/photos/wa-img-20251221-wa0003.jpg",
+      "title": "Un abrazo de peluche",
+      "text": "Osito de peluche marrón junto a un detalle decorativo.",
+      "alt": "Osito de peluche marrón junto a un detalle decorativo.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20251221-wa0014",
+      "image": "assets/photos/wa-img-20251221-wa0014.jpg",
+      "title": "Pantuflitas de cebra",
+      "text": "Pantuflas con patrón de cebra y detalles rosados.",
+      "alt": "Pantuflas con patrón de cebra y detalles rosados.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20251221-wa0016",
+      "image": "assets/photos/wa-img-20251221-wa0016.jpg",
+      "title": "Otro abrazo suave",
+      "text": "Osito de peluche fotografiado en una habitación oscura.",
+      "alt": "Osito de peluche fotografiado en una habitación oscura.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20251223-wa0031",
+      "image": "assets/photos/wa-img-20251223-wa0031.jpg",
+      "title": "Las pantuflitas también cuentan",
+      "text": "Porque prestar atención también es acordarse de las cosas más pequeñitas.",
+      "alt": "Un par de pantuflas de personajes blancos y verdes.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260112-wa0054",
+      "image": "assets/photos/wa-img-20260112-wa0054.jpg",
+      "title": "Una flor en la mano",
+      "text": "Mano con anillos sosteniendo una florecita blanca.",
+      "alt": "Mano con anillos sosteniendo una florecita blanca.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260116-wa0019",
+      "image": "assets/photos/wa-img-20260116-wa0019.jpg",
+      "title": "Un ramito de colores",
+      "text": "Ramo de flores amarillas, moradas y rosadas.",
+      "alt": "Ramo de flores amarillas, moradas y rosadas.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260314-wa0030",
+      "image": "assets/photos/wa-img-20260314-wa0030.jpg",
+      "title": "Un rincón de cumpleaños",
+      "text": "Decoración de cumpleaños con globos y cortina verde.",
+      "alt": "Decoración de cumpleaños con globos y cortina verde.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260321-wa0023",
+      "image": "assets/photos/wa-img-20260321-wa0023.jpg",
+      "title": "Un poquito de verde",
+      "text": "Plantas y macetas fotografiadas con luz cálida.",
+      "alt": "Plantas y macetas fotografiadas con luz cálida.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260402-wa0014",
+      "image": "assets/photos/wa-img-20260402-wa0014.jpg",
+      "title": "Una paletita de colores",
+      "text": "Paleta de sombras rosadas y cálidas.",
+      "alt": "Paleta de sombras rosadas y cálidas.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260402-wa0015",
+      "image": "assets/photos/wa-img-20260402-wa0015.jpg",
+      "title": "La cajita rosa",
+      "text": "Empaque rosa ilustrado de una paleta de maquillaje.",
+      "alt": "Empaque rosa ilustrado de una paleta de maquillaje.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260527-wa0022",
+      "image": "assets/photos/wa-img-20260527-wa0022.jpg",
+      "title": "Una rosa encendida",
+      "text": "Rosa roja dentro de una cajita iluminada.",
+      "alt": "Rosa roja dentro de una cajita iluminada.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260729-wa0005",
+      "image": "assets/photos/wa-img-20260729-wa0005.jpg",
+      "title": "Pequeños colores",
+      "text": "Producto de maquillaje en una cajita sobre fondo turquesa.",
+      "alt": "Producto de maquillaje en una cajita sobre fondo turquesa.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260729-wa0008",
+      "image": "assets/photos/wa-img-20260729-wa0008.jpg",
+      "title": "Rosita en la palma",
+      "text": "Envase redondo de rubor rosa.",
+      "alt": "Envase redondo de rubor rosa.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260729-wa0009",
+      "image": "assets/photos/wa-img-20260729-wa0009.jpg",
+      "title": "Una gotita de color",
+      "text": "Envase pequeño de maquillaje sostenido en una mano.",
+      "alt": "Envase pequeño de maquillaje sostenido en una mano.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260729-wa0010",
+      "image": "assets/photos/wa-img-20260729-wa0010.jpg",
+      "title": "Un detalle rosado",
+      "text": "Tinte para labios en un envase rosado pequeño.",
+      "alt": "Tinte para labios en un envase rosado pequeño.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260809-wa0019",
+      "image": "assets/photos/wa-img-20260809-wa0019.jpg",
+      "title": "Las uñas también son un detalle",
+      "text": "Primer plano de una mano con uñas cortas.",
+      "alt": "Primer plano de una mano con uñas cortas.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260813-wa0014",
+      "image": "assets/photos/wa-img-20260813-wa0014.jpg",
+      "title": "Puntadita a puntadita",
+      "text": "Pieza circular de crochet rojo sostenida en una mano.",
+      "alt": "Pieza circular de crochet rojo sostenida en una mano.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260818-wa0012",
+      "image": "assets/photos/wa-img-20260818-wa0012.jpg",
+      "title": "Va tomando forma",
+      "text": "Pieza de crochet roja con forma de pequeño sombrero.",
+      "alt": "Pieza de crochet roja con forma de pequeño sombrero.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260822-wa0013",
+      "image": "assets/photos/wa-img-20260822-wa0013.jpg",
+      "title": "Un rayito amarillo",
+      "text": "Ramo con un girasol grande y flores blancas pequeñas.",
+      "alt": "Ramo con un girasol grande y flores blancas pequeñas.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260823-wa0022",
+      "image": "assets/photos/wa-img-20260823-wa0022.jpg",
+      "title": "El ovillo en tu mano",
+      "text": "Ovillo rojo pequeño sobre la palma de una mano.",
+      "alt": "Ovillo rojo pequeño sobre la palma de una mano.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260823-wa0023",
+      "image": "assets/photos/wa-img-20260823-wa0023.jpg",
+      "title": "Las puntaditas de cerca",
+      "text": "Primer plano de una pieza tejida con hilo rojo.",
+      "alt": "Primer plano de una pieza tejida con hilo rojo.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260825-wa0024",
+      "image": "assets/photos/wa-img-20260825-wa0024.jpg",
+      "title": "Una carita tejida",
+      "text": "Pequeña pieza de crochet gris con una carita.",
+      "alt": "Pequeña pieza de crochet gris con una carita.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260826-wa0040",
+      "image": "assets/photos/wa-img-20260826-wa0040.jpg",
+      "title": "La aguja y la paciencia",
+      "text": "Aguja de crochet amarilla sobre una tela estampada.",
+      "alt": "Aguja de crochet amarilla sobre una tela estampada.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260905-wa0094",
+      "image": "assets/photos/wa-img-20260905-wa0094.jpg",
+      "title": "El honguito que te regalé",
+      "text": "El honguito también fue un regalo mío para ti. Me gusta guardar las pequeñas cosas que forman parte de nosotros.",
+      "alt": "Llavero tejido con forma de hongo rojo y blanco.",
+      "category": "Detalles",
+      "giftId": "honguito"
+    },
+    {
+      "id": "wa-img-20260925-wa0041",
+      "image": "assets/photos/wa-img-20260925-wa0041.jpg",
+      "title": "Una flor que empieza",
+      "text": "Pequeña flor amarilla tejida sostenida en una mano.",
+      "alt": "Pequeña flor amarilla tejida sostenida en una mano.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260926-wa0043",
+      "image": "assets/photos/wa-img-20260926-wa0043.jpg",
+      "title": "Amarillo y negro",
+      "text": "Pieza circular de crochet amarilla y negra.",
+      "alt": "Pieza circular de crochet amarilla y negra.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260929-wa0088",
+      "image": "assets/photos/wa-img-20260929-wa0088.jpg",
+      "title": "Hasta los michis se visten",
+      "text": "Gatito con un pequeño accesorio tejido amarillo y negro.",
+      "alt": "Gatito con un pequeño accesorio tejido amarillo y negro.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261020-wa0001",
+      "image": "assets/photos/wa-img-20261020-wa0001.jpg",
+      "title": "Unas cuantas vueltas más",
+      "text": "Pieza amarilla de crochet todavía en proceso.",
+      "alt": "Pieza amarilla de crochet todavía en proceso.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261027-wa0040",
+      "image": "assets/photos/wa-img-20261027-wa0040.jpg",
+      "title": "Un gatito de papel",
+      "text": "Figura negra de un gatito con ojos amarillos apoyada sobre una mano.",
+      "alt": "Figura negra de un gatito con ojos amarillos apoyada sobre una mano.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261030-wa0017",
+      "image": "assets/photos/wa-img-20261030-wa0017.jpg",
+      "title": "También hecho a mano",
+      "text": "Pequeña pieza tejida negra con un detalle rojo.",
+      "alt": "Pequeña pieza tejida negra con un detalle rojo.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261031-wa0008",
+      "image": "assets/photos/wa-img-20261031-wa0008.jpg",
+      "title": "Osito en una tacita",
+      "text": "Vaso decorado con un osito y tapa amarilla.",
+      "alt": "Vaso decorado con un osito y tapa amarilla.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261107-wa0028",
+      "image": "assets/photos/wa-img-20261107-wa0028.jpg",
+      "title": "Frutitas de cerca",
+      "text": "Calcetín con un pequeño bordado de uvas.",
+      "alt": "Calcetín con un pequeño bordado de uvas.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261107-wa0029",
+      "image": "assets/photos/wa-img-20261107-wa0029.jpg",
+      "title": "Platanitos en pareja",
+      "text": "Calcetines blancos con pequeños dibujos de plátanos.",
+      "alt": "Calcetines blancos con pequeños dibujos de plátanos.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261107-wa0031",
+      "image": "assets/photos/wa-img-20261107-wa0031.jpg",
+      "title": "Un melocotón pequeñito",
+      "text": "Calcetín con un pequeño dibujo de melocotón.",
+      "alt": "Calcetín con un pequeño dibujo de melocotón.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261107-wa0032",
+      "image": "assets/photos/wa-img-20261107-wa0032.jpg",
+      "title": "Cerecitas",
+      "text": "Calcetín con dos cerezas bordadas.",
+      "alt": "Calcetín con dos cerezas bordadas.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261110-wa0066",
+      "image": "assets/photos/wa-img-20261110-wa0066.jpg",
+      "title": "Otro gorrito rojo",
+      "text": "Pieza de crochet roja terminada con forma de sombrerito.",
+      "alt": "Pieza de crochet roja terminada con forma de sombrerito.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261119-wa0018",
+      "image": "assets/photos/wa-img-20261119-wa0018.jpg",
+      "title": "Moradito y hecho a mano",
+      "text": "Pequeña pieza tejida de color morado sobre una mano.",
+      "alt": "Pequeña pieza tejida de color morado sobre una mano.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261123-wa0023",
+      "image": "assets/photos/wa-img-20261123-wa0023.jpg",
+      "title": "Una tira de paciencia",
+      "text": "Pieza amarilla de crochet rectangular todavía unida a la aguja.",
+      "alt": "Pieza amarilla de crochet rectangular todavía unida a la aguja.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261126-wa0056",
+      "image": "assets/photos/wa-img-20261126-wa0056.jpg",
+      "title": "Un compañero naranja",
+      "text": "Peluche naranja con un aro metálico.",
+      "alt": "Peluche naranja con un aro metálico.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261126-wa0058",
+      "image": "assets/photos/wa-img-20261126-wa0058.jpg",
+      "title": "Verdecito en proceso",
+      "text": "Pieza verde tejida con hilo y aguja de crochet.",
+      "alt": "Pieza verde tejida con hilo y aguja de crochet.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261126-wa0061",
+      "image": "assets/photos/wa-img-20261126-wa0061.jpg",
+      "title": "Puntaditas verdes",
+      "text": "Pieza de crochet verde con los bordes ondulados.",
+      "alt": "Pieza de crochet verde con los bordes ondulados.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261126-wa0065",
+      "image": "assets/photos/wa-img-20261126-wa0065.jpg",
+      "title": "Otra textura bonita",
+      "text": "Pieza rectangular tejida en color marrón claro.",
+      "alt": "Pieza rectangular tejida en color marrón claro.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261126-wa0066",
+      "image": "assets/photos/wa-img-20261126-wa0066.jpg",
+      "title": "Vueltitas amarillas",
+      "text": "Tira amarilla de crochet sobre una superficie oscura.",
+      "alt": "Tira amarilla de crochet sobre una superficie oscura.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261126-wa0070",
+      "image": "assets/photos/wa-img-20261126-wa0070.jpg",
+      "title": "Amarillito a mano",
+      "text": "Pieza de crochet amarilla apoyada junto a la aguja.",
+      "alt": "Pieza de crochet amarilla apoyada junto a la aguja.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20261111-wa0095",
+      "image": "assets/photos/wa-img-20261111-wa0095.jpg",
+      "title": "Una pulserita de colores",
+      "text": "Pulsera con cuentas de colores y piezas decorativas pequeñas.",
+      "alt": "Pulsera con cuentas de colores y piezas decorativas pequeñas.",
+      "category": "Detalles"
+    },
+    {
+      "id": "wa-img-20260220-wa0018",
+      "image": "assets/photos/wa-img-20260220-wa0018.jpg",
+      "title": "Nos alcanza el atardecer",
+      "text": "Dos personajes de Sky frente a un cielo naranja.",
+      "alt": "Dos personajes de Sky frente a un cielo naranja.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260220-wa0021",
+      "image": "assets/photos/wa-img-20260220-wa0021.jpg",
+      "title": "Un horizonte compartido",
+      "text": "Dos personajes de Sky juntos ante el atardecer.",
+      "alt": "Dos personajes de Sky juntos ante el atardecer.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260225-wa0018",
+      "image": "assets/photos/wa-img-20260225-wa0018.jpg",
+      "title": "Debajo de la misma luna",
+      "text": "Personajes de Sky en una plataforma bajo un cielo azul con luna.",
+      "alt": "Personajes de Sky en una plataforma bajo un cielo azul con luna.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260225-wa0020",
+      "image": "assets/photos/wa-img-20260225-wa0020.jpg",
+      "title": "Un cielo para quedarnos",
+      "text": "Personajes de Sky bajo un cielo estrellado.",
+      "alt": "Personajes de Sky bajo un cielo estrellado.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260225-wa0023",
+      "image": "assets/photos/wa-img-20260225-wa0023.jpg",
+      "title": "Cuando salen las estrellas",
+      "text": "Paisaje nocturno de Sky con personajes en una plataforma.",
+      "alt": "Paisaje nocturno de Sky con personajes en una plataforma.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260225-wa0024",
+      "image": "assets/photos/wa-img-20260225-wa0024.jpg",
+      "title": "Luces que parecen magia",
+      "text": "Dos personajes de Sky rodeados de luces azules.",
+      "alt": "Dos personajes de Sky rodeados de luces azules.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260225-wa0026",
+      "image": "assets/photos/wa-img-20260225-wa0026.jpg",
+      "title": "Cerquita en otro mundo",
+      "text": "Primer plano de dos personajes de Sky al atardecer.",
+      "alt": "Primer plano de dos personajes de Sky al atardecer.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260225-wa0027",
+      "image": "assets/photos/wa-img-20260225-wa0027.jpg",
+      "title": "Un descanso en la escalera",
+      "text": "Dos personajes de Sky sentados juntos en una escalera azul.",
+      "alt": "Dos personajes de Sky sentados juntos en una escalera azul.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260225-wa0031",
+      "image": "assets/photos/wa-img-20260225-wa0031.jpg",
+      "title": "Un caminito de flores",
+      "text": "Dos personajes de Sky juntos en un paisaje verde con flores.",
+      "alt": "Dos personajes de Sky juntos en un paisaje verde con flores.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260321-wa0015",
+      "image": "assets/photos/wa-img-20260321-wa0015.jpg",
+      "title": "Una mesa para dos",
+      "text": "Personajes de Sky junto a una mesa decorada.",
+      "alt": "Personajes de Sky junto a una mesa decorada.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260321-wa0017",
+      "image": "assets/photos/wa-img-20260321-wa0017.jpg",
+      "title": "Entre flores amarillas",
+      "text": "Personaje de Sky en una colina llena de flores amarillas.",
+      "alt": "Personaje de Sky en una colina llena de flores amarillas.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260321-wa0020",
+      "image": "assets/photos/wa-img-20260321-wa0020.jpg",
+      "title": "Te encuentro entre flores",
+      "text": "Dos personajes de Sky sobre una colina de flores amarillas.",
+      "alt": "Dos personajes de Sky sobre una colina de flores amarillas.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260402-wa0028",
+      "image": "assets/photos/wa-img-20260402-wa0028.jpg",
+      "title": "Un ratito a la luz de las velas",
+      "text": "Personajes de Sky juntos en una mesa iluminada por velas.",
+      "alt": "Personajes de Sky juntos en una mesa iluminada por velas.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260402-wa0036",
+      "image": "assets/photos/wa-img-20260402-wa0036.jpg",
+      "title": "Mesa, velitas y compañía",
+      "text": "Personajes de Sky en una mesa con decoración y luces cálidas.",
+      "alt": "Personajes de Sky en una mesa con decoración y luces cálidas.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260402-wa0037",
+      "image": "assets/photos/wa-img-20260402-wa0037.jpg",
+      "title": "Otra aventura contigo",
+      "text": "Dos personajes de Sky juntos entre flores rosadas.",
+      "alt": "Dos personajes de Sky juntos entre flores rosadas.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20260925-wa0059",
+      "image": "assets/photos/wa-img-20260925-wa0059.jpg",
+      "title": "Con el cielo de fondo",
+      "text": "Dos personajes de Sky bajo un cielo cálido.",
+      "alt": "Dos personajes de Sky bajo un cielo cálido.",
+      "category": "Sky"
+    },
+    {
+      "id": "wa-img-20250930-wa0065",
+      "image": "assets/photos/wa-img-20250930-wa0065.jpg",
+      "title": "Calabacitas en equipo",
+      "text": "Dos personajes de Minecraft con calabazas en la cabeza.",
+      "alt": "Dos personajes de Minecraft con calabazas en la cabeza.",
+      "category": "Minecraft"
+    },
+    {
+      "id": "wa-img-20251031-wa0059",
+      "image": "assets/photos/wa-img-20251031-wa0059.jpg",
+      "title": "Nuestro rincón de bloques",
+      "text": "Personajes de Minecraft juntos dentro de una habitación.",
+      "alt": "Personajes de Minecraft juntos dentro de una habitación.",
+      "category": "Minecraft"
+    },
+    {
+      "id": "wa-img-20251210-wa0029",
+      "image": "assets/photos/wa-img-20251210-wa0029.jpg",
+      "title": "Nos vemos en la partida",
+      "text": "Dos personajes de Minecraft en un paisaje al atardecer.",
+      "alt": "Dos personajes de Minecraft en un paisaje al atardecer.",
+      "category": "Minecraft"
+    },
+    {
+      "id": "wa-img-20260613-wa0045",
+      "image": "assets/photos/wa-img-20260613-wa0045.jpg",
+      "title": "Una casita junto al agua",
+      "text": "Construcción de Minecraft junto a una gran superficie de agua.",
+      "alt": "Construcción de Minecraft junto a una gran superficie de agua.",
+      "category": "Minecraft"
+    },
+    {
+      "id": "wa-img-20260630-wa0045",
+      "image": "assets/photos/wa-img-20260630-wa0045.jpg",
+      "title": "Una construcción más",
+      "text": "Pequeña construcción de Minecraft sobre el agua.",
+      "alt": "Pequeña construcción de Minecraft sobre el agua.",
+      "category": "Minecraft"
+    },
+    {
+      "id": "wa-img-20261108-wa0285",
+      "image": "assets/photos/wa-img-20261108-wa0285.jpg",
+      "title": "Bloques y más planes",
+      "text": "Vista de construcciones y caminos de Minecraft.",
+      "alt": "Vista de construcciones y caminos de Minecraft.",
+      "category": "Minecraft"
+    },
+    {
+      "id": "wa-img-20261108-wa0286",
+      "image": "assets/photos/wa-img-20261108-wa0286.jpg",
+      "title": "Cada bloquecito cuenta",
+      "text": "Primer plano de una construcción de Minecraft con madera y mecanismos.",
+      "alt": "Primer plano de una construcción de Minecraft con madera y mecanismos.",
+      "category": "Minecraft"
+    },
+    {
+      "id": "wa-img-20251003-wa0001",
+      "image": "assets/photos/wa-img-20251003-wa0001.jpg",
+      "title": "Ese vestidito negro",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley frente al espejo con un vestido negro.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20251003-wa0002",
+      "image": "assets/photos/wa-img-20251003-wa0002.jpg",
+      "title": "Otra miradita al espejo",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Foto de Ashley con un vestido negro frente al espejo.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20251003-wa0003",
+      "image": "assets/photos/wa-img-20251003-wa0003.jpg",
+      "title": "Los detalles del vestido",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Detalle del vestido negro de Ashley.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20251008-wa0008",
+      "image": "assets/photos/wa-img-20251008-wa0008.jpg",
+      "title": "Tu cabello después del agua",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley de perfil con el cabello mojado y una blusa verde.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20251015-wa0016",
+      "image": "assets/photos/wa-img-20251015-wa0016.jpg",
+      "title": "Un espejito y tú",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley posando frente a un espejo con un conjunto estampado.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20251129-wa0042",
+      "image": "assets/photos/wa-img-20251129-wa0042.jpg",
+      "title": "Una foto de tu día",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley frente al espejo con un vestido oscuro.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20251129-wa0049",
+      "image": "assets/photos/wa-img-20251129-wa0049.jpg",
+      "title": "Un ratito frente al espejo",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Otra foto de Ashley con un vestido oscuro.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20251212-wa0015",
+      "image": "assets/photos/wa-img-20251212-wa0015.jpg",
+      "title": "Con tu propio estilo",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley posando de lado con un conjunto negro.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260329-wa0045",
+      "image": "assets/photos/wa-img-20260329-wa0045.jpg",
+      "title": "Una camisa grandecita",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley frente al espejo con una camisa azul clara.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260402-wa0023",
+      "image": "assets/photos/wa-img-20260402-wa0023.jpg",
+      "title": "Los ojitos que me encantan",
+      "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
+      "alt": "Primer plano de los ojos de Ashley.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260404-wa0000",
+      "image": "assets/photos/wa-img-20260404-wa0000.jpg",
+      "title": "Así, cerquita",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Retrato de Ashley recostada.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260507-wa0042",
+      "image": "assets/photos/wa-img-20260507-wa0042.jpg",
+      "title": "Tu camiseta de dibujitos",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley frente al espejo con una camiseta negra estampada.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260512-wa0008",
+      "image": "assets/photos/wa-img-20260512-wa0008.jpg",
+      "title": "Otra sonrisa guardada",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley frente al espejo con una camiseta de personajes.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260512-wa0009",
+      "image": "assets/photos/wa-img-20260512-wa0009.jpg",
+      "title": "Esa carita tuya",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley posando frente al espejo con una camiseta de personajes.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260513-wa0031",
+      "image": "assets/photos/wa-img-20260513-wa0031.jpg",
+      "title": "Me quedo con tus ojitos",
+      "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
+      "alt": "Primer plano de los ojos de Ashley.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260513-wa0087",
+      "image": "assets/photos/wa-img-20260513-wa0087.jpg",
+      "title": "Compañía bien pequeñita",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Detalle de Ashley con una patita de gatito apoyada en el pecho.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260514-wa0008",
+      "image": "assets/photos/wa-img-20260514-wa0008.jpg",
+      "title": "Un día de amarillo",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Retrato de Ashley con una camiseta amarilla.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260612-wa0024",
+      "image": "assets/photos/wa-img-20260612-wa0024.jpg",
+      "title": "Un abrazo con compañía",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley recostada junto a un gatito naranja.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260722-wa0059",
+      "image": "assets/photos/wa-img-20260722-wa0059.jpg",
+      "title": "Con tus lentes",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley con lentes redondos y una blusa oscura.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260729-wa0013",
+      "image": "assets/photos/wa-img-20260729-wa0013.jpg",
+      "title": "Una miradita más",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Retrato cercano de Ashley con un collar.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260810-wa0043",
+      "image": "assets/photos/wa-img-20260810-wa0043.jpg",
+      "title": "Hasta el brillito del cabello",
+      "text": "Hasta un mechoncito bajo la luz encuentra su lugar aquí. Me gusta que me compartas esos detalles.",
+      "alt": "Detalle de un mechón del cabello de Ashley bajo la luz.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260810-wa0044",
+      "image": "assets/photos/wa-img-20260810-wa0044.jpg",
+      "title": "Los colores de tu cabello",
+      "text": "Hasta un mechoncito bajo la luz encuentra su lugar aquí. Me gusta que me compartas esos detalles.",
+      "alt": "Ashley mostrando el cabello y sus tonos bajo la luz.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260810-wa0046",
+      "image": "assets/photos/wa-img-20260810-wa0046.jpg",
+      "title": "Me fijo en esas cositas",
+      "text": "Hasta un mechoncito bajo la luz encuentra su lugar aquí. Me gusta que me compartas esos detalles.",
+      "alt": "Primer plano de un mechón de cabello de Ashley.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260810-wa0060",
+      "image": "assets/photos/wa-img-20260810-wa0060.jpg",
+      "title": "Tu carita con lentes",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley con lentes oscuros de marco grueso y una blusa de rayas.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260810-wa0061",
+      "image": "assets/photos/wa-img-20260810-wa0061.jpg",
+      "title": "Rayitas y lentes",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Retrato de Ashley con lentes y una blusa de rayas.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260812-wa0017",
+      "image": "assets/photos/wa-img-20260812-wa0017.jpg",
+      "title": "Un recuerdo en blanco y negro",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley frente al espejo en una foto en blanco y negro.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260825-wa0004",
+      "image": "assets/photos/wa-img-20260825-wa0004.jpg",
+      "title": "Ojitos de cerquita",
+      "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
+      "alt": "Primer plano de los ojos de Ashley en una foto recostada.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260827-wa0000",
+      "image": "assets/photos/wa-img-20260827-wa0000.jpg",
+      "title": "Un abrazo de peluche",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley abrazando un peluche claro.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260827-wa0001",
+      "image": "assets/photos/wa-img-20260827-wa0001.jpg",
+      "title": "Un ratito de calma",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Retrato de Ashley recostada con una mano junto al rostro.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260831-wa0015",
+      "image": "assets/photos/wa-img-20260831-wa0015.jpg",
+      "title": "Tu outfit del día",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley frente al espejo con una blusa negra y una falda de mezclilla.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20260911-wa0031",
+      "image": "assets/photos/wa-img-20260911-wa0031.jpg",
+      "title": "Una miradita de camino",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Primer plano de los ojos de Ashley con un casco.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261008-wa0024",
+      "image": "assets/photos/wa-img-20261008-wa0024.jpg",
+      "title": "Tus ojitos, otra vez",
+      "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
+      "alt": "Detalle de un ojo de Ashley con un mechón de cabello sobre la cara.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261023-wa0017",
+      "image": "assets/photos/wa-img-20261023-wa0017.jpg",
+      "title": "Una foto de tus comienzos",
+      "text": "Una fotito de tus comienzos también es parte de tu historia.",
+      "alt": "Fotografía de Ashley cuando era bebé, sostenida en una mano.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261024-wa0006",
+      "image": "assets/photos/wa-img-20261024-wa0006.jpg",
+      "title": "Haciendo tus cositas",
+      "text": "También quiero guardar las cosas que haces, lo que aprendes y los pequeños momentos de tu día.",
+      "alt": "Ashley de pie detrás de una mesa con preparaciones de repostería.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261028-wa0026",
+      "image": "assets/photos/wa-img-20261028-wa0026.jpg",
+      "title": "Un detalle de tu outfit",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Foto del conjunto de Ashley con una falda de mezclilla.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261028-wa0027",
+      "image": "assets/photos/wa-img-20261028-wa0027.jpg",
+      "title": "Mezclilla y detalles",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Detalle de la falda de mezclilla de Ashley frente al espejo.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261028-wa0030",
+      "image": "assets/photos/wa-img-20261028-wa0030.jpg",
+      "title": "Otro look para guardar",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley con chaqueta roja y falda de mezclilla frente al espejo.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261114-wa0059",
+      "image": "assets/photos/wa-img-20261114-wa0059.jpg",
+      "title": "Una fotito de uniforme",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Ashley con un uniforme oscuro frente al espejo.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261120-wa0034",
+      "image": "assets/photos/wa-img-20261120-wa0034.jpg",
+      "title": "El delineado de tus ojitos",
+      "text": "No solo me acuerdo de tus fotos. También me quedo con esos ojitos y todos sus detallitos.",
+      "alt": "Primer plano del rostro de Ashley con delineado oscuro.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261126-wa0013",
+      "image": "assets/photos/wa-img-20261126-wa0013.jpg",
+      "title": "Los detalles de tu ropa",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Detalle del outfit de Ashley con una blusa clara y una falda de mezclilla.",
+      "category": "Ashley"
+    },
+    {
+      "id": "wa-img-20261126-wa0143",
+      "image": "assets/photos/wa-img-20261126-wa0143.jpg",
+      "title": "El celular, el espejo y tú",
+      "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
+      "alt": "Primer plano del teléfono y la mano de Ashley frente al espejo.",
+      "category": "Ashley"
     }
   ],
   "letters": [
@@ -161,6 +1756,98 @@
       "title": "Un ratito de calma",
       "artist": "Yiruma",
       "src": "assets/audio/yiruma.mp3"
+    }
+  ],
+  "highlights": [
+    "wa-img-20260811-wa0035",
+    "wa-img-20260812-wa0040",
+    "wa-img-20260813-wa0042",
+    "wa-img-20260912-wa0052",
+    "wa-img-20260929-wa0092",
+    "wa-img-20261106-wa0002"
+  ],
+  "pets": [
+    {
+      "id": "pancho",
+      "name": "Panchito",
+      "description": "Gato blanco y negro de Ashley. Darío confirmó que Pancho y Panchito son el mismo y pidió usar Panchito de cariño en toda la página.",
+      "confirmedPhotoIds": [
+        "wa-img-20260610-wa0082",
+        "wa-img-20261106-wa0002",
+        "wa-img-20261106-wa0005"
+      ],
+      "owner": "Ashley",
+      "aliases": [
+        "Pancho"
+      ]
+    },
+    {
+      "id": "naranjoso",
+      "name": "Naranjoso",
+      "description": "Gatito naranja. Nombre confirmado por Darío.",
+      "confirmedPhotoIds": [
+        "wa-img-20260801-wa0019"
+      ],
+      "owner": "Ashley"
+    },
+    {
+      "id": "perico",
+      "name": "Perico",
+      "description": "Gato tricolor. Nombre confirmado por Darío.",
+      "confirmedPhotoIds": [
+        "wa-img-20260929-wa0038",
+        "wa-img-20260929-wa0092"
+      ],
+      "owner": "Ashley"
+    },
+    {
+      "id": "shouta",
+      "name": "Shouta",
+      "owner": "Ashley",
+      "description": "Gato negro con collar claro. Nombre confirmado por Darío.",
+      "confirmedPhotoIds": [
+        "wa-img-20261122-wa0017"
+      ]
+    },
+    {
+      "id": "pancha",
+      "name": "Pancha",
+      "owner": "Darío",
+      "description": "Gata de pelo largo, blanca y con orejitas y manchas negras. Confirmada por Darío como su gata; distinta de Pancho.",
+      "confirmedPhotoIds": [
+        "wa-img-20260813-wa0026"
+      ]
+    },
+    {
+      "id": "blanquito",
+      "name": "Blanquito",
+      "owner": "Ashley",
+      "description": "Gatito blanco fotografiado en el sofá con un cojín rojo. Nombre y dueña confirmados por Darío.",
+      "confirmedPhotoIds": [
+        "wa-img-20260929-wa0039"
+      ]
+    }
+  ],
+  "gifts": [
+    {
+      "id": "cielito",
+      "name": "Cielito",
+      "type": "osito de peluche",
+      "from": "Darío",
+      "to": "Ashley",
+      "confirmedPhotoIds": [
+        "wa-img-20260813-wa0042"
+      ]
+    },
+    {
+      "id": "honguito",
+      "name": "El honguito",
+      "type": "regalo con forma de hongo",
+      "from": "Darío",
+      "to": "Ashley",
+      "confirmedPhotoIds": [
+        "wa-img-20260905-wa0094"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Feliz día, amorcito ♡
 
-Un rincón para Ashley, de Darío. Primera versión estática: diario, álbum con filtros y visor, cartas, 12 razones para amarla, playlist y el regalo original de flores amarillas.
+Un rincón para Ashley, de Darío. Diario, álbum con filtros y visor, cartas, 12 razones para amarla, playlist y el regalo original de flores amarillas. El álbum ya reúne 208 recuerdos, incluidos los gatitos, fotos de Ashley y pequeños detalles recuperados de WhatsApp.
 
 ## Verlo en tu computadora
 
@@ -49,6 +49,9 @@ Los mensajes aparecen ordenados por fecha. Se muestra el más reciente que ya ll
 - `letters`: cartas completas.
 - `reasons`, `sunday`: tus razones y notas de los proyectos anteriores.
 - `songs`: canciones y rutas de audio locales.
+- `highlights`: identificadores de los seis detalles destacados.
+- `pets`: nombres, dueños y fotografías confirmadas de Panchito, Naranjoso, Perico, Shouta, Pancha y Blanquito. Pancho se recuerda como alias de Panchito, por petición de Darío.
+- `gifts`: Cielito, el osito, y el honguito, regalos de Darío para Ashley. Los datos confirmados se conservan en [la memoria del proyecto](docs/PERSONAS_Y_GATITOS.md).
 
 Los archivos de GitHub Pages y de un repositorio público se pueden consultar públicamente. El taller no es un acceso privado: cualquiera puede abrirlo, pero solo quien tenga permiso sobre tu repositorio puede publicar cambios. No hay contraseña ficticia que prometa proteger las fotos.
 
@@ -66,3 +69,5 @@ npm run build
 Se recorrieron las subcarpetas de `C:\Users\User\Desktop\comparacion\Micielito`. Se importaron 29 imágenes y audios únicos, 2 cartas, 12 razones y 12 notas de domingo. La selección inicial del álbum tiene 10 recuerdos; los demás recursos están disponibles en `assets/`. Consulta [el contexto recuperado](docs/CONTEXTO.md), [el inventario](docs/inventario-origen.json) y [el mapa de recursos importados](docs/recursos-importados.json).
 
 El regalo anterior se conserva en `regalos/flores.html` y `DATOS/`.
+
+También se revisaron las 1.442 imágenes de `WhatsApp Images`, incluida `Private/`, y se incorporaron 198 seleccionadas. Consulta [la revisión de WhatsApp](docs/REVISION_WHATSAPP.md) y [el inventario de la selección](docs/seleccion-whatsapp.json). Los originales permanecen intactos.
