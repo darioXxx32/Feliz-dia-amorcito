@@ -67,3 +67,5 @@ Se dejó preparado localmente el workflow con checkout 7.0.1, setup-node 7.2.0, 
 ## Sobrecitos, constelación y juego de memoria
 
 Se comprobaron en Chromium los cuatro sobres, el cambio de notita y el guardado persistente tras recargar. La constelación muestra seis estrellas y distingue a Panchito, de mi amor, de Pancha, de Darío. El juego genera doce cartas con seis parejas, resuelve coincidencias, cuenta intentos y permite reiniciar incluso durante la espera de una pareja fallida sin voltear cartas de la nueva partida. Se completó una partida en seis intentos. Sin errores JavaScript ni desbordamiento horizontal en 320, 390, 768 y 1440 píxeles. La constelación respeta movimiento reducido.
+
+Integración amor: 31 originales trasladados con SHA-256 verificado y ausencia en origen. Probados 45 planes, seis categorías, selección aleatoria, guardado y realizadas persistentes, estado vacío, PDF, 5 cartas, 11 canciones y reproducción de Eres. Sin errores JavaScript ni desbordamiento horizontal a 320, 390, 768 y 1440 píxeles. Capturas locales en .qa/dates-desktop.png y .qa/dates-mobile.png.

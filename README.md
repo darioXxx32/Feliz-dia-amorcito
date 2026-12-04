@@ -1,6 +1,6 @@
 # Feliz día, amorcito ♡
 
-Un rincón para Ashley, de Darío. Diario, álbum con filtros y visor, cartas, 12 razones para amarla, playlist y el regalo original de flores amarillas. El álbum ya reúne 207 recuerdos, incluidos los gatitos, fotos de Ashley y pequeños detalles recuperados de WhatsApp.
+Un rincón para Ashley, de Darío. Diario, álbum con filtros y visor, cartas, 12 razones para amarla, playlist y el regalo original de flores amarillas. El álbum ya reúne 227 recuerdos, incluidos los gatitos, fotos de Ashley y pequeños detalles recuperados de WhatsApp.
 
 ## Verlo en tu computadora
 
@@ -91,3 +91,7 @@ Se recorrieron las subcarpetas de `C:\Users\User\Desktop\comparacion\Micielito`.
 El regalo anterior se conserva en `regalos/flores.html` y `DATOS/`.
 
 También se revisaron las 1.442 imágenes de `WhatsApp Images`, incluida `Private/`, y se incorporaron 197 seleccionadas. Consulta [la revisión de WhatsApp](docs/REVISION_WHATSAPP.md) y [el inventario de la selección](docs/seleccion-whatsapp.json). Los originales permanecen intactos.
+
+## Planes recuperados de amor
+
+45 ideas de citas con filtros, selección al azar, guardadas y realizadas en este navegador, y el cuadernito PDF descargable. Se integraron también 20 fotos, 3 cartas y 5 canciones: el sistema reúne 227 fotos, 5 cartas y 11 canciones. Los originales seleccionados se movieron; el registro está en `docs/traslado-amor.json`. Los documentos fuente conservados en `archivo/amor/` no se incluyen en la publicación.

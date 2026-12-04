@@ -25,6 +25,7 @@ async function init(){
  let reasonIndex=Math.floor(Date.parse(today+'T12:00:00Z')/86400000)%data.reasons.length;const reason=()=>{$('reason').textContent=data.reasons[reasonIndex];};reason();$('another-reason').addEventListener('click',()=>{reasonIndex=(reasonIndex+1)%data.reasons.length;reason();});
  for(const letter of data.letters){const b=make('button','letter-card');const body=make('span');body.append(make('h3','',letter.title),make('p','',letter.subtitle));b.append(make('span','letter-icon','✉'),body);b.addEventListener('click',()=>{$('letter-title').textContent=letter.title;$('letter-text').textContent=letter.text;openDialog($('letter-viewer'));});$('letters').append(b);}
  initMusic(data);
+ initDates(data);
  initPlayful(data);
  initLivingDetails();
 }

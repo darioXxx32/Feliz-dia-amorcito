@@ -1680,6 +1680,166 @@
       "text": "Una fotito tuya, otro pedacito del día que quiero guardar cerquita.",
       "alt": "Primer plano del teléfono y la mano de mi florecita frente al espejo.",
       "category": "Mi bonita"
+    },
+    {
+      "id": "amor-brillaseestababanando",
+      "image": "assets/photos/amor-brillaseestababanando.jpeg",
+      "title": "Brillas sin esfuerzo",
+      "text": "Hasta en un instante cotidiano consigues verte preciosa.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: brillas sin esfuerzo."
+    },
+    {
+      "id": "amor-conelositoqueleregale",
+      "image": "assets/photos/amor-conelositoqueleregale.jpeg",
+      "title": "Tú y el osito",
+      "text": "Verte abrazando algo que te di me derrite completito.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: tú y el osito."
+    },
+    {
+      "id": "amor-conpijama",
+      "image": "assets/photos/amor-conpijama.jpeg",
+      "title": "Pijamita linda",
+      "text": "Tu versión más cómoda también es una de mis favoritas.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: pijamita linda."
+    },
+    {
+      "id": "amor-consulenguitafueralaamo",
+      "image": "assets/photos/amor-consulenguitafueralaamo.jpeg",
+      "title": "Esa carita traviesa",
+      "text": "Tu lado juguetón siempre me roba una sonrisa inmediata.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: esa carita traviesa."
+    },
+    {
+      "id": "amor-decaminoaltrabajo",
+      "image": "assets/photos/amor-decaminoaltrabajo.jpeg",
+      "title": "Camino al trabajo",
+      "text": "Incluso en plena rutina consigues verte increíblemente especial.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: camino al trabajo."
+    },
+    {
+      "id": "amor-ellabrillaconesecabello",
+      "image": "assets/photos/amor-ellabrillaconesecabello.jpeg",
+      "title": "Ese cabello hermoso",
+      "text": "Hay días en que brillas tanto que pareces hecha de luz.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: ese cabello hermoso."
+    },
+    {
+      "id": "amor-enlacamita",
+      "image": "assets/photos/amor-enlacamita.jpeg",
+      "title": "Descansando bonita",
+      "text": "Hasta en calma tienes una ternura que me desarma por completo.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: descansando bonita."
+    },
+    {
+      "id": "amor-enlacamitasulindacarita",
+      "image": "assets/photos/amor-enlacamitasulindacarita.jpeg",
+      "title": "Tu carita linda",
+      "text": "Podría pasar horas enteras viendo esa carita tan hermosa.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: tu carita linda."
+    },
+    {
+      "id": "amor-esacaritapreciosa",
+      "image": "assets/photos/amor-esacaritapreciosa.jpeg",
+      "title": "Carita preciosa",
+      "text": "Hay fotos tuyas que parecen hechas solo para enamorarme más.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: carita preciosa."
+    },
+    {
+      "id": "amor-esbellisima",
+      "image": "assets/photos/amor-esbellisima.jpeg",
+      "title": "Bellísima",
+      "text": "Esta foto confirma exactamente lo que pienso de ti cada día.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: bellísima."
+    },
+    {
+      "id": "amor-esunangelsucarita",
+      "image": "assets/photos/amor-esunangelsucarita.jpeg",
+      "title": "Carita de ángel",
+      "text": "Tienes una dulzura que de verdad se siente como un regalo.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: carita de ángel."
+    },
+    {
+      "id": "amor-juntosen8bit",
+      "image": "assets/photos/amor-juntosen8bit.jpeg",
+      "title": "Nosotros en 8 bits",
+      "text": "Hasta en versión pixelada me sigue encantando este nosotros.",
+      "category": "Juntos",
+      "alt": "Ilustración de nosotros juntos en estilo pixel art."
+    },
+    {
+      "id": "amor-laprimeravesquelediflores",
+      "image": "assets/photos/amor-laprimeravesquelediflores.jpeg",
+      "title": "La primera vez",
+      "text": "Ese recuerdo tiene un lugar especial porque también lo tienes tú.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: la primera vez."
+    },
+    {
+      "id": "amor-pijamayflashellabrilla",
+      "image": "assets/photos/amor-pijamayflashellabrilla.jpeg",
+      "title": "Pijama y destello",
+      "text": "Ni el flash compite con lo mucho que tú brillas.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: pijama y destello."
+    },
+    {
+      "id": "amor-selficonfiltroablancoynegro",
+      "image": "assets/photos/amor-selficonfiltroablancoynegro.jpeg",
+      "title": "Selfie en blanco y negro",
+      "text": "Aunque falten colores, contigo la foto igual se siente llena de vida.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: selfie en blanco y negro."
+    },
+    {
+      "id": "amor-sucaritaprecisisima",
+      "image": "assets/photos/amor-sucaritaprecisisima.jpeg",
+      "title": "Carita precisísima",
+      "text": "No sé cómo haces para salir tan linda de formas tan distintas.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: carita precisísima."
+    },
+    {
+      "id": "amor-tanlindacomounemoji",
+      "image": "assets/photos/amor-tanlindacomounemoji.jpeg",
+      "title": "Más linda que un emoji",
+      "text": "Eres de esas personas que vuelven tierna hasta la pantalla.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: más linda que un emoji."
+    },
+    {
+      "id": "amor-tanlindaquepareceunmarcodecancion",
+      "image": "assets/photos/amor-tanlindaquepareceunmarcodecancion.jpeg",
+      "title": "Como marco de canción",
+      "text": "Pareces una escena bonita de esas que uno no quiere saltarse jamás.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: como marco de canción."
+    },
+    {
+      "id": "amor-uniformecompleto",
+      "image": "assets/photos/amor-uniformecompleto.jpeg",
+      "title": "Uniforme completo",
+      "text": "Te ves hermosa incluso cuando solo estás yendo a cumplir tu día.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: uniforme completo."
+    },
+    {
+      "id": "amor-vestiditonegrobriila",
+      "image": "assets/photos/amor-vestiditonegrobriila.jpeg",
+      "title": "Vestidito negro",
+      "text": "Elegante, preciosa y capaz de dejarme sin palabras en un segundo.",
+      "category": "Mi bonita",
+      "alt": "Una foto para ti, mi bonita: vestidito negro."
     }
   ],
   "letters": [
@@ -1694,6 +1854,24 @@
       "title": "Estoy orgulloso de ti",
       "subtitle": "Para cuando necesites un poquito de ánimo",
       "text": "Mi vida,\n\nSé que hoy fuiste a buscar trabajo y quería que cuando te conectes, en ese preciso instante, te llegue algo que te recuerde lo grande que eres y cuánto te aprecio.\n\nEstoy orgulloso de tu valor, de tus ganas y de cómo enfrentas cada día. Mientras tanteas caminos y muestras tu talento al mundo, aquí tienes mi paciencia, mi apoyo y mi amor.\n\nVuelve con calma, que te espero con un abrazo — literal y virtual.\n\nDarío"
+    },
+    {
+      "id": "veo-tu-esfuerzo",
+      "title": "Mi amor, yo sí veo tu esfuerzo",
+      "subtitle": "La cartita para descansar el corazón",
+      "text": "Mi bonita, mi florecita: hoy quiero que esta carta te hable bajito, bonito, como si mis brazos pudieran llegar hasta ti mientras haces todo lo que haces.\n\nYo sé que hoy el día puede sentirse pesado. Sé que limpiar, cocinar, ordenar, cuidar, volver a limpiar y seguir pendiente de todos no es poca cosa. Eso cansa el cuerpo y también cansa el corazón.\n\nPor eso quiero empezar diciéndote algo que tal vez necesitabas leer: amor, yo sí veo tu esfuerzo. Veo cada cosa pequeña que haces aunque nadie la aplauda. Veo la paciencia que tienes cuando ya estás cansada. Veo lo mucho que das.\n\nVeo a una mujer fuerte, pero no de esas fuerzas frías que no sienten nada. Veo una fuerza dulce. Una fuerza que se levanta, que cuida, que intenta hacerlo bien, que sigue aunque por dentro a veces solo quiera descansar.\n\nY si en algún momento sientes que nadie nota lo que hiciste, quiero que recuerdes esto: una casa no se mantiene sola. La comida no aparece sola. La ropa no queda lista sola. El orden no llega solo. Hay amor, tiempo y energía tuyos en cada rincón.\n\nLo que haces vale. Tu cansancio tiene razón. Tu esfuerzo merece respeto. No eres floja, no eres exagerada, no eres invisible. Eres una persona dando demasiado de sí, y aun así sigues teniendo un corazón precioso.\n\nMi amor, no tienes que demostrar que vales haciendo más y más hasta quedarte sin fuerzas. Tú ya vales. Valías antes de levantarte hoy. Vales cuando ayudas, y también vales cuando necesitas sentarte, respirar y que alguien te cuide a ti.\n\nMe gustaría poder quitarte un poco del peso de encima. Me gustaría prepararte algo rico, acomodarte el cabello, darte un beso en la frente y decirte: ya hiciste suficiente por hoy, ven, descansa aquí conmigo.\n\nComo no siempre puedo estar físicamente ahí, te dejo esta cartita para que te acompañe. Para que cada palabra sea una caricia. Para que mientras suena esta canción recuerdes que hay alguien que te mira con amor, con orgullo y con ternura.\n\nEstoy orgulloso de ti por lo que haces cuando nadie lo ve. Por la manera en que sigues siendo dulce aunque el día sea duro. Por esa forma tuya de cuidar, de preocuparte, de sostener cosas que a veces ni siquiera deberían pedirte.\n\nTambién quiero recordarte que puedes estar cansada sin sentir culpa. Puedes necesitar silencio. Puedes querer llorar un ratito. Puedes no tener ganas de hablar. Eso no te hace débil, mi florecita. Eso te hace humana.\n\nSi hoy te hablaron feo, si hoy sentiste que no apreciaron nada, si hoy te dolió el pecho de tanto aguantar, ven a esta frase y quédate aquí un momento: mi amor, tú mereces amor bonito, paciencia y descanso.\n\nMereces que te den las gracias. Mereces que te pregunten cómo estás. Mereces que te miren con cuidado. Mereces una vida donde no tengas que ganarte cariño a punta de cansancio.\n\nYo amo tu manera de existir. Amo tu ternura, tu carácter, tus ojitos cuando se iluminan, tu forma de hacerme sentir cerca aunque estemos lejos, y esa sensibilidad tuya que convierte cualquier detalle pequeño en algo importante.\n\nNo quiero que pienses que te amo solo cuando puedes con todo. Te amo también cuando estás sensible, cuando estás estresada, cuando necesitas apoyo, cuando quieres que el mundo baje el volumen un momento.\n\nSi pudiera guardar algo en tus manos ahora mismo, pondría calma. Pondría un abrazo largo. Pondría una promesa suave: no estás sola, amor. No tienes que cargar todo sin que nadie te mire. Yo estoy aquí, viéndote y queriéndote muchísimo.\n\nHoy quiero que te des permiso de recibir amor. No tienes que hacer nada para merecerlo. No tienes que limpiar más rápido, sonreír más fuerte ni aguantar más de la cuenta. Solo respira, mi niña bonita.\n\nEres valiente, sí. Pero también eres delicada, importante y digna de cuidado. Y yo quiero cuidar esa parte de ti que a veces escondes para que nadie note que estás agotada.\n\nCuando termines lo que tengas que hacer, aunque sea por un minuto, acuérdate de mí diciéndote esto: gracias por existir, gracias por seguir, gracias por ser tú. Mi mundo es más bonito porque tú estás en él.\n\nY hasta en detalles como adelantar el almuerzo para que Frito pueda ir comiendo, se nota la clase de mujer que eres: pendiente, noble, amorosa, cuidadosa, de esas personitas que hacen el bien sin andar presumiéndolo.\n\nTu esfuerzo es muy reconocido por mí, aunque a veces tu familia no lo haga como debería. Yo veo lo que haces, amor. Veo lo mucho que sostienes, veo lo mucho que das, y para mí eres una persona increíble.\n\nNo eres increíble solo porque eres hermosa, aunque para mí lo eres muchísimo. Eres increíble por tu corazón tan hermoso, por tu forma de cuidar, por tu manera de seguir siendo tierna incluso cuando estás cansada.\n\nTe amo, mi amor. Te amo lento, bonito, con paciencia, con orgullo y con apoyo incondicional. Esta carta queda aquí para repetirte todas las veces que haga falta que tu esfuerzo cuenta, tu corazón cuenta y tú cuentas muchísimo. Yo estoy contigo, mi florecita, hoy, mañana y en cada día que necesites recordar lo valiosa que eres.\n\nCon todo mi amor, Darío"
+    },
+    {
+      "id": "margaritas-para-ti",
+      "title": "Margaritas para celebrar tu vida",
+      "subtitle": "La dedicatoria de tu cumpleaños, mi florecita",
+      "text": "Feliz cumpleaños, mi amor 🤍🌼\n\nHoy es uno de esos días en los que quisiera encontrar las palabras más bonitas que existen para poder explicarte todo lo que significas para mí, pero siento que ninguna palabra sería suficiente.\n\nAun así, quiero escribirte, porque no quería dejar pasar este día sin recordarte lo especial que eres para mí y sin hacerte saber que hoy, entre tantas cosas, hay alguien que está pensando muchísimo en ti y deseando de todo corazón que seas inmensamente feliz.\n\nPrimero quiero decirte algo muy sencillo, pero completamente sincero:\nme alegra muchísimo que existas.\n\nMe alegra que un día como hoy haya nacido una persona como tú. Me alegra haberte conocido, haber coincidido contigo y haber tenido la oportunidad de descubrir poco a poco esa persona tan especial que eres.\n\nQuizá no siempre encuentre la manera perfecta de decirlo, pero tienes una forma de quedarte en mis pensamientos incluso cuando no estás presente. Hay momentos en los que algo pequeño me recuerda a ti, una canción, una conversación, una fecha, una palabra, una situación cualquiera… y de repente apareces en mi mente con esa facilidad que tienen solamente las personas que realmente importan.\n\nY precisamente por eso hoy quería hacer algo diferente para ti.\n\nQuise mandarte margaritas. 🌼\n\nTal vez para algunas personas solamente sean flores bonitas, pero para mí hoy significan muchísimo más. Las elegí pensando en ti, imaginando el momento en que las recibirías y esperando que, al verlas, pudieras sentir aunque fuera una pequeña parte del cariño con el que te las envié.\n\nMe gustan las margaritas porque no necesitan ser exageradas para ser bonitas. Tienen una belleza sencilla, delicada y especial. Y quizá por eso pensé en ellas para ti.\n\nPorque a veces las cosas más bonitas no son necesariamente las más grandes ni las más llamativas; son esas que simplemente llegan al corazón y hacen que uno sonría sin darse cuenta.\n\nQuería que esas flores fueran una manera de decirte algo que quizá no siempre sé expresar con palabras:\n\nQue eres muy especial para mí.\nQue me importas.\nQue deseo verte feliz.\n\nY que me hace ilusión poder celebrar, aunque sea de alguna manera, el día en que comenzó tu historia.\n\nCada una de esas margaritas lleva un pensamiento mío para ti.\n\nUna representa una sonrisa que espero provocarte, otra un momento bonito que deseo que llegue a tu vida, otra todos esos sueños que espero que puedas cumplir, otra cada abrazo que ojalá recibas hoy, y otra simplemente mi deseo de que nunca te falten motivos para seguir sonriendo.\n\nY si pudiera pedir algo por ti en este cumpleaños, pediría que la vida sea amable contigo.\n\nQue encuentres personas que sepan valorar tu corazón, que sepan cuidar tus sentimientos y que nunca te hagan sentir que tienes que cambiar para merecer cariño. Deseo que tengas días llenos de tranquilidad, momentos que quieras guardar para siempre y recuerdos que algún día puedas mirar con una sonrisa.\n\nQuiero que sepas que deseo cosas bonitas para ti incluso más allá de este cumpleaños.\n\nDeseo que cumplas cada una de tus metas.\nQue tengas la valentía de perseguir aquello que realmente quieres.\nQue nunca dudes de todo lo que puedes llegar a conseguir.\nQue encuentres felicidad incluso en los días difíciles.\nQue tengas personas a tu lado que celebren tus triunfos, te acompañen en tus momentos complicados y te recuerden lo importante que eres.\n\nY, sobre todo, deseo que nunca olvides lo mucho que vales.\n\nA veces la vida pasa demasiado rápido y no nos detenemos a decirle a las personas cuánto significan para nosotros. Por eso hoy quiero aprovechar para hacerlo.\n\nGracias por ser tú.\n\nGracias por cada conversación, por cada momento, por cada sonrisa, por cada pequeño detalle y por todas esas cosas que quizá para ti parecen normales, pero que para mí pueden significar muchísimo más de lo que imaginas.\n\nNo sé exactamente qué traerá el futuro, ni qué caminos terminará tomando cada uno, pero sí sé que me alegra muchísimo que nuestros caminos se hayan cruzado. Y entre tantas cosas que podrían haber pasado de otra manera, me quedo con la bonita coincidencia de haberte conocido.\n\nHay personas que uno conoce y simplemente recuerda.\nHay otras que uno conoce y empieza a extrañar cuando no están.\nY también existen esas personas que, sin hacer demasiado ruido, terminan ocupando un espacio especial en el corazón.\n\nTú eres una de esas personas para mí.\n\nPor eso quería que tu cumpleaños tuviera algo que pudiera recordarte este cariño. Algo que pudieras mirar y pensar que alguien eligió cada detalle pensando en ti.\n\nY sí, son margaritas… pero detrás de ellas hay muchísimo más.\n\nEstá el deseo de verte sonreír.\nEstá la ilusión de hacerte sentir especial.\nEstá la alegría de celebrar tu vida.\nEstá todo el cariño que tengo por ti.\nY están también todas esas palabras que quizá no siempre digo, pero que existen.\n\nHoy quisiera que pudieras verte por un instante como te ven las personas que te quieren.\n\nQue pudieras darte cuenta de la cantidad de cosas bonitas que hay en ti. Que pudieras entender que eres alguien digno de recibir amor, atención, cariño y detalles bonitos. Que pudieras recordar que no necesitas hacer nada extraordinario para merecer todo eso simplemente porque eres tú.\n\nEspero que hoy recibas muchísimos mensajes, abrazos, regalos y buenos deseos. Pero también espero que, entre todos ellos, estas margaritas te hagan sentir algo diferente: que alguien se tomó un momento para elegir algo pensando específicamente en ti y con la intención de hacerte sonreír.\n\nY quizá cuando las mires dentro de unos días, cuando ya haya pasado tu cumpleaños y todo vuelva a la normalidad, todavía quede en ellas un pequeño recuerdo de este día.\n\nUn recuerdo de que alguien quiso hacerte sentir especial.\nDe que alguien pensó en ti.\nDe que alguien quiso celebrar tu existencia.\nY de que, en medio de un mundo tan grande, existe alguien para quien tu sonrisa tiene un valor enorme.\n\nFeliz cumpleaños, mi amor. 🌼🤍\n\nEspero que este nuevo año de tu vida esté lleno de historias bonitas, de oportunidades, de sueños cumplidos, de personas sinceras y de momentos que hagan que algún día mires atrás y digas: “qué bonito fue ese año”.\n\nEspero que sonrías muchísimo.\nEspero que te quieran muchísimo.\nEspero que seas muy feliz.\nY espero que nunca dejes de ser esa persona tan especial que eres.\n\nHoy las flores son para ti, pero sinceramente siento que ninguna cantidad de margaritas podría representar completamente todo lo bonito que deseo para tu vida.\n\nAsí que mientras existan margaritas, quiero que alguna vez recuerdes que hubo un cumpleaños en el que alguien las eligió para ti con muchísimo cariño.\n\nPorque entre todas las flores que podía escoger, escogí margaritas.\nY entre tantas personas que existen en el mundo, hoy quería celebrar a una sola:\n\na ti.\n\nFeliz cumpleaños, mi amor. 🤍🌼\n\nQue la vida te regale todo aquello que tu corazón desea, que nunca te falten razones para sonreír y que este nuevo año venga cargado de momentos tan bonitos que terminen convirtiéndose en recuerdos inolvidables.\n\nY ojalá, entre todos esos recuerdos, también existan algunos que podamos compartir.\n\nDisfruta muchísimo tu día, preciosa.\n\nHoy el mundo celebra que naciste, y yo celebro la suerte de haberte conocido. 🌼🤍\n\nCon cariño, Darío"
+    },
+    {
+      "id": "orgullo-de-ti",
+      "title": "Qué orgullo me da quererte",
+      "subtitle": "Para cuando vuelvas de ayudar a tu mamita",
+      "text": "Mi amorcito, esta fotito me derrite porque se siente como nosotros: tú y yo cerquita en el corazón, aunque a veces la distancia nos quiera poner lejos. Ese besito pixelado parece chiquito, pero para mí guarda un amor enorme.\n\nHoy saliste a entregar pedidos con tu ma, mi cielito, y yo solo puedo pensar en lo linda que eres por dentro. Ayudaste con amor, con paciencia y con ese corazón tuyo que me enamora tanto.\n\nMi princesa, tú no sabes lo mucho que admiro verte dar la mano cuando hace falta. Para mí eres la niña más linda de todo Cúcuta, pero también la más noble, la más tierna y la más especial.\n\nMi amor, cada pedido que ayudaste a entregar también llevaba un pedacito de tu esfuerzo. Tal vez fue cansado, tal vez fue largo, pero lo hiciste con esa forma tuya tan hermosa de responder por los que amas.\n\nMi vida, ayudar a tu mamá no es cualquier cosa. Es un gesto de amor de esos que no necesitan ruido para ser enormes. Yo veo tu esfuerzo, mi cielito, y te lo agradezco de corazón.\n\nOjalá esta sorpresita te reciba bonito, mi amorcito. Quiero darte un abrazo de esos que descansan el alma y recordarte que, aunque llegues cansadita, para mí sigues viéndote preciosa.\n\nGracias por moverte, por cuidar, por acompañar, por dar lo mejor de ti. Me encantas en tus días arregladita, pero también me encantas cuando estás haciendo cosas reales, bonitas y valientes por tu familia.\n\nNo se te olvide, mi amor: hiciste un buen trabajo, eres increíble y te agradezco de corazón todo el esfuerzo que pusiste al darle la mano a tu madre. Eres mi amorcito, mi vida, mi princesa hermosa.\n\nTe amo, mi florecita. — Darío"
     }
   ],
   "reasons": [
@@ -1754,6 +1932,31 @@
       "title": "Un ratito de calma",
       "artist": "Yiruma",
       "src": "assets/audio/yiruma.mp3"
+    },
+    {
+      "title": "Te quiero tanto",
+      "artist": "Kevin Kaarl",
+      "src": "assets/audio/kevin-kaarl-te-quiero-tanto.mp3"
+    },
+    {
+      "title": "Veo en ti la luz",
+      "artist": "Nuestra canción de luz",
+      "src": "assets/audio/veo-en-ti-la-luz.mp3"
+    },
+    {
+      "title": "Eres",
+      "artist": "Café Tacvba",
+      "src": "assets/audio/eres-cafe-tacvba.mp3"
+    },
+    {
+      "title": "Brillas",
+      "artist": "León Larregui",
+      "src": "assets/audio/brillas-leon-larregui.mp3"
+    },
+    {
+      "title": "Labios rotos",
+      "artist": "Zoé",
+      "src": "assets/audio/labios-rotos-zoe.mp3"
     }
   ],
   "highlights": [
@@ -1894,5 +2097,278 @@
         "Por hoy podemos dejar los pendientes a un lado. Me quedo con lo bonito de haberte elegido otro día. Hasta mañana, mi bonita."
       ]
     }
-  ]
+  ],
+  "dateIdeas": [
+    {
+      "id": "cita-1",
+      "title": "Búsqueda del tesoro a distancia",
+      "text": "Yo te voy dando pistas y tú vas buscando cositas en tu casa. Pueden ser objetos que recuerden a nosotros, cosas raras, algo bonito o un tesorito final que te deje una sorpresa mía.",
+      "category": "Moverse y reír"
+    },
+    {
+      "id": "cita-2",
+      "title": "Carrera de objetos",
+      "text": "Ponemos un cronómetro y uno dice algo como “trae algo rojo“ o “trae algo suave“. El primero que vuelva con el objeto gana el punto, mi amor.",
+      "category": "Moverse y reír"
+    },
+    {
+      "id": "cita-3",
+      "title": "El reto de “tráeme...“",
+      "text": "Uno pide algo especial, como “tráeme algo que te represente“, y el otro lo enseña explicando por qué lo escogió. Puede salir gracioso o muy tierno.",
+      "category": "Moverse y reír"
+    },
+    {
+      "id": "cita-4",
+      "title": "Caza fotográfica",
+      "text": "Nos damos una lista de fotos para conseguir en pocos minutos. Después volvemos a la llamada y enseñamos lo que encontramos, como una mini aventura desde cada casa.",
+      "category": "Moverse y reír"
+    },
+    {
+      "id": "cita-5",
+      "title": "Caja misteriosa",
+      "text": "Cada uno prepara una cajita con objetos y el otro tiene que adivinar qué hay dentro haciendo preguntas. Me gusta porque mezcla misterio, risa y curiosidad.",
+      "category": "Moverse y reír"
+    },
+    {
+      "id": "cita-6",
+      "title": "Encuentra la diferencia",
+      "text": "Uno mira bien la pantalla, el otro se va un momento y cambia tres cositas de su cuarto o de su apariencia. Luego toca descubrir qué cambió.",
+      "category": "Moverse y reír"
+    },
+    {
+      "id": "cita-7",
+      "title": "Cambio de outfit",
+      "text": "Elegimos un tema y tenemos unos minutos para vestirnos como si fuéramos a una cita, como villanos, millonarios o cualquier idea absurda que se nos ocurra.",
+      "category": "Moverse y reír"
+    },
+    {
+      "id": "cita-8",
+      "title": "Makeover a distancia",
+      "text": "Cada uno decide detalles del look del otro: peinado, accesorios o ropa. Después hacemos una mini pasarela, mi reina, aunque sea solo para reírnos.",
+      "category": "Moverse y reír"
+    },
+    {
+      "id": "cita-9",
+      "title": "Actúa y adivina",
+      "text": "Uno actúa sin hablar y el otro adivina. Podemos hacerlo con películas, videojuegos, memes, situaciones nuestras o estados de ánimo.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-10",
+      "title": "Dibujarnos mutuamente",
+      "text": "Nos damos tres minutos para dibujarnos sin borrar nada. Al final mostramos los dibujos y decidimos cuál quedó más bonito, más raro o más parecido.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-11",
+      "title": "Pictionary",
+      "text": "Uno dibuja algo y el otro intenta adivinarlo. Podemos usar personajes, comida, lugares, videojuegos o cosas que tengan que ver con nosotros.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-12",
+      "title": "Karaoke absurdo",
+      "text": "Cantamos sin presión, sin vergüenza y sin necesidad de hacerlo bien. De hecho, mientras más dramático o exagerado salga, mejor.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-13",
+      "title": "Actuar escenas",
+      "text": "Inventamos una situación y la actuamos por unos minutos. Puede ser una primera cita rara, dos detectives, una pareja peleando por el último chocolate o cualquier escena tonta.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-14",
+      "title": "Hacer una película de un minuto",
+      "text": "Elegimos un tema, pensamos una mini historia y la actuamos rápido. Sería como hacer una peliculita nuestra en plena llamada.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-15",
+      "title": "No te rías",
+      "text": "Uno intenta hacer reír al otro con voces, caras, historias o imitaciones. Pierde quien se ría primero, aunque yo siento que contigo perdería rápido.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-16",
+      "title": "Hablar con acentos",
+      "text": "Durante unos minutos hablamos con un acento o personaje. La gracia es no romper el papel, aunque seguro nos vamos a terminar riendo.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-17",
+      "title": "El juicio",
+      "text": "Uno acusa al otro de algo absurdo y el otro tiene que defenderse. Podemos actuar como juez, abogado y testigos, como si una tontería fuera el caso más importante del mundo.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-18",
+      "title": "Tribunal de decisiones",
+      "text": "Debatimos preguntas tontas como si fueran asuntos serios. Cada uno defiende su postura y luego decidimos quién ganó el debate.",
+      "category": "Actuar y adivinar"
+    },
+    {
+      "id": "cita-19",
+      "title": "Qué tanto me conoces",
+      "text": "Cada uno prepara preguntas sobre gustos, recuerdos y manías. Me gustaría jugarlo contigo, mi florecita, para ver cuánto sabemos del otro y aprender más.",
+      "category": "Conocernos"
+    },
+    {
+      "id": "cita-20",
+      "title": "Quién de los dos",
+      "text": "Respondemos preguntas como “quién se duerme primero“, “quién pediría perdón primero“ o “quién sobreviviría mejor“. Es simple, pero puede sacar muchas risas.",
+      "category": "Conocernos"
+    },
+    {
+      "id": "cita-21",
+      "title": "Dos verdades y una mentira",
+      "text": "Cada uno dice tres cosas sobre sí mismo: dos verdaderas y una falsa. El otro tiene que descubrir cuál es la mentira.",
+      "category": "Conocernos"
+    },
+    {
+      "id": "cita-22",
+      "title": "Detective",
+      "text": "Uno inventa una historia o piensa en un objeto escondido, y el otro tiene pocas preguntas para descubrir qué pasó. Es como jugar a investigar juntos.",
+      "category": "Conocernos"
+    },
+    {
+      "id": "cita-23",
+      "title": "Trivia de nuestra relación",
+      "text": "Nos hacemos preguntas sobre nosotros: recuerdos, apodos, primeras veces, memes internos y cosas que solo tú y yo entendemos.",
+      "category": "Conocernos"
+    },
+    {
+      "id": "cita-24",
+      "title": "Nuestro museo",
+      "text": "Cada uno trae algunos objetos que representen momentos de la relación. Los mostramos y contamos qué recuerdo nos despiertan, mi corazón.",
+      "category": "Conocernos"
+    },
+    {
+      "id": "cita-25",
+      "title": "Preguntas de pareja por niveles",
+      "text": "Empezamos con preguntas fáciles, seguimos con unas más personales y terminamos con preguntas profundas. Así podemos reírnos y también hablar bonito.",
+      "category": "Conocernos"
+    },
+    {
+      "id": "cita-26",
+      "title": "Tienes $1 millón",
+      "text": "Nos ponemos escenarios raros con dinero, viajes o decisiones difíciles. Puede empezar como juego y terminar en conversaciones interesantes sobre lo que queremos.",
+      "category": "Conocernos"
+    },
+    {
+      "id": "cita-27",
+      "title": "Construcción simultánea",
+      "text": "Con cosas simples como papel, vasos o lápices, intentamos construir algo al mismo tiempo: una torre, una casa, un corazón o algo que represente lo nuestro.",
+      "category": "Crear juntos"
+    },
+    {
+      "id": "cita-28",
+      "title": "Cocinar juntos",
+      "text": "Cada uno prepara algo desde su casa mientras estamos en llamada. Luego lo presentamos como si fuera una competencia de cocina de pareja.",
+      "category": "Crear juntos"
+    },
+    {
+      "id": "cita-29",
+      "title": "Degustación misteriosa",
+      "text": "Cada uno busca varias cositas para probar y el otro intenta adivinar qué son. Puede ser dulce, fruta, bebida o alguna mezcla rara.",
+      "category": "Crear juntos"
+    },
+    {
+      "id": "cita-30",
+      "title": "Avatar del otro",
+      "text": "Cada uno crea al otro como personaje de videojuego, anime, superhéroe, villano o lo que queramos. Después explicamos sus poderes y personalidad.",
+      "category": "Crear juntos"
+    },
+    {
+      "id": "cita-31",
+      "title": "Diseñemos nuestra casa",
+      "text": "Cada uno imagina cómo sería nuestra futura casa. Podemos pensar en el cuarto, la cocina, la sala, mascotas, espacio gamer o un lugar para nuestras citas.",
+      "category": "Crear juntos"
+    },
+    {
+      "id": "cita-32",
+      "title": "Planear un viaje ficticio",
+      "text": "Elegimos un país, un presupuesto y unos días. Armamos un viaje imaginario y vemos qué haríamos juntos si pudiéramos irnos de aventura.",
+      "category": "Crear juntos"
+    },
+    {
+      "id": "cita-33",
+      "title": "Cápsula del tiempo",
+      "text": "Escribimos cómo estamos ahora, qué queremos vivir y qué esperamos de nosotros. Lo guardamos para abrirlo en el futuro y recordar este momento.",
+      "category": "Crear juntos"
+    },
+    {
+      "id": "cita-34",
+      "title": "Cartas rápidas",
+      "text": "Nos damos pocos minutos para escribir una cartita con un tema bonito: algo que amo de ti, algo que admiro o algo que quiero vivir contigo.",
+      "category": "Crear juntos"
+    },
+    {
+      "id": "cita-35",
+      "title": "Adivina la canción",
+      "text": "Ponemos unos segundos de una canción y el otro intenta adivinarla. También podemos hacerlo solo con canciones que nos recuerden a nosotros.",
+      "category": "Jugar y cantar"
+    },
+    {
+      "id": "cita-36",
+      "title": "Rompecabezas contra reloj",
+      "text": "Cada uno escoge un reto, como sudoku, puzzle, crucigrama, cubo Rubik o juego móvil. Competimos para ver quién termina primero.",
+      "category": "Jugar y cantar"
+    },
+    {
+      "id": "cita-37",
+      "title": "Torneo de juegos",
+      "text": "Armamos varias rondas: canciones, dibujo, preguntas, búsqueda de objetos y actuación. Al final, quien tenga más puntos gana un premio.",
+      "category": "Jugar y cantar"
+    },
+    {
+      "id": "cita-38",
+      "title": "Olimpiadas de pareja",
+      "text": "Hacemos una noche entera de pruebas pequeñas y vamos anotando ganadores. Sería nuestra competencia oficial de tonterías lindas, mi amor.",
+      "category": "Jugar y cantar"
+    },
+    {
+      "id": "cita-39",
+      "title": "Videojuego con reglas absurdas",
+      "text": "Si jugamos juntos, le ponemos reglas extras a la partida. Quien pierda puede hacer un reto, contar algo o jugar de una forma rara.",
+      "category": "Jugar y cantar"
+    },
+    {
+      "id": "cita-40",
+      "title": "Tú decides mi videojuego",
+      "text": "Uno juega y el otro toma las decisiones importantes. Así la partida se vuelve una aventura de los dos, aunque solo uno tenga el control.",
+      "category": "Jugar y cantar"
+    },
+    {
+      "id": "cita-41",
+      "title": "Reto de memes",
+      "text": "Cada uno busca memes que representen al otro, la relación o alguna situación nuestra. Después los mostramos y explicamos por qué quedan tan perfectos.",
+      "category": "Jugar y cantar"
+    },
+    {
+      "id": "cita-42",
+      "title": "Ruleta de retos",
+      "text": "Hacemos una lista de retos y usamos un número al azar para escoger. Puede salir cantar, dibujar, contar una anécdota, buscar algo o hacer una pregunta.",
+      "category": "Jugar y cantar"
+    },
+    {
+      "id": "cita-43",
+      "title": "Supervivencia",
+      "text": "Imaginamos que estamos atrapados en una isla o en una situación difícil. Tenemos que escoger objetos, tomar decisiones y ponernos de acuerdo como equipo.",
+      "category": "Imaginar aventuras"
+    },
+    {
+      "id": "cita-44",
+      "title": "Apocalipsis zombie",
+      "text": "Creamos nuestra estrategia para sobrevivir juntos: dónde escondernos, qué llevar, quién maneja, quién vigila y cómo nos cuidamos.",
+      "category": "Imaginar aventuras"
+    },
+    {
+      "id": "cita-45",
+      "title": "La búsqueda del tesoro definitiva",
+      "text": "Para una noche especial, yo podría prepararte una aventura completa con pistas, retos, recuerdos, canciones y un tesoro final. Sería mi forma de decirte: “amor, hoy no tendremos una llamada normal; hoy tienes una misión hecha con cariño“.",
+      "category": "Imaginar aventuras"
+    }
+  ],
+  "dateIdeasDocument": "assets/downloads/citas-a-distancia.pdf"
 }
