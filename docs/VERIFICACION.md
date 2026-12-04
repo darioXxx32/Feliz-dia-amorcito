@@ -39,3 +39,9 @@ Verificada también el 4 de diciembre de 2026:
 - Sin desbordamiento horizontal en los anchos 320, 390, 768 y 1440. Verificada la preferencia de movimiento reducido para el corazón.
 - Repetido el recorrido del álbum de 208 recuerdos y del editor después de añadir la bienvenida: conserva filtros, nombres, detalles y exportación.
 - Sintaxis, rutas, contenido y generación de `dist/` correctos. Sin errores JavaScript ni recursos locales faltantes durante los recorridos.
+
+## Corrección de caché de estilos
+
+Se reprodujo el corazón gigante combinando la bienvenida nueva con el CSS anterior. La página publicada, en un contexto sin caché previa, carga correctamente la bienvenida y el corazón de 125 píxeles. Los recursos publicados responden con una caché de 600 segundos, compatible con la mezcla observada por Darío.
+
+`build.cjs` añade a las URLs del CSS y los scripts un hash de su contenido, tanto en la portada como en el editor. Se comprobó que la bienvenida y el álbum funcionan incluso cuando la URL anterior del CSS sigue devolviendo los estilos viejos. También se añadieron dimensiones explícitas al SVG del corazón y a los iconos del reproductor. Sintaxis, contenido y compilación correctos; verificado en escritorio y móvil.

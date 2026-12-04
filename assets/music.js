@@ -2,7 +2,7 @@
 function initMusic(data) {
  const el=id=>document.getElementById(id),audio=el('player');
  const shapes={play:'<path d="m9 5 11 7-11 7V5Z" fill="currentColor" stroke="none"/>',pause:'<path d="M8 5v14M16 5v14" stroke-width="4"/>',next:'<path d="m5 5 10 7-10 7V5Z" fill="currentColor" stroke="none"/><path d="M19 5v14"/>',previous:'<path d="m19 5-10 7 10 7V5Z" fill="currentColor" stroke="none"/><path d="M5 5v14"/>',shuffle:'<path d="M3 6h3c5 0 7 12 12 12h3M18 15l3 3-3 3M3 18h3c2 0 4-3 6-6s4-6 6-6h3M18 3l3 3-3 3"/>',repeat:'<path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/>',heart:'<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>',volume:'<path d="m11 5-6 4H2v6h3l6 4V5ZM15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/>'};
- const icon=name=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+shapes[name]+'</svg>';
+ const icon=name=>'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+shapes[name]+'</svg>';
  const icons={'play-pause':'play','dock-play':'play','previous-song':'previous','next-song':'next','dock-next':'next',shuffle:'shuffle',repeat:'repeat','favorite-song':'heart','volume-icon':'volume'};
  for(const [id,name]of Object.entries(icons))el(id).innerHTML=icon(name);
  if(!data.songs?.length){el('audio-status').textContent='Pronto tendremos una canción para escuchar juntos.';for(const b of el('music-player').querySelectorAll('button,input'))b.disabled=true;el('music-toggle').disabled=true;return;}
