@@ -1,0 +1,118 @@
+[
+  {
+    "source": "beso .jpeg",
+    "path": "assets/photos/beso-.jpeg"
+  },
+  {
+    "source": "fotitos/CuandoMatamosAlDragon.jpg",
+    "path": "assets/photos/cuandomatamosaldragon.jpg"
+  },
+  {
+    "source": "fotitos/elladebebeconsushermanos.jpg",
+    "path": "assets/photos/elladebebeconsushermanos.jpg"
+  },
+  {
+    "source": "fotitos/EllaDePequeñita.jpg",
+    "path": "assets/photos/elladepequenita.jpg"
+  },
+  {
+    "source": "fotitos/Elladeunpoquitomasgrandeysufamilia.jpg",
+    "path": "assets/photos/elladeunpoquitomasgrandeysufamilia.jpg"
+  },
+  {
+    "source": "fotitos/Ellafoto.jpg",
+    "path": "assets/photos/ellafoto.jpg"
+  },
+  {
+    "source": "fotitos/Fotomia.jpg",
+    "path": "assets/photos/fotomia.jpg"
+  },
+  {
+    "source": "fotitos/Nosotros.png",
+    "path": "assets/photos/nosotros.png"
+  },
+  {
+    "source": "fotitos/NosotrosAbrazados.jpg",
+    "path": "assets/photos/nosotrosabrazados.jpg"
+  },
+  {
+    "source": "fotitos/NosotrosConCalabazas.jpg",
+    "path": "assets/photos/nosotrosconcalabazas.jpg"
+  },
+  {
+    "source": "fotitos/NosotrosTomadosmanosky.jpg",
+    "path": "assets/photos/nosotrostomadosmanosky.jpg"
+  },
+  {
+    "source": "fotitos/nuestrasmanos.jpg",
+    "path": "assets/photos/nuestrasmanos.jpg"
+  },
+  {
+    "source": "fotitos/NuestrosPersonajes Minecraft.jpg",
+    "path": "assets/photos/nuestrospersonajes-minecraft.jpg"
+  },
+  {
+    "source": "fotitos/SusOjitos.jpg",
+    "path": "assets/photos/susojitos.jpg"
+  },
+  {
+    "source": "fotitos/Undiaunniñoseperdio.jpg",
+    "path": "assets/photos/undiaunninoseperdio.jpg"
+  },
+  {
+    "source": "Micielito/fotitos/WhatsApp Image 2026-01-26 at 20.10.38.jpeg",
+    "path": "assets/photos/whatsapp-image-2026-01-26-at-20.10.38.jpeg"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/audio/ColdplayYellow1.mp3",
+    "path": "assets/audio/coldplayyellow1.mp3"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/audio/dime4.mp3",
+    "path": "assets/audio/dime4.mp3"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/audio/SayYesToHeaven3.mp3",
+    "path": "assets/audio/sayyestoheaven3.mp3"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/audio/SiMeEsperas2.mp3",
+    "path": "assets/audio/simeesperas2.mp3"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/audio/tequierotanto5.mp3",
+    "path": "assets/audio/tequierotanto5.mp3"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/audio/Yiruma.mp3",
+    "path": "assets/audio/yiruma.mp3"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/img/photos/beso.gif",
+    "path": "assets/photos/beso.gif"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/img/photos/fondo.gif",
+    "path": "assets/photos/fondo.gif"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/img/photos/guardia.gif",
+    "path": "assets/photos/guardia.gif"
+  },
+  {
+    "source": "Micielito/SanValentin_Ash/static/img/photos/imagenprueba.jpeg",
+    "path": "assets/photos/imagenprueba.jpeg"
+  },
+  {
+    "source": "sonidito.mp3",
+    "path": "assets/audio/sonidito.mp3"
+  },
+  {
+    "source": "Web-Flores-main/DATOS/img/Floricienta.mp3",
+    "path": "assets/audio/floricienta.mp3"
+  },
+  {
+    "source": "Web-Flores-main/DATOS/img/flowers.png",
+    "path": "assets/photos/flowers.png"
+  }
+]

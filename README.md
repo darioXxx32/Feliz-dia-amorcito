@@ -1,0 +1,68 @@
+# Feliz día, amorcito ♡
+
+Un rincón para Ashley, de Darío. Primera versión estática: diario, álbum con filtros y visor, cartas, 12 razones para amarla, playlist y el regalo original de flores amarillas.
+
+## Verlo en tu computadora
+
+Necesitas Node.js 20 o superior. Dentro de esta carpeta:
+
+```powershell
+npm run dev
+```
+
+Abre http://127.0.0.1:4173. Para el taller: http://127.0.0.1:4173/editor.html. Usa el servidor; abrir el HTML con doble clic no permite cargar el JSON en algunos navegadores. No requiere instalar dependencias.
+
+Si PowerShell bloquea `npm.ps1`, utiliza `npm.cmd run dev`, `npm.cmd run check` y `npm.cmd run build`.
+
+## Publicar en GitHub Pages
+
+1. Sube los archivos de esta versión a la rama `main` del repositorio `darioXxx32/Feliz-dia-amorcito`.
+2. En GitHub abre **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+3. En **Actions**, ejecuta **Publicar nuestro rincón**, o haz un nuevo push a `main`.
+4. Cuando termine, la dirección prevista es https://darioxxx32.github.io/Feliz-dia-amorcito/ . El enlace definitivo lo entrega el despliegue de GitHub.
+
+El workflow comprueba el contenido, genera `dist/` y publica únicamente la web y sus recursos. `docs/`, los scripts y los inventarios no se incluyen en el artefacto de Pages. También puedes servir directamente la raíz usando la opción de publicar desde la rama `main`, carpeta `/`, sin el workflow.
+
+Referencia: [documentación oficial de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Actualizar cada día
+
+1. Entra en `editor.html` o en **Mi taller de detalles**, al final de la página.
+2. Elige diario, foto del álbum o carta. Escribe y añade una foto si quieres.
+3. Pulsa **Guardar en borrador**. Puedes editar o eliminar detalles desde la lista de esa sección.
+4. Pulsa **Descargar content.json**. Contiene el contenido anterior y tus cambios; las fotos nuevas se comprimen e incluyen dentro del JSON.
+5. En GitHub reemplaza **data/content.json** por el archivo descargado y confirma el cambio. Si el navegador renombró la descarga, devuélvele el nombre exacto `content.json`.
+
+**Guardar un borrador no publica cambios.** Solo vive en el navegador de ese equipo. Descarga una copia para respaldarlo o importarlo en otro equipo. Si alguien más actualiza el repositorio, descarga el JSON publicado e impórtalo antes de continuar, para no sobrescribir cambios con un borrador viejo. Puedes usar **Volver al contenido publicado** para descartar tu borrador. El taller no utiliza tokens ni escribe en GitHub.
+
+Para muchas fotos es mejor poner los archivos en `assets/photos/` y usar su ruta en el JSON; las imágenes incluidas en el JSON son cómodas para detalles cotidianos, pero aumentan su tamaño y pueden agotar el almacenamiento del navegador. El taller te avisa si ocurre: descarga antes de cerrar.
+
+Los mensajes aparecen ordenados por fecha. Se muestra el más reciente que ya llegó y se guarda el resto en el historial. El día se calcula en `America/Guayaquil`. Una fecha futura cambia cuándo se muestra el mensaje en la interfaz, pero **no oculta su contenido en el archivo público**. La página actualiza esa selección al abrirse o recargarse.
+
+## Contenido y fotos
+
+`data/content.json` contiene:
+
+- `profile`: nombres, fecha de inicio (`2025-10-21`, encontrada en los proyectos originales) y foto principal.
+- `entries`: fecha, título, palabras, frase y foto opcional de cada día.
+- `gallery`: fotos con su texto y categoría.
+- `letters`: cartas completas.
+- `reasons`, `sunday`: tus razones y notas de los proyectos anteriores.
+- `songs`: canciones y rutas de audio locales.
+
+Los archivos de GitHub Pages y de un repositorio público se pueden consultar públicamente. El taller no es un acceso privado: cualquiera puede abrirlo, pero solo quien tenga permiso sobre tu repositorio puede publicar cambios. No hay contraseña ficticia que prometa proteger las fotos.
+
+## Comprobaciones
+
+```powershell
+npm run check
+npm run build
+```
+
+`check` verifica sintaxis JavaScript, estructura del contenido, IDs, fechas, archivos y enlaces relativos compatibles con GitHub Pages. `build` prepara `dist/` sin herramientas externas.
+
+## Material recuperado
+
+Se recorrieron las subcarpetas de `C:\Users\User\Desktop\comparacion\Micielito`. Se importaron 29 imágenes y audios únicos, 2 cartas, 12 razones y 12 notas de domingo. La selección inicial del álbum tiene 10 recuerdos; los demás recursos están disponibles en `assets/`. Consulta [el contexto recuperado](docs/CONTEXTO.md), [el inventario](docs/inventario-origen.json) y [el mapa de recursos importados](docs/recursos-importados.json).
+
+El regalo anterior se conserva en `regalos/flores.html` y `DATOS/`.

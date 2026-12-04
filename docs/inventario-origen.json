@@ -1,0 +1,617 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 60,
+    "hash": "fdf07e4b46d23b922a1c47dd8c74f275a0d488f631b9236073276f6bebd595e4"
+  },
+  {
+    "path": "beso .jpeg",
+    "bytes": 137775,
+    "hash": "efdd4a3d7c94ed0901be84523aa9d7b9cfb1a7e2426387b86db459913790ef5f"
+  },
+  {
+    "path": "calculator_server.log",
+    "bytes": 3669,
+    "hash": "455d43b91160bf5498fa714bf3f0ed1f430fbf8df71e86ca4dc79c799749a745"
+  },
+  {
+    "path": "client.py",
+    "bytes": 2098,
+    "hash": "bdb4ee36b54bfba8f3fc2c3bca83aa0526c823aa63856fe41a9d4cab49762182"
+  },
+  {
+    "path": "fotitos/CuandoMatamosAlDragon.jpg",
+    "bytes": 81053,
+    "hash": "a5546bf5567473567e849fb92b1cf97b89ea10c2649989d4c89b714c32484b50"
+  },
+  {
+    "path": "fotitos/elladebebeconsushermanos.jpg",
+    "bytes": 64577,
+    "hash": "4294c46ea01a8a9f8eb689de7cea97cb7e6ff075b4bd15b6169750cbb95f395c"
+  },
+  {
+    "path": "fotitos/EllaDePequeñita.jpg",
+    "bytes": 76697,
+    "hash": "76fde5bd43075b6d230540dd772f1ede50680abc2f91af679fe673faaed3ec8a"
+  },
+  {
+    "path": "fotitos/Elladeunpoquitomasgrandeysufamilia.jpg",
+    "bytes": 82344,
+    "hash": "efa02a59ab6b1f7ae3bcb9d9088547627c590d46fdc5c3f6bdd711567987d7d6"
+  },
+  {
+    "path": "fotitos/Ellafoto.jpg",
+    "bytes": 72792,
+    "hash": "b3bacb3165e4ccfa714c82d3a9270ab4f304e7cc9d24e08f752804774cab68d7"
+  },
+  {
+    "path": "fotitos/Fotomia.jpg",
+    "bytes": 39987,
+    "hash": "4e442710ea1c8760a8b4ed576700addad40682f36e9e589918473bea0688db12"
+  },
+  {
+    "path": "fotitos/Nosotros.png",
+    "bytes": 3800283,
+    "hash": "8e3706482ae40325f8360b6d3356b8fa76fca0d5b9f94a6b396d2d32f1ed7775"
+  },
+  {
+    "path": "fotitos/NosotrosAbrazados.jpg",
+    "bytes": 137598,
+    "hash": "593476aa6b55c14ffe334e8996dbb79074f13098ac084b4d623a777e754f27a7"
+  },
+  {
+    "path": "fotitos/NosotrosConCalabazas.jpg",
+    "bytes": 48063,
+    "hash": "3239f9b8956ab0204fc2cb3b66e938858b14bb307207a256f3671e24ebae4251"
+  },
+  {
+    "path": "fotitos/NosotrosTomadosmanosky.jpg",
+    "bytes": 147149,
+    "hash": "d42b8a962a21d721b0d7423eaac5dd2e8de4bdbd1fe23c1979123fa9e13a32f7"
+  },
+  {
+    "path": "fotitos/nuestrasmanos.jpg",
+    "bytes": 31729,
+    "hash": "26605f0d6a44f5fd9493ccc28aee6582d1d275169a67b6141e969ac720830e7f"
+  },
+  {
+    "path": "fotitos/NuestrosPersonajes Minecraft.jpg",
+    "bytes": 48709,
+    "hash": "53fc455db1b3ac525467b5ca3a75bacd301b58282bfffa12bc4febb955ecdbff"
+  },
+  {
+    "path": "fotitos/SusOjitos.jpg",
+    "bytes": 10542,
+    "hash": "5f38ab7c0f15e2beec06f9ed33e51c8ddbb7d110acbb2e14656681ff93eb2252"
+  },
+  {
+    "path": "fotitos/Undiaunniñoseperdio.jpg",
+    "bytes": 19522,
+    "hash": "166b9a93921d470e06ce2bcf48090bb3a47083772d6cc6def4ea8df8512d8578"
+  },
+  {
+    "path": "index.html",
+    "bytes": 8259,
+    "hash": "f87f59c8762006987c43b92683b22daa9b1b46935d6fd72d8d664c050243e529"
+  },
+  {
+    "path": "M",
+    "bytes": 0,
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "Micielito/.gitignore",
+    "bytes": 60,
+    "hash": "fdf07e4b46d23b922a1c47dd8c74f275a0d488f631b9236073276f6bebd595e4"
+  },
+  {
+    "path": "Micielito/client.py",
+    "bytes": 2098,
+    "hash": "bdb4ee36b54bfba8f3fc2c3bca83aa0526c823aa63856fe41a9d4cab49762182"
+  },
+  {
+    "path": "Micielito/fotitos/beso .jpeg",
+    "bytes": 137775,
+    "hash": "efdd4a3d7c94ed0901be84523aa9d7b9cfb1a7e2426387b86db459913790ef5f"
+  },
+  {
+    "path": "Micielito/fotitos/CuandoMatamosAlDragon.jpg",
+    "bytes": 81053,
+    "hash": "a5546bf5567473567e849fb92b1cf97b89ea10c2649989d4c89b714c32484b50"
+  },
+  {
+    "path": "Micielito/fotitos/elladebebeconsushermanos.jpg",
+    "bytes": 64577,
+    "hash": "4294c46ea01a8a9f8eb689de7cea97cb7e6ff075b4bd15b6169750cbb95f395c"
+  },
+  {
+    "path": "Micielito/fotitos/EllaDePequeñita.jpg",
+    "bytes": 76697,
+    "hash": "76fde5bd43075b6d230540dd772f1ede50680abc2f91af679fe673faaed3ec8a"
+  },
+  {
+    "path": "Micielito/fotitos/Elladeunpoquitomasgrandeysufamilia.jpg",
+    "bytes": 82344,
+    "hash": "efa02a59ab6b1f7ae3bcb9d9088547627c590d46fdc5c3f6bdd711567987d7d6"
+  },
+  {
+    "path": "Micielito/fotitos/Ellafoto.jpg",
+    "bytes": 72792,
+    "hash": "b3bacb3165e4ccfa714c82d3a9270ab4f304e7cc9d24e08f752804774cab68d7"
+  },
+  {
+    "path": "Micielito/fotitos/Fotomia.jpg",
+    "bytes": 39987,
+    "hash": "4e442710ea1c8760a8b4ed576700addad40682f36e9e589918473bea0688db12"
+  },
+  {
+    "path": "Micielito/fotitos/Nosotros.png",
+    "bytes": 3800283,
+    "hash": "8e3706482ae40325f8360b6d3356b8fa76fca0d5b9f94a6b396d2d32f1ed7775"
+  },
+  {
+    "path": "Micielito/fotitos/NosotrosAbrazados.jpg",
+    "bytes": 137598,
+    "hash": "593476aa6b55c14ffe334e8996dbb79074f13098ac084b4d623a777e754f27a7"
+  },
+  {
+    "path": "Micielito/fotitos/NosotrosConCalabazas.jpg",
+    "bytes": 48063,
+    "hash": "3239f9b8956ab0204fc2cb3b66e938858b14bb307207a256f3671e24ebae4251"
+  },
+  {
+    "path": "Micielito/fotitos/NosotrosTomadosmanosky.jpg",
+    "bytes": 147149,
+    "hash": "d42b8a962a21d721b0d7423eaac5dd2e8de4bdbd1fe23c1979123fa9e13a32f7"
+  },
+  {
+    "path": "Micielito/fotitos/nuestrasmanos.jpg",
+    "bytes": 31729,
+    "hash": "26605f0d6a44f5fd9493ccc28aee6582d1d275169a67b6141e969ac720830e7f"
+  },
+  {
+    "path": "Micielito/fotitos/NuestrosPersonajes Minecraft.jpg",
+    "bytes": 48709,
+    "hash": "53fc455db1b3ac525467b5ca3a75bacd301b58282bfffa12bc4febb955ecdbff"
+  },
+  {
+    "path": "Micielito/fotitos/SusOjitos.jpg",
+    "bytes": 10542,
+    "hash": "5f38ab7c0f15e2beec06f9ed33e51c8ddbb7d110acbb2e14656681ff93eb2252"
+  },
+  {
+    "path": "Micielito/fotitos/Undiaunniñoseperdio.jpg",
+    "bytes": 19522,
+    "hash": "166b9a93921d470e06ce2bcf48090bb3a47083772d6cc6def4ea8df8512d8578"
+  },
+  {
+    "path": "Micielito/fotitos/WhatsApp Image 2026-01-26 at 20.10.38.jpeg",
+    "bytes": 107009,
+    "hash": "3a4f5fd4f825ea36cac9b980597b7a63215ae523e830ac954ed8511879c8274d"
+  },
+  {
+    "path": "Micielito/index.html",
+    "bytes": 8259,
+    "hash": "f87f59c8762006987c43b92683b22daa9b1b46935d6fd72d8d664c050243e529"
+  },
+  {
+    "path": "Micielito/M",
+    "bytes": 0,
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "Micielito/Myspecialgirl.py",
+    "bytes": 11540,
+    "hash": "2f508acf8c227f3c8cd650355f0267563c0c35d5c9bd49d071d04ad1aa2b0d77"
+  },
+  {
+    "path": "Micielito/README.md",
+    "bytes": 11,
+    "hash": "6cc6a75d58687820cc3eef8a71fc3427e3c9d0dbf10b4e54dec78ebfa8dfc87f"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/app.py",
+    "bytes": 524,
+    "hash": "4bb3ac6bd5daa04822217e809499c1673b40e135710b8f173ebad5dc9eff92ee"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/requirements.txt",
+    "bytes": 5,
+    "hash": "c0862201e27e10f591cc0e3fb8d1dd4f6a4af2559d04a71fb0cb142d59b2f6b7"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/audio/ColdplayYellow1.mp3",
+    "bytes": 4439439,
+    "hash": "36fb5f5dd8eff4321ee80622bfff5d1d7e45cacb88c2f887d0c7200e25939c7b"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/audio/dime4.mp3",
+    "bytes": 5645720,
+    "hash": "2ad1dc258a918b37e87b92b6bef20c490dde1f5e8f7d12304b470d01b083d68b"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/audio/SayYesToHeaven3.mp3",
+    "bytes": 2946717,
+    "hash": "80de31105ada2723d8b8dde381eb88625071016f53dc3b27bf4bb2d1d61dc9fe"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/audio/SiMeEsperas2.mp3",
+    "bytes": 4326014,
+    "hash": "6bbed4c5de66ef7c94142daf9da52f34043a90f3265e28c9fe4b5873ed1406bf"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/audio/tequierotanto5.mp3",
+    "bytes": 7819317,
+    "hash": "74542910854871b9695fa22dd5b31e4fb2716048278f1870e82637b7298398c0"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/audio/Yiruma.mp3",
+    "bytes": 5031405,
+    "hash": "b30dfa611777c648429f32c189089f75d9195d616ac32e7fb2942aadbeac9193"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/css/style.css",
+    "bytes": 28291,
+    "hash": "b306ba2fce6d6b093022c68a249c73a7e9a8d74362ab52fdacd39e6ffa336e1f"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/beso.gif",
+    "bytes": 1249135,
+    "hash": "8c9fbe2b045bfd22da840b192bee33fb886ef8a5abf0c650496bff1b386c1b6b"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/CuandoMatamosAlDragon.jpg",
+    "bytes": 81053,
+    "hash": "a5546bf5567473567e849fb92b1cf97b89ea10c2649989d4c89b714c32484b50"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/elladebebeconsushermanos.jpg",
+    "bytes": 64577,
+    "hash": "4294c46ea01a8a9f8eb689de7cea97cb7e6ff075b4bd15b6169750cbb95f395c"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/EllaDePequeñita.jpg",
+    "bytes": 76697,
+    "hash": "76fde5bd43075b6d230540dd772f1ede50680abc2f91af679fe673faaed3ec8a"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/Elladeunpoquitomasgrandeysufamilia.jpg",
+    "bytes": 82344,
+    "hash": "efa02a59ab6b1f7ae3bcb9d9088547627c590d46fdc5c3f6bdd711567987d7d6"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/Ellafoto.jpg",
+    "bytes": 72792,
+    "hash": "b3bacb3165e4ccfa714c82d3a9270ab4f304e7cc9d24e08f752804774cab68d7"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/fondo.gif",
+    "bytes": 783927,
+    "hash": "d78ef317a20a24012a021c4769803f3d41a439312453245a8bd278c54afc69e0"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/Fotomia.jpg",
+    "bytes": 39987,
+    "hash": "4e442710ea1c8760a8b4ed576700addad40682f36e9e589918473bea0688db12"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/guardia.gif",
+    "bytes": 1082622,
+    "hash": "150a8ad3bfa0748e7bb6b8715c5993c3483338e333ad057744fe67a22217785c"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/imagenprueba.jpeg",
+    "bytes": 321681,
+    "hash": "0c23a18dba37224ccd1318517271c60da32b9a9cf8b6d16577de0313cf0f0519"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/Nosotros.png",
+    "bytes": 3800283,
+    "hash": "8e3706482ae40325f8360b6d3356b8fa76fca0d5b9f94a6b396d2d32f1ed7775"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/NosotrosAbrazados.jpg",
+    "bytes": 137598,
+    "hash": "593476aa6b55c14ffe334e8996dbb79074f13098ac084b4d623a777e754f27a7"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/NosotrosConCalabazas.jpg",
+    "bytes": 48063,
+    "hash": "3239f9b8956ab0204fc2cb3b66e938858b14bb307207a256f3671e24ebae4251"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/NosotrosTomadosmanosky.jpg",
+    "bytes": 147149,
+    "hash": "d42b8a962a21d721b0d7423eaac5dd2e8de4bdbd1fe23c1979123fa9e13a32f7"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/nuestrasmanos.jpg",
+    "bytes": 31729,
+    "hash": "26605f0d6a44f5fd9493ccc28aee6582d1d275169a67b6141e969ac720830e7f"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/NuestrosPersonajes Minecraft.jpg",
+    "bytes": 48709,
+    "hash": "53fc455db1b3ac525467b5ca3a75bacd301b58282bfffa12bc4febb955ecdbff"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/SusOjitos.jpg",
+    "bytes": 10542,
+    "hash": "5f38ab7c0f15e2beec06f9ed33e51c8ddbb7d110acbb2e14656681ff93eb2252"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/Undiaunniñoseperdio.jpg",
+    "bytes": 19522,
+    "hash": "166b9a93921d470e06ce2bcf48090bb3a47083772d6cc6def4ea8df8512d8578"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/img/photos/WhatsApp Image 2026-01-26 at 20.10.38.jpeg",
+    "bytes": 107009,
+    "hash": "3a4f5fd4f825ea36cac9b980597b7a63215ae523e830ac954ed8511879c8274d"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/static/js/script.js",
+    "bytes": 44982,
+    "hash": "e5c21d84414f8b7bde0277dccd7b70dce3327559cedceae20638f1d06a14d5d1"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/templates/index.html",
+    "bytes": 44070,
+    "hash": "566e66afbf8b5e1e017031e1c801ab09e374ff24b91519c341678113cef79858"
+  },
+  {
+    "path": "Micielito/SanValentin_Ash/templates/{{ url_for('static', filename='audio/Yiruma.mp3') }}",
+    "bytes": 0,
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "Micielito/server.py",
+    "bytes": 40815,
+    "hash": "17a9d4b9f581c43779b8bb821a1af778e38352dd5b6a7457651a307a636cf56c"
+  },
+  {
+    "path": "Micielito/server_cartita_juego.py",
+    "bytes": 12239,
+    "hash": "d594f627298fe196826fa57bd6129c15c8e6a3e8a536f10a3bb53d703a8990fa"
+  },
+  {
+    "path": "Micielito/server_myspecialgirl.py",
+    "bytes": 9719,
+    "hash": "6f44384fe0248d128a24a03fb4b9a09d1d7bb3a1e8dd611c09d3b4cabad1a874"
+  },
+  {
+    "path": "Micielito/static/audio/Si_me_esperas.mp3",
+    "bytes": 4326014,
+    "hash": "6bbed4c5de66ef7c94142daf9da52f34043a90f3265e28c9fe4b5873ed1406bf"
+  },
+  {
+    "path": "micielito_files.txt",
+    "bytes": 16202,
+    "hash": "aba42cdbb00b6d4f3c39105e4b92df7aee4f4a99f6a715d2fd4c744985327c05"
+  },
+  {
+    "path": "Myspecialgirl.py",
+    "bytes": 11540,
+    "hash": "2f508acf8c227f3c8cd650355f0267563c0c35d5c9bd49d071d04ad1aa2b0d77"
+  },
+  {
+    "path": "README.md",
+    "bytes": 11,
+    "hash": "6cc6a75d58687820cc3eef8a71fc3427e3c9d0dbf10b4e54dec78ebfa8dfc87f"
+  },
+  {
+    "path": "SanValentin_Ash/app.py",
+    "bytes": 221,
+    "hash": "9084b71badf782a839e038ba1c0a096ec1bc9799a64b506b58fd601ddb6ca78f"
+  },
+  {
+    "path": "SanValentin_Ash/requirements.txt",
+    "bytes": 5,
+    "hash": "c0862201e27e10f591cc0e3fb8d1dd4f6a4af2559d04a71fb0cb142d59b2f6b7"
+  },
+  {
+    "path": "SanValentin_Ash/static/audio/ColdplayYellow1.mp3",
+    "bytes": 4439439,
+    "hash": "36fb5f5dd8eff4321ee80622bfff5d1d7e45cacb88c2f887d0c7200e25939c7b"
+  },
+  {
+    "path": "SanValentin_Ash/static/audio/dime4.mp3",
+    "bytes": 5645720,
+    "hash": "2ad1dc258a918b37e87b92b6bef20c490dde1f5e8f7d12304b470d01b083d68b"
+  },
+  {
+    "path": "SanValentin_Ash/static/audio/SayYesToHeaven3.mp3",
+    "bytes": 2946717,
+    "hash": "80de31105ada2723d8b8dde381eb88625071016f53dc3b27bf4bb2d1d61dc9fe"
+  },
+  {
+    "path": "SanValentin_Ash/static/audio/SiMeEsperas2.mp3",
+    "bytes": 4326014,
+    "hash": "6bbed4c5de66ef7c94142daf9da52f34043a90f3265e28c9fe4b5873ed1406bf"
+  },
+  {
+    "path": "SanValentin_Ash/static/audio/tequierotanto5.mp3",
+    "bytes": 7819317,
+    "hash": "74542910854871b9695fa22dd5b31e4fb2716048278f1870e82637b7298398c0"
+  },
+  {
+    "path": "SanValentin_Ash/static/audio/Yiruma.mp3",
+    "bytes": 5031405,
+    "hash": "b30dfa611777c648429f32c189089f75d9195d616ac32e7fb2942aadbeac9193"
+  },
+  {
+    "path": "SanValentin_Ash/static/css/style.css",
+    "bytes": 28315,
+    "hash": "3500ddf6016cdcf9a6a93d4cec7b737e3e6a813dbcba145e902b1fc9a674f15d"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/beso.gif",
+    "bytes": 1249135,
+    "hash": "8c9fbe2b045bfd22da840b192bee33fb886ef8a5abf0c650496bff1b386c1b6b"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/CuandoMatamosAlDragon.jpg",
+    "bytes": 81053,
+    "hash": "a5546bf5567473567e849fb92b1cf97b89ea10c2649989d4c89b714c32484b50"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/elladebebeconsushermanos.jpg",
+    "bytes": 64577,
+    "hash": "4294c46ea01a8a9f8eb689de7cea97cb7e6ff075b4bd15b6169750cbb95f395c"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/EllaDePequeñita.jpg",
+    "bytes": 76697,
+    "hash": "76fde5bd43075b6d230540dd772f1ede50680abc2f91af679fe673faaed3ec8a"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/Elladeunpoquitomasgrandeysufamilia.jpg",
+    "bytes": 82344,
+    "hash": "efa02a59ab6b1f7ae3bcb9d9088547627c590d46fdc5c3f6bdd711567987d7d6"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/Ellafoto.jpg",
+    "bytes": 72792,
+    "hash": "b3bacb3165e4ccfa714c82d3a9270ab4f304e7cc9d24e08f752804774cab68d7"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/fondo.gif",
+    "bytes": 783927,
+    "hash": "d78ef317a20a24012a021c4769803f3d41a439312453245a8bd278c54afc69e0"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/Fotomia.jpg",
+    "bytes": 39987,
+    "hash": "4e442710ea1c8760a8b4ed576700addad40682f36e9e589918473bea0688db12"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/guardia.gif",
+    "bytes": 1082622,
+    "hash": "150a8ad3bfa0748e7bb6b8715c5993c3483338e333ad057744fe67a22217785c"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/Nosotros.png",
+    "bytes": 3800283,
+    "hash": "8e3706482ae40325f8360b6d3356b8fa76fca0d5b9f94a6b396d2d32f1ed7775"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/NosotrosAbrazados.jpg",
+    "bytes": 137598,
+    "hash": "593476aa6b55c14ffe334e8996dbb79074f13098ac084b4d623a777e754f27a7"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/NosotrosConCalabazas.jpg",
+    "bytes": 48063,
+    "hash": "3239f9b8956ab0204fc2cb3b66e938858b14bb307207a256f3671e24ebae4251"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/NosotrosTomadosmanosky.jpg",
+    "bytes": 147149,
+    "hash": "d42b8a962a21d721b0d7423eaac5dd2e8de4bdbd1fe23c1979123fa9e13a32f7"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/nuestrasmanos.jpg",
+    "bytes": 31729,
+    "hash": "26605f0d6a44f5fd9493ccc28aee6582d1d275169a67b6141e969ac720830e7f"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/NuestrosPersonajes Minecraft.jpg",
+    "bytes": 48709,
+    "hash": "53fc455db1b3ac525467b5ca3a75bacd301b58282bfffa12bc4febb955ecdbff"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/SusOjitos.jpg",
+    "bytes": 10542,
+    "hash": "5f38ab7c0f15e2beec06f9ed33e51c8ddbb7d110acbb2e14656681ff93eb2252"
+  },
+  {
+    "path": "SanValentin_Ash/static/img/photos/Undiaunniñoseperdio.jpg",
+    "bytes": 19522,
+    "hash": "166b9a93921d470e06ce2bcf48090bb3a47083772d6cc6def4ea8df8512d8578"
+  },
+  {
+    "path": "SanValentin_Ash/static/js/script.js",
+    "bytes": 43394,
+    "hash": "aa9aeff67b1b2b8463549a867c9b5f5366e4601affdfa1d605bce13f1a90d1eb"
+  },
+  {
+    "path": "SanValentin_Ash/templates/index.html",
+    "bytes": 41227,
+    "hash": "255a39fbec4be4c99e184576dbaedd10c4c977d47725cd3a423bbcc957292251"
+  },
+  {
+    "path": "SanValentin_Ash/templates/{{ url_for('static', filename='audio/Yiruma.mp3') }}",
+    "bytes": 0,
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "server.py",
+    "bytes": 40815,
+    "hash": "17a9d4b9f581c43779b8bb821a1af778e38352dd5b6a7457651a307a636cf56c"
+  },
+  {
+    "path": "server_cartita_juego.py",
+    "bytes": 12239,
+    "hash": "d594f627298fe196826fa57bd6129c15c8e6a3e8a536f10a3bb53d703a8990fa"
+  },
+  {
+    "path": "server_myspecialgirl.py",
+    "bytes": 9719,
+    "hash": "6f44384fe0248d128a24a03fb4b9a09d1d7bb3a1e8dd611c09d3b4cabad1a874"
+  },
+  {
+    "path": "sonidito.mp3",
+    "bytes": 3483788,
+    "hash": "6120b414a8734431b4edb0f03a6487b0dfcec181140032be0fda251f9e766af6"
+  },
+  {
+    "path": "static/audio/Si_me_esperas.mp3",
+    "bytes": 4326014,
+    "hash": "6bbed4c5de66ef7c94142daf9da52f34043a90f3265e28c9fe4b5873ed1406bf"
+  },
+  {
+    "path": "Web-Flores-main/DATOS/css/main.css",
+    "bytes": 37061,
+    "hash": "f2c2f4b41702fb6f7309b8a38e4050f11edc6aea1993b1ce3b086f7bf66334e2"
+  },
+  {
+    "path": "Web-Flores-main/DATOS/css/main.css.map",
+    "bytes": 11049,
+    "hash": "89a7dcf42d441938568cd51de81a77b3297fd966a70fe7a2edcb67bc65b017a2"
+  },
+  {
+    "path": "Web-Flores-main/DATOS/css/style.css",
+    "bytes": 2431,
+    "hash": "8260fb99b07385133c2980b816ac75b748fcb67f4fb3896cf52592151cccb6e5"
+  },
+  {
+    "path": "Web-Flores-main/DATOS/FLORES.html",
+    "bytes": 37832,
+    "hash": "bc5c92a74a8e1f626a6d76440f6aada731830d3ba6e8f14e1fe3fc964877306a"
+  },
+  {
+    "path": "Web-Flores-main/DATOS/img/Floricienta.mp3",
+    "bytes": 8923245,
+    "hash": "109e3cdb5877c3026bb79a59863246af9b979e881764e1ec7d4dc57f6ba731f7"
+  },
+  {
+    "path": "Web-Flores-main/DATOS/img/flowers.png",
+    "bytes": 58676,
+    "hash": "93b951942f9097fb9a6d6ca3108680f437bf8c2b891dd8ae99666e073b725cad"
+  },
+  {
+    "path": "Web-Flores-main/DATOS/main.js",
+    "bytes": 75,
+    "hash": "23b210f777dbd92f6d13ffa7ece34105923db2014850953702bb647398c51ddc"
+  },
+  {
+    "path": "Web-Flores-main/DATOS/scss/main.scss",
+    "bytes": 30608,
+    "hash": "baf37af343aaef46ed335bf2b1bd8a963af2de968a05a881f0025856bcda58cb"
+  },
+  {
+    "path": "Web-Flores-main/Index.html",
+    "bytes": 8944,
+    "hash": "18169c792eb6baf55a6c9c4ff6a64fb3459392e5e7aa5355abf7a1b14c9091f1"
+  }
+]
