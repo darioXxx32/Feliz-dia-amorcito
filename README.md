@@ -1,5 +1,13 @@
 # Feliz día, amorcito ♡
 
+## La carta del castillo
+
+[¿Me guardas la próxima vuelta?](regalos/carta.html) tiene su propio pergamino, ilustración y música. También se abre desde Explorar y Cartitas. Al tocar el sello suena `compartir.mp3`. La carta se puede leer en silencio o mostrar completa. El texto está en el HTML del regalo y se mantiene independiente de los borradores del taller.
+
+[La tarjeta para compartir](regalos/qr-carta.png) apunta directamente a [la carta en GitHub Pages](https://darioxxx32.github.io/Feliz-dia-amorcito/regalos/carta.html). El código es estático y se generó localmente con [node-qrcode](https://github.com/soldair/node-qrcode). Solo hace falta cambiarlo si cambia la dirección.
+
+Las luces toman como referencia [Starfall de cuberoy](https://github.com/cuberoy/starfall). Las licencias de Starfall y de las fuentes Great Vibes, Cinzel y EB Garamond se incluyen en `assets/carta/`.
+
 Un rincón para Ashley, de Darío. Diario, álbum con filtros y visor, cartas, 12 razones para amarla, playlist y el regalo original de flores amarillas. El álbum ya reúne 227 recuerdos, incluidos los gatitos, fotos de Ashley y pequeños detalles recuperados de WhatsApp.
 
 ## Verlo en tu computadora

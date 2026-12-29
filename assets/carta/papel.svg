@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">
+  <filter id="fiber"><feTurbulence type="fractalNoise" stitchTiles="stitch" baseFrequency=".55 .36" numOctaves="3"/><feColorMatrix type="saturate" values="0"/></filter>
+  <filter id="wash"><feTurbulence type="fractalNoise" stitchTiles="stitch" baseFrequency=".02" numOctaves="5"/><feColorMatrix type="saturate" values="0"/></filter>
+  <path filter="url(#wash)" opacity=".20" d="M0 0H260V260H0Z"/>
+  <path filter="url(#fiber)" opacity=".29" d="M0 0H260V260H0Z"/>
+</svg>

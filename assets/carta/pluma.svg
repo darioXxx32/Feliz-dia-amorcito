@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 53">
+  <defs>
+    <linearGradient id="barbs" x1="0" y1=".76" x2="1" y2=".21">
+      <stop stop-color="#4e1626"/><stop offset=".5" stop-color="#a73542"/><stop offset="1" stop-color="#661c30"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#barbs)" d="M8 41Q9 32 13 25L13 31L16 21Q20 14 25 11L23 17Q29 6 43 1Q41 10 38 16L33 20L37 19Q34 26 28 29L24 30L28 31Q18 39 8 41Z"/>
+  <path fill="#53182a" opacity=".65" d="M8 41L40 5L38 15L33 20L37 19Q34 26 28 29L24 30L28 31Q18 39 8 41Z"/>
+  <path d="M2 51Q16 28 39 6" stroke="#c89750" fill="none" stroke-width="1.4"/>
+  <path d="M0 53L3 46L7 43L8 45Z" fill="#66371b"/>
+</svg>

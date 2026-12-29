@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141e39">
+  <meta name="description" content="Una carta de Darío para mi florecita, a la luz de nuestro castillo.">
+  <title>¿Me guardas la próxima vuelta? · Para mi florecita</title>
+  <link rel="icon" href="../assets/carta/sello.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/carta/castillo.webp" as="image">
+  <link rel="preload" href="../assets/carta/great-vibes.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/carta/pergamino.css?v=af08791efc09">
+  <script src="../assets/carta/pergamino.js?v=2cd70881f19e" defer></script>
+</head>
+<body>
+  <div class="night" aria-hidden="true">
+    <div class="sky"><i></i><i></i></div>
+    <div id="lights"></div>
+  </div>
+  <main>
+    <div class="scroll" id="scroll">
+      <div class="rod" aria-hidden="true"></div>
+      <div class="vellum">
+        <div class="frame">
+          <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div id="cover" class="cover">
+            <img class="crest" src="../assets/carta/flor.svg" width="222" height="58" alt="">
+            <p class="rubric">Una carta de Darío</p>
+            <h1>Para mi florecita</h1>
+            <p class="invitation">¿Me guardas la próxima vuelta?</p>
+            <button id="open" class="open-letter" type="button">
+              <img width="112" height="112" src="../assets/carta/sello.svg" alt="">
+              <span>Abrir con música</span>
+            </button>
+            <button id="silent" type="button">Leer en silencio</button>
+          </div>
+          <article id="letter" hidden aria-labelledby="greeting">
+            <img class="crest" src="../assets/carta/flor.svg" width="222" height="58" alt="">
+            <h1 id="greeting" tabindex="-1">Mi amor,</h1>
+            <div id="ink">
+              <p>Hoy saliste a patinar con Frito y a mí me dieron unas ganas inmensas de estar ahí. Me imaginé sentado en una banquita, viéndote pasar una y otra vez y sonriendo como un tontito cada vez que te acercabas.</p>
+              <p>Hay algo que me enamora mucho de ti, mi bonita. Tienes esa forma tan tuya de hacerle un lugar a la gente que quieres. Y hoy ese lugar fue un ratito sobre ruedas, al lado de tu sobri. Ojalá algún día Frito te cuente cómo se veía el mundo de tu mano.</p>
+              <p>Yo también tengo ganas de averiguarlo.</p>
+              <p>Si pudiera cruzar la distancia esta noche, dejaría el castillo entero con las luces encendidas y me iría a buscarte. Me pondría unos patines y te pediría la mano con la excusa de no caerme. Aunque, entre tú y yo, mi florecita, hasta si supiera patinar de maravilla buscaría la manera de que no me la soltaras.</p>
+              <p>Y si me caigo, primero te ríes conmigo y después me das un besito. En ese orden, por favor.</p>
+              <p>A veces pienso en el día en que me digas «ya voy de regreso» y yo pueda escucharte abrir la puerta. En poder quitarte los patines mientras me cuentas cómo te fue, acercarte un vasito de agua y quedarme ahí, con tu piecito en mis rodillas, escuchándote hablar hasta que se nos haga tarde.</p>
+              <p>Eso sueño cuando te digo que quiero una vida contigo. Que en medio de una historia como la de hoy pueda interrumpirte un segundito para darte un beso y decirte al oído «sigue, mi amor, te estoy escuchando».</p>
+              <p>Te amo. Y mientras llega ese día, ¿me guardas la próxima vuelta?</p>
+              <p class="farewell">Con todo mi amor,</p>
+              <p class="signature">Darío</p>
+            </div>
+            <div class="ending" id="ending" hidden>
+              <img src="../assets/carta/sello.svg" alt="" width="76" height="76">
+              <button type="button" id="again">Volver a abrir mi carta</button>
+              <a href="../index.html#cartas">Nuestro rinconcito</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="rod bottom" aria-hidden="true"></div>
+    </div>
+    <div class="controls" id="controls" hidden>
+      <button id="sound" type="button"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="sound-label">Poner música</span></button>
+      <button id="complete" type="button">Leer completa</button>
+      <button id="restart" type="button" hidden>Desde el inicio</button>
+    </div>
+    <p id="notice" role="status" hidden></p>
+    <audio id="music" preload="none" src="../compartir.mp3"></audio>
+  </main>
+  <noscript>
+    <style>#cover{display:none}#letter[hidden]{display:block}#music{display:block}</style>
+    <audio controls src="../compartir.mp3" preload="none"></audio>
+  </noscript>
+</body>
+</html>

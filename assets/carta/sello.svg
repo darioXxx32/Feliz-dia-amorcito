@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="wax" cx="44%" cy="32%" r="68%">
+      <stop stop-color="#d34842"/><stop offset=".58" stop-color="#a11d2b"/>
+      <stop offset=".87" stop-color="#750f1a"/><stop offset=".96" stop-color="#b03932"/><stop offset="1" stop-color="#53101d"/>
+    </radialGradient>
+    <linearGradient id="lip" x1=".25" y1="0" x2=".72" y2="1">
+      <stop stop-color="#ffd6a2"/><stop offset=".18" stop-color="#e9765d"/><stop offset=".5" stop-color="#76111d"/>
+      <stop offset=".8" stop-color="#540b1e"/><stop offset="1" stop-color="#ed8263"/>
+    </linearGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2=".42" y2="1">
+      <stop stop-color="#fff1be"/><stop offset=".36" stop-color="#df9e53"/><stop offset=".52" stop-color="#fff0b9"/><stop offset="1" stop-color="#d5904b"/>
+    </linearGradient>
+    <path id="heart" d="M64 87C58 80 40 69 40 56C40 44 55 37 64 51C73 37 88 44 88 56C88 69 70 80 64 87Z"/>
+    <path id="leaf" d="M55 87Q34 80 33 58M38 74Q29 73 28 65Q35 67 38 74M43 80Q33 82 31 75Q39 75 43 80M51 85Q44 91 38 84Q45 82 51 85"/>
+  </defs>
+  <path d="M61 6C71 2 80 10 88 12S101 14 105 24S121 40 119 52S126 66 120 77S118 94 106 101S96 116 82 116S69 127 55 121S32 119 26 109S11 102 10 89S1 74 6 61S5 37 18 31S22 15 37 14S46 6 61 6Z" fill="url(#wax)" stroke="#62121a" stroke-width="2"/>
+  <circle cx="64" cy="64" r="47" fill="#650e1d" stroke="url(#lip)" stroke-width="5"/>
+  <circle cx="64" cy="64" r="43" fill="url(#wax)" stroke="#d66550" stroke-width="1.8"/>
+  <circle cx="64" cy="64" r="37.5" fill="none" stroke="url(#foil)" stroke-width="1.7" stroke-dasharray="1 4.9" stroke-linecap="round"/>
+  <use href="#heart" stroke="#5b0a1b" stroke-width="4" fill="#701322" transform="translate(0 1.5)"/>
+  <use href="#heart" fill="none" stroke="url(#foil)" stroke-width="2.5"/>
+  <g fill="url(#foil)" stroke="url(#foil)" stroke-width=".8">
+    <use href="#leaf"/><use href="#leaf" transform="translate(128) scale(-1 1)"/>
+    <path d="M64 30L66 36L71 38L66 39L64 45L62 39L57 38L62 36Z M64 89l3 4-3 4-3-4Z"/>
+  </g>
+  <path d="M45 56Q47 45 56 49M20 40Q25 27 41 20M29 96Q15 82 16 62" stroke="#ffb089" opacity=".55" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+</svg>

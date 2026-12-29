@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 64" fill="none">
+  <defs>
+    <g id="sprig" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#925627" stroke-width="1.25">
+        <path d="M117 49C102 24 72 31 47 37Q22 43 8 36M98 35C70 25 61 9 79 8C92 8 89 24 82 20Q77 16 82 14M79 34Q59 34 54 23Q50 12 40 18Q34 26 44 26Q48 24 45 22"/>
+        <path d="M103 38C75 31 68 60 48 51Q40 43 52 43Q59 45 53 48M118 52Q92 37 82 49Q92 47 95 52Q104 58 118 52Z"/>
+      </g>
+      <g fill="#817240" stroke="#5e542b" stroke-width=".6">
+        <path d="M92 31Q84 19 99 11Q105 23 92 31M97 34Q102 24 110 27Q110 35 97 34M66 32Q55 28 60 14Q70 18 66 32M38 38Q26 28 19 31Q27 40 38 38M69 41Q78 35 87 39Q80 48 69 41M42 39Q38 48 23 47Q28 40 42 39"/>
+      </g>
+      <path fill="#ad7939" d="M12 37L6 40L0 37L6 34ZM65 44L67 49L71 50L67 52L65 57L63 52L59 50L63 49Z"/>
+      <g fill="#983d32"><circle cx="23" cy="25" r="2.3"/><circle cx="32" cy="27" r="1.5"/><circle cx="105" cy="18" r="1.9"/><circle cx="41" cy="50" r="1.8"/></g>
+    </g>
+    <path id="petal" d="M124 29Q102 17 115 8Q121 3 124 8Q127 3 133 8Q145 18 124 29Z"/>
+  </defs>
+  <use href="#sprig"/><use href="#sprig" transform="translate(248) scale(-1 1)"/>
+  <g fill="#9c3840" stroke="#732331" stroke-width="1.1">
+    <use href="#petal"/><use href="#petal" transform="rotate(72 124 27)"/><use href="#petal" transform="rotate(144 124 27)"/><use href="#petal" transform="rotate(216 124 27)"/><use href="#petal" transform="rotate(288 124 27)"/>
+  </g>
+  <circle cx="124" cy="27" r="12" stroke="#e8b85f" stroke-dasharray="1 3" stroke-width="2"/>
+  <circle cx="124" cy="27" r="6" stroke="#752632" stroke-width="2" fill="#e4b564"/>
+  <path d="M124 45Q122 54 119 55Q122 57 124 63Q126 57 129 55Q126 54 124 45Z" fill="#9a6328"/>
+</svg>
